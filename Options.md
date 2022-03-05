@@ -9,6 +9,8 @@
 
 
 ## Format
+
+
 ### Standard
 format          | description                           | version
 ---             | ---                                   | ---
@@ -96,6 +98,34 @@ ${href}         | URL                                   | v1.5.6
 　`https://example.com:80/path/file?key=value&query#fragment`  
 ※[window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)
 
+
+### Sample
+```
+Plain:
+${title}${enter}${url}
+${title}
+${url}
+
+Markdown:
+[${title}](${url})
+
+HTML:
+<a href="${url}">${title}</a>
+<a href="${url}">${title}</a><br/>
+<a href="${url}" target="_blank" rel="noopener">${title}</a>
+
+LaTeX:
+\url{${url}}
+\href{${url}}{${title}}
+	
+Redmine:
+"${title}":${url}
+
+reStructuredText:
+`${title} <${url}>`_
+```
+
+※ No automatic escaping to format strings is performed.
 
 
 ## Shortcut
