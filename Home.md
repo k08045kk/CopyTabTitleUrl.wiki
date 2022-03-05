@@ -1,4 +1,4 @@
-## CopyTabTitleUrl
+## Overview
 It is a browser extension in WebExtension format.  
 You can install it from the following site.
 
@@ -8,10 +8,6 @@ https://addons.mozilla.org/firefox/addon/copytabtitleurl/
 CopyTabTitleUrl - Chrome Web Store  
 https://chrome.google.com/webstore/detail/copytabtitleurl/lmgbdjfoaihhgdphombpgjpaohjfeapp
 
-
-
-## Options
-[here](https://github.com/k08045kk/CopyTabTitleUrl/wiki/Options)
 
 
 ## Features
@@ -32,12 +28,19 @@ You can perform actions on the following tabs.
 You can perform actions from the following operations.
 + Context menu (all, page, selection, link, image, browser action, tab)
 + Browser action (popup, click)
-+ Keyboard shortcuts
++ Keyboard shortcut
 
 You can perform actions in combination with the following auxiliary functions.
 + Decode the URL
 + Decode the punycode
-+ Copy in HTML format
++ Copy in text/html format
+
+
+
+## Options
+You can customize the extension by changing the extension settings from the Options page.  
+For additional information on customization, see [here](https://github.com/k08045kk/CopyTabTitleUrl/wiki/Options).
+
 
 
 
