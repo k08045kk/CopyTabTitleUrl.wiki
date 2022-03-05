@@ -10,6 +10,10 @@ https://chrome.google.com/webstore/detail/copytabtitleurl/lmgbdjfoaihhgdphombpgj
 
 
 
+## Options
+[here](https://github.com/k08045kk/CopyTabTitleUrl/wiki/Options)
+
+
 ## Features
 You can customize the extension from setting options.
 
