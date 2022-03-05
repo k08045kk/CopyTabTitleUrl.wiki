@@ -1,6 +1,4 @@
-CopyTabTitleUrl
-===============
-
+## CopyTabTitleUrl
 It is a browser extension in WebExtension format.  
 You can install it from the following site.
 
