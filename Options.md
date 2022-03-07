@@ -56,7 +56,7 @@ ${CR}, ${r}     | Carriage Return (\r)                  | v1.1.1, v1.5.2
 ${LF}, ${n}     | Line Feed (\n)                        | v1.1.1, v1.5.2
 ${tab}, ${t}    | Horizontal Tab (\t)                   | v0.0.9, v1.5.2
 ${$}            | $                                     | v1.5.4
-${xXX}          | Specify the character code in hexadecimal of "XX".    | v2.3.2 🧪
+${xXX}          | Specify the character code in hexadecimal of "XX".    | v----- 🧪
 
 
 ### Date
@@ -129,11 +129,34 @@ reStructuredText:
 
 
 ## Shortcut
-...
+You can change the shortcut from the browser's standard shortcut edit screen for extensions. The default setting is [Alt+C]. Using the shortcut, you can use the functions set in format1 / format2 for the active tab.
 
 
 
 ## Others
-...
-
++ Enable format2
++ Enable extended context menu
+  + Enable format3 through format9.
++ selection, link, image Set only format9 in the context menu
++ Edit the context menu title
+  + Make the title of the context menu editable.
++ Decode the URL
+  + Interprets percent encoding.
++ Decode the punycode
+  + Interpret the punycode.
++ Copy in text/html format
+  + Copy not only text/plain but also text/html format.
++ Separate multiple tabs
+  + Separate multiple tabs with a specified string.
+  + Some formatting format are available. (Example: ${enter}, ${CR}, ${LF})
++ Newline character
+  + Set ${enter} explicitly.（Default: Windows:CRLF / Other:LF）
++ Exclude pinned tabs
+  + Exclude pinned tabs from the selected tabs.
++ Enable multiple selection tabs
+  + If multiple tabs are selected in the browser, treat them as active tabs. (You can select multiple tabs by pressing Ctrl / Shift)
++ Use English as the standard language
+  + Disable the localization setting to display in English. (This is an alternative to poor translation)
++ Extended mode
+  + It opens up advanced features that are hidden in the standard mode.
 
