@@ -9,8 +9,6 @@
 
 
 ## Format
-
-
 ### Standard
 format          | description                           | version
 ---             | ---                                   | ---
