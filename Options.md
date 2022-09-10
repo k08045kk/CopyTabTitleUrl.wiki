@@ -67,7 +67,7 @@ format          | description                           | version
 `${hh}`, `${h}` | hours (12 hours)                      | v1.5.4
 `${mm}`, `${m}` | minutes                               | v1.5.4
 `${ss}`, `${s}` | seconds                               | v1.5.4
-`${SSS}`, ${S}` | milliseconds                          | v1.5.4
+`${SSS}`, `${S}`| milliseconds                          | v1.5.4
 `${AA}`, `${aa}`| AM/PM, am/pm                          | v2.2.2 🧪
 `${AAAA}`, `${aaaa}`    | A.M./P.M., a.m./p.m.          | v2.2.2 🧪
 `${W}`          | Sunday/Monday/Tuesday/Wednesday/Thursday/Friday/Saturday      | v2.2.2 🧪
