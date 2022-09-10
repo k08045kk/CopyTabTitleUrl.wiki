@@ -137,7 +137,7 @@ reStructuredText:
 ## Shortcut
 You can change the shortcut from the browser's standard shortcut edit screen for extensions. The default setting is [Alt+C]. Using the shortcut, you can use the functions set in format1 / format2 for the active tab.
 
-※ Note that `Ctrl+Shift+C` is already used for `Inspect` in Chrome.
+※ Note that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.
 
 
 ## Others
@@ -155,9 +155,9 @@ You can change the shortcut from the browser's standard shortcut edit screen for
   + Copy not only text/plain but also text/html format.
 + Separate multiple tabs
   + Separate multiple tabs with a specified string.
-  + Some formatting format are available. (Example: ${enter}, ${CR}, ${LF})
+  + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
 + Newline character
-  + Set ${enter} explicitly.（Default: Windows:CRLF / Other:LF）
+  + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Exclude pinned tabs
   + Exclude pinned tabs from the selected tabs.
 + Enable multiple selection tabs
