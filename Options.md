@@ -137,6 +137,7 @@ reStructuredText:
 ## Shortcut
 You can change the shortcut from the browser's standard shortcut edit screen for extensions. The default setting is [Alt+C]. Using the shortcut, you can use the functions set in format1 / format2 for the active tab.
 
+※ Note that `Ctrl+Shift+C` is already used for `Inspect` in Chrome.
 
 
 ## Others
