@@ -1,10 +1,18 @@
 ## Context Menu
-...
+Add an item to the right-click menu.
+
+If there is no selection, it will not be added to the context menu. If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
 
 
 
-## Browser Action
-...
+## Browser Action (Tooltip)
++ Display popup menu
+  + Popup menu on browser action click
++ Copy format1
+  + Copy format1 with browser action click
++ Display copy completion notification
+  + Show notification when copying
+
 
 
 
