@@ -1,3 +1,14 @@
+## Browser Action (Tooltip)
++ Display popup menu
+  + Popup menu on browser action click
++ Copy format
+  + Copy format with browser action click
++ Display copy completion notification
+  + Show notification when copying
+
+
+
+
 ## Context Menu
 Add an item to the right-click menu.
 
@@ -5,15 +16,10 @@ If there is no selection, it will not be added to the context menu. If there is 
 
 
 
-## Browser Action (Tooltip)
-+ Display popup menu
-  + Popup menu on browser action click
-+ Copy format1
-  + Copy format1 with browser action click
-+ Display copy completion notification
-  + Show notification when copying
+## Shortcut
+You can change the shortcut from the browser's standard shortcut edit screen for extensions. The default setting is [Alt+C]. Using the shortcut, you can use the functions set in format / format2 for the active tab.
 
-
+※ Note that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.
 
 
 ## Format
@@ -88,6 +94,8 @@ format          | description                           | version
 ### URL
 format          | description                           | version
 ---             | ---                                   | ---
+`${href}`       | URL                                   | v1.5.6
+`${origin}`     | URL origin                            | v1.5.6
 `${protocol}`   | protocol:                             | v1.5.6
 `${host}`       | hostname(:port)                       | v1.5.6
 `${hostname}`   | hostname                              | v1.5.6
@@ -96,8 +104,10 @@ format          | description                           | version
 `${pathname}`   | /pathname                             | v1.5.6
 `${search}`     | (?param)                              | v1.5.6
 `${hash}`       | (#hash)                               | v1.5.6
-`${origin}`     | URL origin                            | v1.5.6
-`${href}`       | URL                                   | v1.5.6
+`${username}`   | username                              | v3.1.0 🧪
+`${password}`   | password                              | v3.1.0 🧪
+`${username@}`  | username@                             | v3.1.0 🧪
+`${username:password@}` | [URL origin](username:password@)  | v3.1.0 🧪
 
 ※If `(data)` does not exist, it is treated as an empty string.  
 ※${protocol}//${hostname}${:port}${pathname}${search}${hash}  
@@ -134,12 +144,6 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
-## Shortcut
-You can change the shortcut from the browser's standard shortcut edit screen for extensions. The default setting is [Alt+C]. Using the shortcut, you can use the functions set in format1 / format2 for the active tab.
-
-※ Note that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.
-
-
 ## Others
 + Enable format2
 + Enable extended context menu
@@ -151,7 +155,7 @@ You can change the shortcut from the browser's standard shortcut edit screen for
   + Interprets percent encoding.
 + Decode the punycode
   + Interpret the punycode.
-+ Copy in text/html format
++ Copy format in text/html format
   + Copy not only text/plain but also text/html format.
 + Separate multiple tabs
   + Separate multiple tabs with a specified string.
