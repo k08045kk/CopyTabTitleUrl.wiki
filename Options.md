@@ -1,15 +1,18 @@
-## Browser Action (Tooltip)
-+ Display popup menu
+## Browser action (Tooltip)
++ Show popup
   + Popup menu on browser action click
++ Use format2
++ Use menu edited titles
++ Show format tooltip
 + Copy format
   + Copy format with browser action click
-+ Display copy completion notification
++ Show completion popup
   + Show notification when copying
 
 
 
 
-## Context Menu
+## Context menu
 Add an item to the right-click menu.
 
 If there is no selection, it will not be added to the context menu. If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
@@ -39,7 +42,7 @@ format          | description                           | version
 ---             | ---                                   | ---
 `${title}`      | Page title                            | v0.0.7
 `${url}`        | Page URL                              | v0.0.7
-`${markdown}`   | ${title} markdown escapes             | v2.1.0 🧪
+<del>`${markdown}`</del>   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0
 `${text}`       | Selected text or page title (※1)     | v1.5.2
 `${selectedText}`       | Selected text or blank text (※1)     | v2.2.1 🧪
 `${linkText}`   | Link text or page title (※2)         | v2.1.0 (Firefox only)
@@ -66,7 +69,7 @@ format          | description                           | version
 `${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
 `${CR}`, `${r}` | Carriage Return (\r)                  | v1.1.1, v1.5.2
 `${LF}`, `${n}` | Line Feed (\n)                        | v1.1.1, v1.5.2
-`${tab}`, `${t}`| Horizontal Tab (\t)                   | v0.0.9, v1.5.2
+`${TAB}`, `${t}`| Horizontal Tab (\t)                   | v0.0.9, v1.5.2
 `${$}`          | $                                     | v1.5.4
 `${xXX}`        | Specify the character code in hexadecimal of "XX".    | v----- 🧪
 
@@ -97,6 +100,10 @@ format          | description                           | version
 `${href}`       | URL                                   | v1.5.6
 `${origin}`     | URL origin                            | v1.5.6
 `${protocol}`   | protocol:                             | v1.5.6
+`${username}`   | (username)                            | v3.1.0 🧪
+`${password}`   | (password)                            | v3.1.0 🧪
+`${username@}`  | (username@)                           | v3.1.0 🧪
+`${username:password@}`   | (username:password@)        | v3.1.0 🧪
 `${host}`       | hostname(:port)                       | v1.5.6
 `${hostname}`   | hostname                              | v1.5.6
 `${port}`       | (port)                                | v1.5.6
@@ -104,10 +111,6 @@ format          | description                           | version
 `${pathname}`   | /pathname                             | v1.5.6
 `${search}`     | (?param)                              | v1.5.6
 `${hash}`       | (#hash)                               | v1.5.6
-`${username}`   | username                              | v3.1.0 🧪
-`${password}`   | password                              | v3.1.0 🧪
-`${username@}`  | username@                             | v3.1.0 🧪
-`${username:password@}` | [URL origin](username:password@)  | v3.1.0 🧪
 
 ※If `(data)` does not exist, it is treated as an empty string.  
 ※${protocol}//${hostname}${:port}${pathname}${search}${hash}  
@@ -144,30 +147,46 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
+## Text (for format functions)
+Set the value to ${text0}~${text9}.
+
+### Sample
+```
+Markdown escaped title:
+format = ${title.replaceAll(text1,text0)}
+${text0} = \$&
+${text1} = [*_\\`#+\-.!{}[\]()]
+
+Amazon.com shortened URL
+format = ${url.replace(text0,text1)}
+${text0} = ^(https?:\/\/www\.amazon\.(com|co\.jp))(\/.*)?(\/dp\/\w+)[\/\?#]?.*$
+${text1} = $1$4
+```
+
 ## Others
-+ Enable format2
-+ Enable extended context menu
-  + Enable format3 through format9.
-+ selection, link, image Set only format9 in the context menu
-+ Edit the context menu title
-  + Make the title of the context menu editable.
 + Decode the URL
   + Interprets percent encoding.
 + Decode the punycode
   + Interpret the punycode.
 + Copy format in text/html format
   + Copy not only text/plain but also text/html format.
++ Enable format functions
+  + Enable ${text0}~${text9}.
+  + Add function functionality to Format.
++ Newline character
+  + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Separate multiple tabs
   + Separate multiple tabs with a specified string.
   + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
-+ Newline character
-  + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Exclude pinned tabs
   + Exclude pinned tabs from the selected tabs.
-+ Enable multiple selection tabs
-  + If multiple tabs are selected in the browser, treat them as active tabs. (You can select multiple tabs by pressing Ctrl / Shift)
-+ Use English as the standard language
-  + Disable the localization setting to display in English. (This is an alternative to poor translation)
-+ Extended mode
++ Exclude hidden tabs
+  + Exclude hidden tabs from the selected tabs.
+  + Firefox only
++ Edit the context menu title
+  + Make the title of the context menu editable.
++ Set only format9 in specific context menu
+  + Selection, Link, Image Set only format9 in context menus.
++ Enable Extended mode
   + It opens up advanced features that are hidden in the standard mode.
 
