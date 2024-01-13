@@ -149,7 +149,7 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
-## Text (for format functions)
+## Text (for programmable copy)
 Set the value to ${text0}~${text9}.
 
 ### Sample
@@ -209,9 +209,8 @@ ${text0} = {"www.google.com":"Google","github.com":"GitHub"}
   + Interpret the punycode.
 + Copy format in text/html format
   + Copy not only text/plain but also text/html format.
-+ Enable format functions
++ Enable programmable copy
   + Enable ${text0}~${text9}.
-  + Add function functionality to Format.
 + Newline character
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Separate multiple tabs
