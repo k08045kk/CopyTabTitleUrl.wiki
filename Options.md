@@ -196,6 +196,9 @@ format = ${title.toLowerCase()}
   + `/^("[^"}]*"|'[^'}]*')$/`
 + You can access variables available in the format. 
   + Note that variables can be corrupted.
++ It does not support numerical calculations.
++ It does not support conditional branching.
++ For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
 
 
 ## Others
