@@ -166,8 +166,9 @@ Localize the days of the week
 format = ${text0[day]}
 ${text0} = ["日","月","火","水","木","金","土"]
 
-Convert title to lower case
-format = ${title.toLowerCase()}
+Branch processing for each site
+format = ${text0[hostname]}
+${text0} = {"www.google.com":"Google","github.com":"GitHub"}
 ```
 
 ### Remarks
