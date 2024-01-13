@@ -155,19 +155,48 @@ Set the value to ${text0}~${text9}.
 ### Sample
 ```
 Markdown escaped title:
-format = ${title.replaceAll(text1,text0)}
-${text0} = \$&
-${text1} = [*_\\`#+\-.!{}[\]()]
+format = ${title.replaceAll(text0,'\$&')}
+${text0} = [*_\\`#+\-.!{}[\]()]
 
 Amazon.com shortened URL
-format = ${url.replace(text0,text1)}
-${text0} = ^(https?:\/\/www\.amazon\.(com|co\.jp))(\/.*)?(\/dp\/\w+)[\/\?#]?.*$
-${text1} = $1$4
+format = ${url.replace(text0,"$1$2")}
+${text0} = ^(https?:\/\/www\.amazon\.(?:com|co\.jp))(?:\/.*)?(\/dp\/\w+)[\/\?#]?.*$
 
 Localize the days of the week
 format = ${text0[day]}
 ${text0} = ["日","月","火","水","木","金","土"]
+
+Convert title to lower case
+format = ${title.toLowerCase()}
 ```
+
+### Remarks
++ If parsing fails, leave the syntax as is.
+  + `${x}`->`${x}`
++ If an error occurs during execution, include the error.
+  + `${x}`->`${x}[Error: ....]`
++ The syntax must not contain whitespace.
+  + `${x.replace('abc', 'xyz')}`
+  + `                  ^       `
++ You can access array element.
+  + `${x[y]}`
++ You can access property values.
+  + `${x.length}`
++ You can function can be executed.
+  + `${x.toLowerCase()}`
+  + `${x.replace(text0,'\$&')}`
++ You can assign values.
+  + The value is not printed and can be reused in further processing.
+  + `${x=y}${x}`
++ Numeric constants accept only integer values.
+  + Please define it in a form that matches the following regular expression.
+  + `/^[+\-]?\d+$/`
++ String constants do not have escape processing. 
+  + Please define it in a form that matches the following regular expression.
+  + `/^("[^"}]*"|'[^'}]*')$/`
++ You can access variables available in the format. 
+  + Note that variables can be corrupted.
+
 
 ## Others
 + Decode the URL
