@@ -89,7 +89,6 @@ format          | description                           | version
 `${AAAA}`, `${aaaa}`    | A.M./P.M., a.m./p.m.          | v2.2.2 🧪
 `${W}`          | Sunday/Monday/Tuesday/Wednesday/Thursday/Friday/Saturday      | v2.2.2 🧪
 `${WWW}`        | Sun/Mon/Tue/Wed/Thu/Fri/Sat           | v2.2.2 🧪
-`${ampm}`       | 0=AM/1=PM                                 | v3.1.0 🧪
 `${day}`        | 0=Sun/1=Mon/2=Tue/3=Wed/4=Thu/5=Fri/6=Sat | v3.1.0 🧪
 
 ※`${yyyy}-${MM}-${dd}T${HH}:${mm}:${ss}.${SSS}`  
@@ -166,6 +165,10 @@ Localize the days of the week
 format = ${text0[day]}
 ${text0} = ["日","月","火","水","木","金","土"]
 
+Localize the AM/PM
+format = ${ampm=Math.div(H,12)}${text0[ampm]}
+${text0} = ["午前","午後"]
+
 Branch processing for each site
 format = ${text0[hostname]}
 ${text0} = {"www.google.com":"Google","github.com":"GitHub"}
@@ -197,7 +200,9 @@ ${text0} = {"www.google.com":"Google","github.com":"GitHub"}
   + `/^("[^"}]*"|'[^'}]*')$/`
 + You can access variables available in the format. 
   + Note that variables can be corrupted.
-+ It does not support numerical calculations.
++ Supports four arithmetic operations.
+  + `${x=Math.add(2,3)}` / `${x=Math.sub(2,3)}`
+  + `${x=Math.mol(2,3)}` / `${x=Math.div(2,3)}` / `${x=Math.mod(2,3)}`
 + It does not support conditional branching.
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
 
