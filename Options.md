@@ -71,7 +71,7 @@ format          | description                           | version
 `${LF}`, `${n}` | Line Feed (\n)                        | v1.1.1, v1.5.2
 `${TAB}`, `${t}`| Horizontal Tab (\t)                   | v0.0.9, v1.5.2
 `${$}`          | $                                     | v1.5.4
-`${xXX}`        | Specify the character code in hexadecimal of "XX".    | v----- 🧪
+<del>`${xXX}`</del> | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
 
 
 ### Date
@@ -169,9 +169,16 @@ Localize the AM/PM
 format = ${ampm=Math.div(H,12)}${text0[ampm]}
 ${text0} = ["午前","午後"]
 
+Control character output
+format = ${String.fromCodePoint(9)}
+
 Branch processing for each site
 format = ${text0[hostname]}
 ${text0} = {"www.google.com":"Google","github.com":"GitHub"}
+
+Control character output
+format = ${x=Math.eq(hostname,text0)}${Math.cond(x,"Google")}${Math.condn(x,"not Google")}
+${text0} = www.google.com
 ```
 
 ### Remarks
@@ -203,7 +210,12 @@ ${text0} = {"www.google.com":"Google","github.com":"GitHub"}
 + Supports four arithmetic operations.
   + `${x=Math.add(2,3)}` / `${x=Math.sub(2,3)}`
   + `${x=Math.mol(2,3)}` / `${x=Math.div(2,3)}` / `${x=Math.mod(2,3)}`
-+ It does not support conditional branching.
++ Supports conditional branching.
+  + `${x=Math.eq(2,3)}` / `${x=Math.neq('xyz','xyz')}`
+  + `${x=Math.lt(2,3)}` / `${x=Math.lte(2,3)}`
+  + `${x=Math.gt(2,3)}` / `${x=Math.gte(2,3)}`
+  + `${z=Math.and(x,y)}` / `${z=Math.or(x,y)}` / `${z=Math.not(x)}`
+  + `${Math.cond(true,"ABC")}` / `${Math.condn(x,"ABC")}`
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
 
 
