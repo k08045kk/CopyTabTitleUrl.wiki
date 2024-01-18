@@ -148,7 +148,7 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
-## Text (for programmable copy)
+## Text (for programmable copy 🧪)
 Set the value to ${text0}~${text9}.
 
 ### Sample
@@ -216,6 +216,8 @@ ${text0} = www.google.com
   + `${x=Math.gt(2,3)}` / `${x=Math.gte(2,3)}`
   + `${z=Math.and(x,y)}` / `${z=Math.or(x,y)}` / `${z=Math.not(x)}`
   + `${Math.cond(true,"ABC")}` / `${Math.condn(x,"ABC")}`
++ At this time, we disclaim all warranties including compatibility.
++ Please check the source code for details on this feature. (compiler.js)
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
 
 
