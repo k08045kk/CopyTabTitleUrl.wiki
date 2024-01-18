@@ -176,7 +176,7 @@ Branch processing for each site
 format = ${text0[hostname]}
 ${text0} = {"www.google.com":"Google","github.com":"GitHub"}
 
-Control character output
+Branch processing for each site
 format = ${x=Math.eq(hostname,text0)}${Math.cond(x,"Google")}${Math.condn(x,"not Google")}
 ${text0} = www.google.com
 ```
