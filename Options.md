@@ -1,4 +1,4 @@
-## Browser action (Tooltip)
+## Browser Action (Tooltip)
 + Show popup
   + Popup menu on browser action click
 + Use format2
@@ -12,14 +12,14 @@
 
 
 
-## Context menu
+## Context Menu
 Add an item to the right-click menu.
 
 If there is no selection, it will not be added to the context menu. If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
 
 
 
-## Shortcut
+## Keyboard Shortcut
 You can change the shortcut from the browser's standard shortcut edit screen for extensions. The default setting is [Alt+C]. Using the shortcut, you can use the functions set in format / format2 for the active tab.
 
 ※ Note that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.
@@ -148,8 +148,12 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
-## Text (for programmable copy 🧪)
-Set the value to ${text0}~${text9}.
+## Programmable 🧪
++ Enable programmable copy
+  + Use ${in.fn(arg1,arg2)}, ${out=in[idx]} 
+  + Use ${text0}~${text9}
+  + Use ${undefined}, ${null}, ${true}, ${false}, ${NaN}, ${Infinity}
+  + Use ${Math.fn()}, ${String.fn()}
 
 ### Sample
 ```
@@ -226,10 +230,10 @@ ${text0} = www.google.com
   + Interprets percent encoding.
 + Decode the punycode
   + Interpret the punycode.
++ Use Clipboard API [Firefox only]
+  + dom.event.clipboardevents.enabled=false Countermeasure.
 + Copy format in text/html format
   + Copy not only text/plain but also text/html format.
-+ Enable programmable copy
-  + Enable ${text0}~${text9}.
 + Newline character
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Separate multiple tabs
@@ -237,13 +241,15 @@ ${text0} = www.google.com
   + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
 + Exclude pinned tabs
   + Exclude pinned tabs from the selected tabs.
-+ Exclude hidden tabs
++ Exclude hidden tabs [Firefox only]
   + Exclude hidden tabs from the selected tabs.
-  + Firefox only
 + Edit the context menu title
   + Make the title of the context menu editable.
 + Set only format9 in specific context menu
   + Selection, Link, Image Set only format9 in context menus.
-+ Enable Extended mode
++ Use English
+  + The options screen is displayed in English.
++ Use Extended Edit Mode
++ Use Extended Mode
   + It opens up advanced features that are hidden in the standard mode.
 
