@@ -150,10 +150,10 @@ reStructuredText:
 
 ## Programmable 🧪
 + Enable programmable copy
-  + Use ${in.fn(arg1,arg2)}, ${out=in[idx]} 
-  + Use ${text0}~${text9}
-  + Use ${undefined}, ${null}, ${true}, ${false}, ${NaN}, ${Infinity}
-  + Use ${Math.fn()}, ${String.fn()}
+  + Enable ${in.fn(arg1,arg2)}, ${out=in[idx]} 
+  + Enable ${text0}~${text9}
+  + Enable ${undefined}, ${null}, ${true}, ${false}, ${NaN}, ${Infinity}
+  + Enable ${Math.fn()}, ${String.fn()}
 
 ### Sample
 ```
