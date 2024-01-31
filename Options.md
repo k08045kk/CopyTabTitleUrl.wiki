@@ -192,7 +192,7 @@ ${text0} = www.google.com
   + `${x}`->`${x}[Error: ....]`
 + The syntax must not contain whitespace.
   + `${x.replace('abc', 'xyz')}`
-  + `                  ^       `
+  + `            error ^       `
 + You can access array element.
   + `${x[y]}`
 + You can access property values.
