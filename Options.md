@@ -2,7 +2,7 @@
 + Show popup
   + Popup menu on browser action click
 + Use format2
-+ Use menu edited titles
++ Use context menu title
 + Show format tooltip
 + Copy format
   + Copy format with browser action click
