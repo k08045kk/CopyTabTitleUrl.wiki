@@ -1,13 +1,13 @@
 ## Browser Action (Tooltip)
 + Show popup
-  + Popup menu on browser action click
-+ Use format2
-+ Use context menu title
-+ Show format tooltip
+  + Use format2
+    + Include format2 in the popup.
+  + Use context menu title
+  + Show format tooltip
+    + Set format in the title attribute.
 + Copy format
-  + Copy format with browser action click
-+ Show completion popup
-  + Show notification when copying
+  + Show completion popup
+    + Show notification when copying
 
 
 
@@ -230,10 +230,11 @@ ${text0} = www.google.com
   + Interprets percent encoding.
 + Decode the punycode
   + Interpret the punycode.
-+ Use Clipboard API [Firefox only]
++ Use Clipboard API (Firefox only)
   + dom.event.clipboardevents.enabled=false Countermeasure.
 + Copy format in text/html format
   + Copy not only text/plain but also text/html format.
+  + When matching the regular expression /<.+>/
 + Newline character
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Separate multiple tabs
@@ -241,7 +242,7 @@ ${text0} = www.google.com
   + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
 + Exclude pinned tabs
   + Exclude pinned tabs from the selected tabs.
-+ Exclude hidden tabs [Firefox only]
++ Exclude hidden tabs (Firefox only)
   + Exclude hidden tabs from the selected tabs.
 + Edit the context menu title
   + Make the title of the context menu editable.
