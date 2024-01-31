@@ -168,7 +168,7 @@ format          | description                           | version
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
 `${String.fn()}`| string functions                      | v3.1.0 🧪
 
-Math.fn(): add / sub / mul / div / mod / lt / lte / gt / gte / cond / condn /eq / neq / and / or / not  
+Math.fn(): add / sub / mul / div / mod / lt / lte / gt / gte / cond / condn / eq / neq / and / or / not  
 String.fn(): fromCharCode / fromCodePoint  
 
 ### Function
