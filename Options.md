@@ -148,8 +148,8 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
-## Programmable 🧪
-+ Enable programmable copy
+## Programmable Format 🧪
++ Enable programmable format
   + Enable ${in.fn(arg1,arg2)}, ${out=in[idx]} 
   + Enable ${text0}~${text9}
   + Enable ${undefined}, ${null}, ${true}, ${false}, ${NaN}, ${Infinity}
