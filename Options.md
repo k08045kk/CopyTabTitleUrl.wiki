@@ -150,10 +150,41 @@ reStructuredText:
 
 ## Programmable Format 🧪
 + Enable programmable format
-  + Enable ${in.fn(arg1,arg2)}, ${out=in[idx]} 
-  + Enable ${text0}~${text9}
-  + Enable ${undefined}, ${null}, ${true}, ${false}, ${NaN}, ${Infinity}
-  + Enable ${Math.fn()}, ${String.fn()}
+
+### Value
+format          | description                           | version
+---             | ---                                   | ---
+`${undefined}`  | 'undefined' (String)                  | v3.1.0 🧪
+`${null}`       | 'null' (String)                       | v3.1.0 🧪
+`${true}`       | true (Boolean)                        | v3.1.0 🧪
+`${false}`      | false (Boolean)                       | v3.1.0 🧪
+`${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
+`${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
+`${text0}` - `${text9}` | text data                     | v3.1.0 🧪
+
+### Control Function
+format          | description                           | version
+---             | ---                                   | ---
+`${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
+`${String.fn()}`| string functions                      | v3.1.0 🧪
+
+Math: add / sub / mul / div / mod / lt / lte / gt / gte / cond / condn /eq / neq / and / or / not  
+String: fromCharCode / fromCodePoint  
+
+### Function
+format          | description                           | version
+---             | ---                                   | ---
+`${in}`         | string                                | v3.1.0 🧪
+`${integer}`    | Number. <br>Only integer values are allowed.   | v3.1.0 🧪
+`${"string"}`, `${'string'}` | String. <br>"}" cannot be used. <br>There is also no escape processing.   | v3.1.0 🧪
+`${out=in}`     | Assignment. No output is produced. <br>Assignment to reserved words is not possible.   | v3.1.0 🧪
+`${in[idx]}`, `${in[key]}`  | Accessing array and object.            | v3.1.0 🧪
+`${in.fn}`      | property access                       | v3.1.0 🧪
+`${in.fn(arg1,arg2)}` | Function. Up to 2 arguments.    | v3.1.0 🧪
+
+in.fn: length  
+in.fn(): replace / replaceAll / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
+see https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
 
 ### Sample
 ```
