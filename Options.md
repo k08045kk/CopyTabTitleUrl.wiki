@@ -172,7 +172,8 @@ format          | description                           | version
 `${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 🧪
 
-※ Types are automatically converted. (Example: `${Math.not(false)}`, `${Math.not("false")}`,  `${Math.not(0)}` // output: true)  
+※ Types are automatically converted.  
+　Example: `${Math.not(false)}`, `${Math.not("false")}`,  `${Math.not(0)}` // output: true  
 ※1: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]? \d+$/`  
 ※2: String values should be defined in a form that matches the following regular expression: `/^("[^"}]*"|'[^'}]*')$/`  
 
