@@ -15,14 +15,22 @@
 ## Context Menu
 Add an item to the right-click menu.
 
-If there is no selection, it will not be added to the context menu. If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
+If there is no selection, it will not be added to the context menu.  
+If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
 
 
 
 ## Keyboard Shortcut
-You can change the shortcut from the browser's standard shortcut edit screen for extensions. The default setting is [Alt+C]. Using the shortcut, you can use the functions set in format / format2 for the active tab.
+You can change the shortcut from the browser's standard shortcut edit screen for extensions.  
 
-※ Note that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.
++ Chrome: chrome://extensions/shortcuts
++ Firefox: [about:addons] > [⚙] > [Manage Extension Shortcuts]
+
+The default setting for format is [Alt+C]. The initial setting for format2 is none.  
+Using the shortcut, you can use the functions set in format / format2 for the active tab.
+
+※ Note: that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
+※ Note: `${text}` and similar formats are not available as keyboard shortcuts.
 
 
 ## Format
