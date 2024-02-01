@@ -191,7 +191,7 @@ String.fn(): fromCharCode / fromCodePoint
 format          | description                           | version
 ---             | ---                                   | ---
 `${in}`<br>Example: `${title}`         | value                                 | v3.1.0 🧪
-`${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced. Assignment to reserved words is not possible. | v3.1.0 🧪
+`${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced.<br>Assignment to reserved words is not possible. ※1 | v3.1.0 🧪
 `${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}` | Accessing Array and Object. | v3.1.0 🧪
 `${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪
 `${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪
@@ -199,7 +199,8 @@ format          | description                           | version
 in.fn: length  
 in.fn(): replace / replaceAll / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
 see https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String  
-
+※1: Reserved words (reserved words may increase in the future)  
+　　Math, String, true, false, null, undefined, NaN, Infinity, $, title, url  
 
 ### Sample
 ```
