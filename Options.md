@@ -173,8 +173,8 @@ format          | description                           | version
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 🧪
 
 ※ Types are automatically converted. (Example: `${Math.not(false)}`, `${Math.not("false")}`,  `${Math.not(0)}` // output: true)  
-※1: String values should be defined in a form that matches the following regular expression: `/^("[^"}]*"|'[^'}]*')$/`  
-※2: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]? \d+$/`  
+※1: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]? \d+$/`  
+※2: String values should be defined in a form that matches the following regular expression: `/^("[^"}]*"|'[^'}]*')$/`  
 
 
 ### System Function
