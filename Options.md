@@ -3,6 +3,7 @@
   + Use format2
     + Include format2 in the popup.
   + Use context menu title
+    + [Edit the context menu title] must be enabled.
   + Show format tooltip 🧪
     + Set format in the title attribute.
 + Copy format
