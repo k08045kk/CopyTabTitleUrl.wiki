@@ -255,7 +255,7 @@ ${text0} = www.google.com
 ## Others
 + Decode the URL
   + Interprets percent encoding.
-+ Decode the punycode
++ Decode the punycode 🧪
   + Interpret the punycode.
 + Use Clipboard API (Firefox only) 🧪
   + dom.event.clipboardevents.enabled=false Countermeasure.
