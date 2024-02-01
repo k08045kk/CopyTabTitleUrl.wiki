@@ -9,7 +9,7 @@
   + Show completion popup
     + Show notification when copying
 
-※ Note: `${text}` and similar formats are not available as Browser Action.  
+※ Note: ${text} and similar formats have some limitations in Browser Action functionality.  
 
 
 
@@ -31,7 +31,7 @@ The default setting for format is [Alt+C]. The initial setting for format2 is no
 Using the shortcut, you can use the functions set in format / format2 for the active tab.
 
 ※ Note: that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
-※ Note: `${text}` and similar formats are not available as Keyboard Shortcuts.  
+※ Note: ${text} and similar formats have some limitations in Keyboard Shortcut functionality.  
 
 
 
