@@ -3,7 +3,7 @@
   + Use format2
     + Include format2 in the popup.
   + Use context menu title
-  + Show format tooltip
+  + Show format tooltip 🧪
     + Set format in the title attribute.
 + Copy format
   + Show completion popup
@@ -55,7 +55,7 @@ format          | description                           | version
 ---             | ---                                   | ---
 `${title}`      | Page title                            | v0.0.7
 `${url}`        | Page URL                              | v0.0.7
-<del>`${markdown}`</del>   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0
+<del>`${markdown}`</del>   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0 🧪
 `${text}`       | Selected text or page title (※1)     | v1.5.2
 `${selectedText}`       | Selected text or blank text (※1)     | v2.2.1 🧪
 `${linkText}`   | Link text or page title (※2)         | v2.1.0 (Firefox only)
@@ -66,7 +66,7 @@ format          | description                           | version
 `${linkSrcUrl}` | Link URL or "src" URL or page URL (※1,2,3)   | v2.2.0 🧪
 `${srcLinkUrl}` | "src" URL or link URL or page URL (※1,2,3)   | v2.2.0 🧪
 `${index}`      | Serial number from 0 per window       | v1.5.2
-`${tabId}`, `$(id}`     | Tab ID                        | v2.1.0 🧪, v1.5.2
+`${tabId}`, `$(id}`     | Tab ID                        | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
 `${favIconUrl}` | Favicon URL (※4)                     | v1.6.0 🧪
 
@@ -196,7 +196,7 @@ String.fn(): fromCharCode / fromCodePoint
 ### Value Function
 format          | description                           | version
 ---             | ---                                   | ---
-`${in}`<br>Example: `${title}`         | value                                 | v3.1.0 🧪
+`${in}`<br>Example: `${title}`         | value          | v3.1.0 🧪
 `${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced.<br>Assignment to reserved words is not possible. ※1 | v3.1.0 🧪
 `${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}` | Accessing Array and Object. | v3.1.0 🧪
 `${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪
@@ -257,9 +257,9 @@ ${text0} = www.google.com
   + Interprets percent encoding.
 + Decode the punycode
   + Interpret the punycode.
-+ Use Clipboard API (Firefox only)
++ Use Clipboard API (Firefox only) 🧪
   + dom.event.clipboardevents.enabled=false Countermeasure.
-+ Copy format in text/html format
++ Copy format in text/html format 🧪
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression /<.+>/
 + Newline character
@@ -273,7 +273,7 @@ ${text0} = www.google.com
   + Exclude hidden tabs from the selected tabs.
 + Edit the context menu title
   + Make the title of the context menu editable.
-+ Set only format9 in specific context menu
++ Set only format9 in specific context menu 🧪
   + Selection, Link, Image Set only format9 in context menus.
 + Use English
   + The options screen is displayed in English.
