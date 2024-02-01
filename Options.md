@@ -10,7 +10,7 @@
   + Show completion popup
     + Show notification when copying
 
-※ Note: ${text} and similar formats have some limitations in Browser Action functionality.  
+※ Note: `${text}` and similar formats have some limitations in Browser Action functionality.  
 
 
 
@@ -31,8 +31,8 @@ You can change the shortcut from the browser's standard shortcut edit screen for
 The default setting for format is [Alt+C]. The initial setting for format2 is none.  
 Using the shortcut, you can use the functions set in format / format2 for the active tab.
 
-※ Note: that [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
-※ Note: ${text} and similar formats have some limitations in Keyboard Shortcut functionality.  
+※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
+※ Note: `${text}` and similar formats have some limitations in Keyboard Shortcut functionality.  
 
 
 
