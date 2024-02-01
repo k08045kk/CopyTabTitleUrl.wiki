@@ -247,6 +247,8 @@ ${text0} = www.google.com
   + `${x.replace('abc', 'xyz')}`
   + `            error ^       `
 + Note that assignment breaks existing variables.
++ Compilation of separator is performed only once, at the beginning.
+  + This feature comes into play when setting initial values.
 + At this time, we disclaim all warranties including compatibility.
 + Please check the source code for details on this feature. (compiler.js)
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
