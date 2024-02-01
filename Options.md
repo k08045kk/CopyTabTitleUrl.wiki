@@ -159,18 +159,25 @@ reStructuredText:
 ## Programmable Format 🧪
 + Enable programmable format
 
-### Value
+### Literal / Value
 format          | description                           | version
 ---             | ---                                   | ---
+`${integer}` ※1<br>Example: `${123}`, `${-1}` | Number<br>Only integer values are allowed. | v3.1.0 🧪
+`${"string"}`, `${'string'}` ※2<br>Example: `${"文字列"}` | String<br>"}" cannot be used. There is also no escape processing. | v3.1.0 🧪
 `${undefined}`  | 'undefined' (String)                  | v3.1.0 🧪
 `${null}`       | 'null' (String)                       | v3.1.0 🧪
 `${true}`       | true (Boolean)                        | v3.1.0 🧪
 `${false}`      | false (Boolean)                       | v3.1.0 🧪
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
 `${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
-`${text0}` - `${text9}` | text data                     | v3.1.0 🧪
+`${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 🧪
 
-### Control Function
+※ Types are automatically converted. (Example: `${Math.not(false)}`, `${Math.not("false")}`,  `${Math.not(0)}` // output: true)  
+※1: String values should be defined in a form that matches the following regular expression: `/^("[^"}]*"|'[^'}]*')$/`  
+※2: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]? \d+$/`  
+
+
+### System Function
 format          | description                           | version
 ---             | ---                                   | ---
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
@@ -179,20 +186,20 @@ format          | description                           | version
 Math.fn(): add / sub / mul / div / mod / lt / lte / gt / gte / cond / condn / eq / neq / and / or / not  
 String.fn(): fromCharCode / fromCodePoint  
 
-### Function
+
+### Value Function
 format          | description                           | version
 ---             | ---                                   | ---
-`${in}`         | string                                | v3.1.0 🧪
-`${integer}`    | Number. <br>Only integer values are allowed.   | v3.1.0 🧪
-`${"string"}`, `${'string'}` | String. <br>"}" cannot be used. <br>There is also no escape processing.   | v3.1.0 🧪
-`${out=in}`     | Assignment. No output is produced. <br>Assignment to reserved words is not possible.   | v3.1.0 🧪
-`${in[idx]}`, `${in[key]}`  | Accessing array and object.            | v3.1.0 🧪
-`${in.fn}`      | property access                       | v3.1.0 🧪
-`${in.fn(arg1,arg2)}` | Function. Up to 2 arguments.    | v3.1.0 🧪
+`${in}`<br>Example: `${title}`         | value                                 | v3.1.0 🧪
+`${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced. Assignment to reserved words is not possible. | v3.1.0 🧪
+`${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}` | Accessing Array and Object. | v3.1.0 🧪
+`${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪
+`${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪
 
 in.fn: length  
 in.fn(): replace / replaceAll / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
-see https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
+see https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String  
+
 
 ### Sample
 ```
@@ -204,8 +211,8 @@ Amazon.com shortened URL
 format = ${url.replace(text0,"$1$2")}
 ${text0} = ^(https?:\/\/www\.amazon\.(?:com|co\.jp))(?:\/.*)?(\/dp\/\w+)[\/\?#]?.*$
 
-Localize the days of the week
-format = ${text0[day]}
+Localize the day of week
+format = ${text0[dayOfWeek]}
 ${text0} = ["日","月","火","水","木","金","土"]
 
 Localize the AM/PM
@@ -232,33 +239,7 @@ ${text0} = www.google.com
 + The syntax must not contain whitespace.
   + `${x.replace('abc', 'xyz')}`
   + `            error ^       `
-+ You can access array element.
-  + `${x[y]}`
-+ You can access property values.
-  + `${x.length}`
-+ You can function can be executed.
-  + `${x.toLowerCase()}`
-  + `${x.replace(text0,'\$&')}`
-+ You can assign values.
-  + The value is not printed and can be reused in further processing.
-  + `${x=y}${x}`
-+ Numeric constants accept only integer values.
-  + Please define it in a form that matches the following regular expression.
-  + `/^[+\-]?\d+$/`
-+ String constants do not have escape processing. 
-  + Please define it in a form that matches the following regular expression.
-  + `/^("[^"}]*"|'[^'}]*')$/`
-+ You can access variables available in the format. 
-  + Note that variables can be corrupted.
-+ Supports four arithmetic operations.
-  + `${x=Math.add(2,3)}` / `${x=Math.sub(2,3)}`
-  + `${x=Math.mol(2,3)}` / `${x=Math.div(2,3)}` / `${x=Math.mod(2,3)}`
-+ Supports conditional branching.
-  + `${x=Math.eq(2,3)}` / `${x=Math.neq('xyz','xyz')}`
-  + `${x=Math.lt(2,3)}` / `${x=Math.lte(2,3)}`
-  + `${x=Math.gt(2,3)}` / `${x=Math.gte(2,3)}`
-  + `${z=Math.and(x,y)}` / `${z=Math.or(x,y)}` / `${z=Math.not(x)}`
-  + `${Math.cond(true,"ABC")}` / `${Math.condn(x,"ABC")}`
++ Note that assignment breaks existing variables.
 + At this time, we disclaim all warranties including compatibility.
 + Please check the source code for details on this feature. (compiler.js)
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
