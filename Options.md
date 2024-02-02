@@ -67,25 +67,29 @@ format          | description                           | version
 `${linkSrcUrl}` | Link URL or "src" URL or page URL (※1,2,3)   | v2.2.0 🧪
 `${srcLinkUrl}` | "src" URL or link URL or page URL (※1,2,3)   | v2.2.0 🧪
 `${index}`      | Serial number from 0 per window       | v1.5.2
-`${tabId}`, `$(id}`     | Tab ID                        | v2.1.0 🧪, v1.5.2 🧪
+`${tabId}`, `$(id}`🗑️  | Tab ID                        | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
 `${favIconUrl}` | Favicon URL (※4)                     | v1.6.0 🧪
 
 ※1: Used in the selection context menus.  
 ※2: Used in the link context menu.  
 ※3: Used in the image context menu.  
-※4: If it does not exist, output `undefined`.
+※4: If it does not exist, output `undefined`.  
+※🗑️ Deprecated: `${TITLE}`, `${URL}`, `${ENTER}`, `${TEXT}`, `${INDEX}`, `${id}`, `${ID}`  
+
 
 
 ### Character code
 format          | description                           | version
 ---             | ---                                   | ---
 `${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
-`${CR}`, `${r}` | Carriage Return (\r)                  | v1.1.1, v1.5.2
-`${LF}`, `${n}` | Line Feed (\n)                        | v1.1.1, v1.5.2
-`${TAB}`, `${t}`| Horizontal Tab (\t)                   | v0.0.9, v1.5.2
+`${CR}`, `${r}`🗑️  | Carriage Return (\r)                  | v1.1.1, v1.5.2
+`${LF}`, `${n}`🗑️  | Line Feed (\n)                        | v1.1.1, v1.5.2
+`${TAB}`, `${t}`🗑️ | Horizontal Tab (\t)                   | v0.0.9, v1.5.2
 `${$}`          | $                                     | v1.5.4
 <del>`${xXX}`</del> | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
+
+※🗑️ Deprecated: `${\r}`,  `${\n}`, `${\t}`,  `${r}`,  `${n}`, `${t}`, `${cr}`, `${lf}`,  `${tab}`  
 
 
 ### Date
@@ -104,8 +108,8 @@ format          | description                           | version
 `${W}`          | Sunday/Monday/Tuesday/Wednesday/Thursday/Friday/Saturday      | v2.2.2 🧪
 `${WWW}`        | Sun/Mon/Tue/Wed/Thu/Fri/Sat           | v2.2.2 🧪
 `${day}`, `${dayOfWeek}`| 0=Sun/1=Mon/2=Tue/3=Wed/4=Thu/5=Fri/6=Sat | v3.1.0 🧪
-`${Time}`       | Elapsed time since epoch (milliseconds)   | v3.1.0 🧪
-`${TimezoneOffset}`| minute offset from UTC             | v3.1.0 🧪
+`${time}`       | Elapsed time since epoch (milliseconds)   | v3.1.0 🧪
+`${timezoneOffset}`| minute offset from UTC             | v3.1.0 🧪
 
 ※`${yyyy}-${MM}-${dd}T${HH}:${mm}:${ss}.${SSS}`  
 　`2020-04-03T00:48:23.456`
