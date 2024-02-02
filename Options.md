@@ -136,7 +136,7 @@ format          | description                           | version
 ※If `(data)` does not exist, it is treated as an empty string.  
 ※${protocol}//${hostname}${:port}${pathname}${search}${hash}  
 　`https://example.com:80/path/file?key=value&query#fragment`  
-※[window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)
+※ [window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)
 
 
 ### Sample
@@ -200,7 +200,10 @@ format          | description                           | version
 Math.fn(): add / sub / mul / div / mod / and / or / not  
 Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
 String.fn(): fromCharCode / fromCodePoint  
+　　see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 Date.fn(): toDateString / toISOString / toString / toTimeString / toUTCString / toLocaleDateString / toLocaleString / toLocaleTimeString  
+　　see [Date - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date)
+
 
 
 ### Value Function
@@ -214,7 +217,7 @@ format          | description                           | version
 
 in.fn: length  
 in.fn(): replace / replaceAll / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
-see https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String  
+see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 ※1: Reserved words (reserved words may increase in the future)  
 　　Math, String, true, false, null, undefined, NaN, Infinity, $, title, url  
 
