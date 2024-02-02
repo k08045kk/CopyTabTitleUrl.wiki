@@ -104,6 +104,8 @@ format          | description                           | version
 `${W}`          | Sunday/Monday/Tuesday/Wednesday/Thursday/Friday/Saturday      | v2.2.2 🧪
 `${WWW}`        | Sun/Mon/Tue/Wed/Thu/Fri/Sat           | v2.2.2 🧪
 `${day}`, `${dayOfWeek}`| 0=Sun/1=Mon/2=Tue/3=Wed/4=Thu/5=Fri/6=Sat | v3.1.0 🧪
+`${Time}`       | Elapsed time since epoch (milliseconds)   | v3.1.0 🧪
+`${TimezoneOffset}`| minute offset from UTC             | v3.1.0 🧪
 
 ※`${yyyy}-${MM}-${dd}T${HH}:${mm}:${ss}.${SSS}`  
 　`2020-04-03T00:48:23.456`
@@ -189,9 +191,12 @@ format          | description                           | version
 ---             | ---                                   | ---
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
 `${String.fn()}`| string functions                      | v3.1.0 🧪
+`${Date.fn()}`  | date functions                        | v3.1.0 🧪
 
-Math.fn(): add / sub / mul / div / mod / lt / lte / gt / gte / cond / condn / eq / neq / and / or / not  
+Math.fn(): add / sub / mul / div / mod / and / or / not  
+Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
 String.fn(): fromCharCode / fromCodePoint  
+Date.fn(): toDateString / toISOString / toString / toTimeString / toUTCString / toLocaleDateString / toLocaleString / toLocaleTimeString  
 
 
 ### Value Function
