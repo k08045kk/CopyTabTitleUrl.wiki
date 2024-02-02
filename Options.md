@@ -91,9 +91,9 @@ format          | description                           | version
 ### Date
 format          | description                           | version
 ---             | ---                                   | ---
-`${yyyy}`, `${yy}`      | year                          | v1.5.4
+`${yyyy}`, `${yy}`, `${y}`<br>`${YYYY}`, `${YY}`, `${Y}`| year | v1.5.4, v3.1.0
 `${MM}`, `${M}` | month                                 | v1.5.4
-`${dd}`, `${d}` | day                                   | v1.5.4
+`${dd}`, `${d}`<br>`${DD}`, `${D}` | day of month       | v1.5.4, v3.1.0
 `${HH}`, `${H}` | hours (24 hours)                      | v1.5.4
 `${hh}`, `${h}` | hours (12 hours)                      | v1.5.4
 `${mm}`, `${m}` | minutes                               | v1.5.4
