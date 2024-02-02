@@ -90,6 +90,7 @@ format          | description                           | version
 <del>`${xXX}`</del> | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
 
 ※🗑️ Deprecated: `${\r}`,  `${\n}`, `${\t}`,  `${r}`,  `${n}`, `${t}`, `${cr}`, `${lf}`,  `${tab}`  
+※ In particular, the use of `${tab}` is discouraged. (because it may be used in Programmable Format)  
 
 
 ### Date
@@ -183,6 +184,8 @@ format          | description                           | version
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
 `${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 🧪
+`${tabs.length}` | Total number of tabs to copy         | v3.1.0 🧪
+`${tab.prop}`   | chrome.tabs.Tab                       | v3.1.0 🧪
 
 ※ Types are automatically converted.  
 　Example: `${Math.not(false)}`, `${Math.not("false")}`,  `${Math.not(0)}` // output: true  
@@ -197,7 +200,7 @@ format          | description                           | version
 `${String.fn()}`| string functions                      | v3.1.0 🧪
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪
 
-Math.fn(): add / sub / mul / div / mod / and / or / not  
+Math.fn(): add / sub / mul / div / mod / and / or / not /random  
 Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
 String.fn(): fromCharCode / fromCodePoint  
 　　see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
