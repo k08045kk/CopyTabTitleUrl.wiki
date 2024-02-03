@@ -135,8 +135,8 @@ format          | description                           | version
 `${hash}`       | (#hash)                               | v1.5.6
 
 ※If `(data)` does not exist, it is treated as an empty string.  
-※${protocol}//${hostname}${:port}${pathname}${search}${hash}  
-　`https://example.com:80/path/file?key=value&query#fragment`  
+※${protocol}//${host}${pathname}${search}${hash}  
+　`https://example.com/path/file?key=value&query#hash`  
 ※ [window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)
 
 
