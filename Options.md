@@ -57,24 +57,26 @@ format          | description                           | version
 `${title}`      | Page title                            | v0.0.7
 `${url}`        | Page URL                              | v0.0.7
 <del>`${markdown}`</del>   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0 🧪
-`${text}`       | Selected text or page title (※1)     | v1.5.2
-`${selectedText}`       | Selected text or blank text (※1)     | v2.2.1 🧪
-`${linkText}`   | Link text or page title (※2)         | v2.1.0 (Firefox only)
-`${linkUrl}`, `${link}` | Link URL or page URL (※2)    | v2.1.0
-`${src}`        | "src" URL or page URL (※3)           | v2.1.0
-`${linkSelectionTitle}` | Link text or selected text or page title (※1,2)      | v2.2.0 🧪
-`${selectionLinkTitle}` | Selected text or link text or page title (※1,2)      | v2.2.0 🧪
-`${linkSrcUrl}` | Link URL or "src" URL or page URL (※1,2,3)   | v2.2.0 🧪
-`${srcLinkUrl}` | "src" URL or link URL or page URL (※1,2,3)   | v2.2.0 🧪
+`${frameUrl}`   | Frame URL or page URL (※1)           | v3.1.0 🧪
+`${text}`       | Selected text or page title (※2)     | v1.5.2
+`${selectedText}`       | Selected text or blank text (※2)     | v2.2.1 🧪
+`${linkText}`   | Link text or page title (※3)         | v2.1.0 (Firefox only)
+`${linkUrl}`, `${link}` | Link URL or page URL (※3)    | v2.1.0
+`${src}`        | "src" URL or page URL (※4)           | v2.1.0
+`${linkSelectionTitle}` | Link text or selected text or page title (※2,3)      | v2.2.0 🧪
+`${selectionLinkTitle}` | Selected text or link text or page title (※2,3)      | v2.2.0 🧪
+`${linkSrcUrl}` | Link URL or "src" URL or page URL (※2,3,4)   | v2.2.0 🧪
+`${srcLinkUrl}` | "src" URL or link URL or page URL (※2,3,4)   | v2.2.0 🧪
 `${index}`      | Serial number from 0 per window       | v1.5.2
-`${tabId}`, `$(id}`🗑️  | Tab ID                        | v2.1.0 🧪, v1.5.2 🧪
+`${tabId}`, `$(id}`🗑️  | Tab ID                         | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
-`${favIconUrl}` | Favicon URL (※4)                     | v1.6.0 🧪
+`${favIconUrl}` | Favicon URL (※5)                     | v1.6.0 🧪
 
-※1: Used in the selection context menus.  
-※2: Used in the link context menu.  
-※3: Used in the image context menu.  
-※4: If it does not exist, output `undefined`.  
+※1: Used in the context menus.  
+※2: Used in the selection context menus.  
+※3: Used in the link context menu.  
+※4: Used in the image context menu.  
+※5: If it does not exist, output `undefined`.  
 ※🗑️ Deprecated: `${TITLE}`, `${URL}`, `${ENTER}`, `${TEXT}`, `${INDEX}`, `${id}`, `${ID}`  
 
 
