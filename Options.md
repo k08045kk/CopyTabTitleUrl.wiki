@@ -190,7 +190,7 @@ format          | description                           | version
 ※ Types are automatically converted.  
 　Example: `${Math.not(false)}`, `${Math.not("false")}`, `${Math.not(0)}`, `${Math.not(-0)}`,  
 　　　　　　`${Math.not(null)}`,  `${Math.not(undefined)}`,  `${Math.not(NaN)}` // output: true  
-※1: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]? \d+$/`  
+※1: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]?\d+$/`  
 ※2: String values should be defined in a form that matches the following regular expression: `/^("[^"}]*"|'[^'}]*')$/`  
 ※3: see https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/tabs/Tab  
 
