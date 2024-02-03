@@ -298,6 +298,8 @@ ${text0} = www.google.com
 + Use English
   + The options screen is displayed in English.
 + Use Extended Edit Mode
+  + Edit the target in the context menu of [Title and URL][Title][URL].
+  + Edit the format of [title and URL][title][URL].
 + Use Extended Mode
   + It opens up advanced features that are hidden in the standard mode.
 
