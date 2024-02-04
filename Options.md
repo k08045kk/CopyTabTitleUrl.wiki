@@ -59,7 +59,7 @@ format          | description                           | version
 <del>`${markdown}`</del>   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0 🧪
 `${frameUrl}`   | Frame URL or page URL (※1)           | v3.1.0 🧪
 `${text}`       | Selected text or page title (※2)     | v1.5.2
-`${selectionText}`, `${selectedText}`       | Selected text or blank text (※2)     | v2.2.1, v3.1.0 🧪
+`${selectionText}`, `${selectedText}`🗑️ | Selected text or blank text (※2)   | v2.2.1, v3.1.0 🧪
 `${linkText}`   | Link text or page title (※3)         | v2.1.0 (Firefox only)
 `${linkUrl}`, `${link}` | Link URL or page URL (※3)    | v2.1.0
 `${src}`        | "src" URL or page URL (※4)           | v2.1.0
@@ -76,7 +76,7 @@ format          | description                           | version
 ※2: Used in the selection context menus.  
 ※3: Used in the link context menu.  
 ※4: Used in the image context menu.  
-※🗑️ Deprecated: `${TITLE}`, `${URL}`, `${ENTER}`, `${TEXT}`, `${INDEX}`, `${id}`, `${ID}`  
+※🗑️ Deprecated: `${TITLE}`, `${URL}`, `${ENTER}`, `${TEXT}`, `${selectedText}`, `${INDEX}`, `${id}`, `${ID}`  
 
 
 
