@@ -2,7 +2,7 @@
 + Show popup
   + Use format2
     + Include format2 in the popup.
-  + Use context menu title
+  + Use context menu title 🧪
     + [Edit the context menu title] must be enabled.
   + Show format tooltip 🧪
     + Set format in the title attribute.
@@ -56,18 +56,18 @@ format          | description                           | version
 ---             | ---                                   | ---
 `${title}`      | Page title                            | v0.0.7
 `${url}`        | Page URL                              | v0.0.7
-<del>`${markdown}`</del>   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0 🧪
+<del>`${markdown}`</del>🗑️   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0 🧪
 `${frameUrl}`   | Frame URL or page URL (※1)           | v3.1.0 🧪
-`${text}`       | Selected text or page title (※2)     | v1.5.2
+`${text}`       | Selected text or page title (※2)     | v1.5.2 🧪
 `${selectionText}`, `${selectedText}`🗑️ | Selected text or blank text (※2)   | v2.2.1, v3.1.0 🧪
-`${linkText}`   | Link text or page title (※3)         | v2.1.0 (Firefox only)
-`${linkUrl}`, `${link}` | Link URL or page URL (※3)    | v2.1.0
-`${src}`        | "src" URL or page URL (※4)           | v2.1.0
+`${linkText}`   | Link text or page title (※3)         | v2.1.0 🧪 (Firefox only)
+`${linkUrl}`, `${link}` | Link URL or page URL (※3)    | v2.1.0 🧪
+`${src}`        | "src" URL or page URL (※4)           | v2.1.0 🧪
 `${linkSelectionTitle}` | Link text or selected text or page title (※2,3)      | v2.2.0 🧪
 `${selectionLinkTitle}` | Selected text or link text or page title (※2,3)      | v2.2.0 🧪
 `${linkSrcUrl}` | Link URL or "src" URL or page URL (※2,3,4)   | v2.2.0 🧪
 `${srcLinkUrl}` | "src" URL or link URL or page URL (※2,3,4)   | v2.2.0 🧪
-`${index}`      | Serial number from 0 per window       | v1.5.2
+`${index}`      | Serial number from 0 per window       | v1.5.2 🧪
 `${tabId}`, `$(id}`🗑️  | Tab ID                         | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
 `${favIconUrl}` | Favicon URL or blank text             | v1.6.0, v3.1.0 🧪
@@ -84,11 +84,11 @@ format          | description                           | version
 format          | description                           | version
 ---             | ---                                   | ---
 `${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
-`${CR}`, `${r}`🗑️  | Carriage Return (\r)                  | v1.1.1, v1.5.2
-`${LF}`, `${n}`🗑️  | Line Feed (\n)                        | v1.1.1, v1.5.2
-`${TAB}`, `${t}`🗑️ | Horizontal Tab (\t)                   | v0.0.9, v1.5.2
+`${CR}`, `${r}`🗑️  | Carriage Return (\r)                  | v1.1.1, v1.5.2 🧪
+`${LF}`, `${n}`🗑️  | Line Feed (\n)                        | v1.1.1, v1.5.2 🧪
+`${TAB}`, `${t}`🗑️ | Horizontal Tab (\t)                   | v0.0.9, v1.5.2 🧪
 `${$}`          | $                                     | v1.5.4
-<del>`${xXX}`</del> | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
+<del>`${xXX}`</del>🗑️ | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
 
 ※🗑️ Deprecated: `${\r}`,  `${\n}`, `${\t}`,  `${r}`,  `${n}`, `${t}`, `${cr}`, `${lf}`,  `${tab}`  
 ※ In particular, the use of `${tab}` is discouraged. (because it may be used in Programmable Format)  
@@ -97,14 +97,14 @@ format          | description                           | version
 ### Date
 format          | description                           | version
 ---             | ---                                   | ---
-`${yyyy}`, `${yy}`, `${y}`<br>`${YYYY}`, `${YY}`, `${Y}`| year | v1.5.4, v3.1.0
-`${MM}`, `${M}` | month                                 | v1.5.4
-`${dd}`, `${d}`<br>`${DD}`, `${D}` | day of month       | v1.5.4, v3.1.0
-`${HH}`, `${H}` | hours (24 hours)                      | v1.5.4
-`${hh}`, `${h}` | hours (12 hours)                      | v1.5.4
-`${mm}`, `${m}` | minutes                               | v1.5.4
-`${ss}`, `${s}` | seconds                               | v1.5.4
-`${SSS}`, `${S}`| milliseconds                          | v1.5.4
+`${yyyy}`, `${yy}`, `${y}`<br>`${YYYY}`, `${YY}`, `${Y}`| year | v1.5.4, v3.1.0 🧪
+`${MM}`, `${M}` | month                                 | v1.5.4 🧪
+`${dd}`, `${d}`<br>`${DD}`, `${D}` | day of month       | v1.5.4, v3.1.0 🧪
+`${HH}`, `${H}` | hours (24 hours)                      | v1.5.4 🧪
+`${hh}`, `${h}` | hours (12 hours)                      | v1.5.4 🧪
+`${mm}`, `${m}` | minutes                               | v1.5.4 🧪
+`${ss}`, `${s}` | seconds                               | v1.5.4 🧪
+`${SSS}`, `${S}`| milliseconds                          | v1.5.4 🧪
 `${AA}`, `${aa}`| AM/PM, am/pm                          | v2.2.2 🧪
 `${AAAA}`, `${aaaa}`    | A.M./P.M., a.m./p.m.          | v2.2.2 🧪
 `${W}`          | Sunday/Monday/Tuesday/Wednesday/Thursday/Friday/Saturday      | v2.2.2 🧪
@@ -120,20 +120,20 @@ format          | description                           | version
 ### URL
 format          | description                           | version
 ---             | ---                                   | ---
-`${href}`       | URL                                   | v1.5.6
-`${origin}`     | URL origin                            | v1.5.6
-`${protocol}`   | protocol:                             | v1.5.6
+`${href}`       | URL                                   | v1.5.6 🧪
+`${origin}`     | URL origin                            | v1.5.6 🧪
+`${protocol}`   | protocol:                             | v1.5.6 🧪
 `${username}`   | (username)                            | v3.1.0 🧪
 `${password}`   | (password)                            | v3.1.0 🧪
 `${username@}`  | (username@)                           | v3.1.0 🧪
 `${username:password@}`   | (username:password@)        | v3.1.0 🧪
-`${host}`       | hostname(:port)                       | v1.5.6
-`${hostname}`   | hostname                              | v1.5.6
-`${port}`       | (port)                                | v1.5.6
-`${:port}`      | (:port)                               | v1.5.6
-`${pathname}`   | /pathname                             | v1.5.6
-`${search}`     | (?param)                              | v1.5.6
-`${hash}`       | (#hash)                               | v1.5.6
+`${host}`       | hostname(:port)                       | v1.5.6 🧪
+`${hostname}`   | hostname                              | v1.5.6 🧪
+`${port}`       | (port)                                | v1.5.6 🧪
+`${:port}`      | (:port)                               | v1.5.6 🧪
+`${pathname}`   | /pathname                             | v1.5.6 🧪
+`${search}`     | (?param)                              | v1.5.6 🧪
+`${hash}`       | (#hash)                               | v1.5.6 🧪
 
 ※ If `(data)` does not exist, it is treated as an empty string.  
 ※ ${protocol}//${host}${pathname}${search}${hash}  
@@ -343,20 +343,20 @@ format          | description                           | version
 + Copy format in text/html format 🧪
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression /<.+>/
-+ Newline character
++ Newline character 🧪
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
-+ Separate multiple tabs
++ Separate multiple tabs 🧪
   + Separate multiple tabs with a specified string.
   + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
 + Exclude pinned tabs
   + Exclude pinned tabs from the selected tabs.
 + Exclude hidden tabs (Firefox only)
   + Exclude hidden tabs from the selected tabs.
-+ Edit the context menu title
++ Edit the context menu title 🧪
   + Make the title of the context menu editable.
 + Set only format9 in specific context menu 🧪🧪
   + Selection, Link, Image Set only format9 in context menus.
-+ Use English [v3.1.0]
++ Use English on options page [v3.1.0]
   + The options screen is displayed in English.
 + Use Extended Edit Mode [v3.1.0]🧪🧪
   + Edit the target in the context menu of [Title and URL][Title][URL].
