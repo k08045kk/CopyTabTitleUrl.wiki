@@ -59,7 +59,7 @@ format          | description                           | version
 <del>`${markdown}`</del>   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0 🧪
 `${frameUrl}`   | Frame URL or page URL (※1)           | v3.1.0 🧪
 `${text}`       | Selected text or page title (※2)     | v1.5.2
-`${selectedText}`       | Selected text or blank text (※2)     | v2.2.1 🧪
+`${selectionText}`, `${selectedText}`       | Selected text or blank text (※2)     | v2.2.1, v3.1.0 🧪
 `${linkText}`   | Link text or page title (※3)         | v2.1.0 (Firefox only)
 `${linkUrl}`, `${link}` | Link URL or page URL (※3)    | v2.1.0
 `${src}`        | "src" URL or page URL (※4)           | v2.1.0
@@ -70,7 +70,7 @@ format          | description                           | version
 `${index}`      | Serial number from 0 per window       | v1.5.2
 `${tabId}`, `$(id}`🗑️  | Tab ID                         | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
-`${favIconUrl}` | Favicon URL or blank text             | v1.6.0, v3.1.0🧪
+`${favIconUrl}` | Favicon URL or blank text             | v1.6.0, v3.1.0 🧪
 
 ※1: Used in the context menus.  
 ※2: Used in the selection context menus.  
