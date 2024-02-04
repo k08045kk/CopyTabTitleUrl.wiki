@@ -48,7 +48,7 @@ format          | description                           | version
 `${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
 `${$}`          | $                                     | v1.5.4
 
-※Non-standard features will not work unless "Extended mode" is enabled.
+※ Non-standard features will not work unless "Extended mode" is enabled.
 
 
 ### Basic
@@ -114,7 +114,7 @@ format          | description                           | version
 `${time}`       | Elapsed time since epoch (milliseconds)   | v3.1.0 🧪
 `${timezoneOffset}`| minute offset from UTC             | v3.1.0 🧪
 
-※`${yyyy}-${MM}-${dd}T${HH}:${mm}:${ss}.${SSS}`  
+※ `${yyyy}-${MM}-${dd}T${HH}:${mm}:${ss}.${SSS}`  
 　`2020-04-03T00:48:23.456`
 
 
@@ -136,8 +136,8 @@ format          | description                           | version
 `${search}`     | (?param)                              | v1.5.6
 `${hash}`       | (#hash)                               | v1.5.6
 
-※If `(data)` does not exist, it is treated as an empty string.  
-※${protocol}//${host}${pathname}${search}${hash}  
+※ If `(data)` does not exist, it is treated as an empty string.  
+※ ${protocol}//${host}${pathname}${search}${hash}  
 　`https://example.com/path/file?key=value&query#hash`  
 ※ [window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)
 
@@ -171,8 +171,9 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
-## Programmable Format 🧪
-+ Enable programmable format
+## Programmable Format
++ Enable programmable format 🧪
+
 
 ### Literal / Value
 format          | description                           | version
@@ -279,6 +280,9 @@ ${text0} = www.google.com
   + Interprets percent encoding.
 + Decode the punycode
   + Interpret the punycode.
++ Use page content script for active tab
+  + Use page content using content script.
+  + Selection text can now be used outside of context menus.
 + Use Clipboard API (Firefox only) 🧪
   + dom.event.clipboardevents.enabled=false Countermeasure.
 + Copy format in text/html format 🧪
@@ -299,7 +303,7 @@ ${text0} = www.google.com
   + Selection, Link, Image Set only format9 in context menus.
 + Use English
   + The options screen is displayed in English.
-+ Use Extended Edit Mode
++ Use Extended Edit Mode 🧪
   + Edit the target in the context menu of [Title and URL][Title][URL].
   + Edit the format of [title and URL][title][URL].
 + Use Extended Mode
