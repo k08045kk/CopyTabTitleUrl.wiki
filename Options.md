@@ -292,10 +292,32 @@ format          | description                           | version
 
 format          | description                           | version
 ---             | ---                                   | ---
-`${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
 `${pageTitle}`  | `<title>...</title>`                          | v3.1.0 🧪
-`${pageDescription}`    | `<meta name="description" content="...">`   | v3.1.0 🧪
+`${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
+`${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
+`${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪
+
+
+format          | description                           | version
+---             | ---                                   | ---
+`${metaCharset}`    | `<meta name="charset" content="...">`   | v3.1.0 🧪
+`${metaDescription}`    | `<meta name="description" content="...">`   | v3.1.0 🧪
+`${metaKeywords}`       | `<meta name="keywords" content="...">`      | v3.1.0 🧪
+`${metaGenerator}`  | `<meta name="generator" content="...">`   | v3.1.0 🧪
+`${metaAuthor}`     | `<meta name="author" content="...">`      | v3.1.0 🧪
+`${metaCopyright}`  | `<meta name="copyright" content="...">`   | v3.1.0 🧪
+`${metaReplyTo}`    | `<meta name="reply-to" content="...">`    | v3.1.0 🧪
+`${metaTel}`    | `<meta name="tel" content="...">`     | v3.1.0 🧪
+`${metaFax}`    | `<meta name="fax" content="...">`     | v3.1.0 🧪
+`${metaCode}`   | `<meta name="code" content="...">`    | v3.1.0 🧪
+`${metaTitle}`  | `<meta name="title" content="...">`   | v3.1.0 🧪
+`${metaBuild}`  | `<meta name="build" content="...">`   | v3.1.0 🧪
+`${metaCreationDate}`   | `<meta name="creation date" content="...">`      | v3.1.0 🧪
+`${metaDate}`       | `<meta name="date" content="...">`        | v3.1.0 🧪
+`${metaLanguage}`   | `<meta name="language" content="...">`    | v3.1.0 🧪
+`${metaApplicationName}`   | `<meta name="application-name" content="...">`      | v3.1.0 🧪
+`${metaThemeColor}` | `<meta name="theme-color" content="...">` | v3.1.0 🧪
 
 
 format          | description                           | version
