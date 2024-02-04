@@ -286,10 +286,21 @@ ${text0} = www.google.com
 format          | description                           | version
 ---             | ---                                   | ---
 `${scripting}`  | true / false                          | v3.1.0 🧪
+`${canonicalUrl}`   | `${pageCanonicalUrl}` or `${url}` | v3.1.0 🧪
+`${ogpTitle}`   | `${ogTitle}` or `${title}`            | v3.1.0 🧪
+`${ogpUrl}`     | `${ogUrl}` or `${url}`                | v3.1.0 🧪
+
+
+format          | description                           | version
+---             | ---                                   | ---
 `${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
 `${pageTitle}`  | `<title>...</title>`                          | v3.1.0 🧪
 `${pageDescription}`    | `<meta name="description" content="...">`   | v3.1.0 🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
+
+
+format          | description                           | version
+---             | ---                                   | ---
 `${ogTitle}`    | `<meta property="og:title" content="...">`    | v3.1.0 🧪
 `${ogType}`     | `<meta property="og:type" content="...">`     | v3.1.0 🧪
 `${ogUrl}`      | `<meta property="og:url" content="...">`      | v3.1.0 🧪
