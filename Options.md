@@ -172,7 +172,7 @@ reStructuredText:
 
 
 ## Programmable Format
-+ Enable programmable format 🧪
++ Enable programmable format 🧪🧪
 
 
 ### Literal / Value
@@ -280,9 +280,12 @@ ${text0} = www.google.com
   + Interprets percent encoding.
 + Decode the punycode
   + Interpret the punycode.
-+ Use page content script for active tab
++ Use page content script for active tab 🧪🧪
   + Use page content using content script.
   + Selection text can now be used outside of context menus.
+  + Works on active tab.
+    + Use activeTab permission.
+    + Does not use host permission.
 + Use Clipboard API (Firefox only) 🧪
   + dom.event.clipboardevents.enabled=false Countermeasure.
 + Copy format in text/html format 🧪
@@ -299,11 +302,11 @@ ${text0} = www.google.com
   + Exclude hidden tabs from the selected tabs.
 + Edit the context menu title
   + Make the title of the context menu editable.
-+ Set only format9 in specific context menu 🧪
++ Set only format9 in specific context menu 🧪🧪
   + Selection, Link, Image Set only format9 in context menus.
 + Use English
   + The options screen is displayed in English.
-+ Use Extended Edit Mode 🧪
++ Use Extended Edit Mode 🧪🧪
   + Edit the target in the context menu of [Title and URL][Title][URL].
   + Edit the format of [title and URL][title][URL].
 + Use Extended Mode
