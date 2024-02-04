@@ -172,7 +172,7 @@ reStructuredText:
 
 
 ## Programmable Format
-+ Enable programmable format 🧪🧪
++ Enable programmable format [v3.1.0]🧪🧪
 
 
 ### Literal / Value
@@ -275,17 +275,38 @@ ${text0} = www.google.com
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
 
 
-## Others
-+ Decode the URL
-  + Interprets percent encoding.
-+ Decode the punycode
-  + Interpret the punycode.
-+ Use page content script for active tab 🧪🧪
+## Scripting
++ Use content script for active tab [v3.1.0] 🧪🧪
   + Use page content using content script.
   + Selection text can now be used outside of context menus.
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
+
+format          | description                           | version
+---             | ---                                   | ---
+`${scripting}`  | true / false                          | v3.1.0 🧪
+`${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
+`${pageTitle}`  | `<title>...</title>`                          | v3.1.0 🧪
+`${pageDescription}`    | `<meta name="description" content="...">`   | v3.1.0 🧪
+`${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
+`${ogTitle}`    | `<meta property="og:title" content="...">`    | v3.1.0 🧪
+`${ogType}`     | `<meta property="og:type" content="...">`     | v3.1.0 🧪
+`${ogUrl}`      | `<meta property="og:url" content="...">`      | v3.1.0 🧪
+`${ogImage}`    | `<meta property="og:image" content="...">`    | v3.1.0 🧪
+`${ogSiteName}` | `<meta property="og:site_name" content="...">`| v3.1.0 🧪
+`${ogDescription}`  | `<meta property="og:description" content="...">` | v3.1.0 🧪
+`${ogLocale}`   | `<meta property="og:locale" content="...">`   | v3.1.0 🧪
+
+※ If acquisition fails, "undefined" is saved.  
+※ It may be changed to `${scripting.prop}` in the future.  
+
+
+## Others
++ Decode the URL
+  + Interprets percent encoding.
++ Decode the punycode
+  + Interpret the punycode.
 + Use Clipboard API (Firefox only) 🧪
   + dom.event.clipboardevents.enabled=false Countermeasure.
 + Copy format in text/html format 🧪
@@ -304,9 +325,9 @@ ${text0} = www.google.com
   + Make the title of the context menu editable.
 + Set only format9 in specific context menu 🧪🧪
   + Selection, Link, Image Set only format9 in context menus.
-+ Use English
++ Use English [v3.1.0]
   + The options screen is displayed in English.
-+ Use Extended Edit Mode 🧪🧪
++ Use Extended Edit Mode [v3.1.0]🧪🧪
   + Edit the target in the context menu of [Title and URL][Title][URL].
   + Edit the format of [title and URL][title][URL].
 + Use Extended Mode
