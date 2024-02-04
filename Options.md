@@ -70,13 +70,12 @@ format          | description                           | version
 `${index}`      | Serial number from 0 per window       | v1.5.2
 `${tabId}`, `$(id}`🗑️  | Tab ID                         | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
-`${favIconUrl}` | Favicon URL (※5)                     | v1.6.0 🧪
+`${favIconUrl}` | Favicon URL or blank text             | v1.6.0, v3.1.0🧪
 
 ※1: Used in the context menus.  
 ※2: Used in the selection context menus.  
 ※3: Used in the link context menu.  
 ※4: Used in the image context menu.  
-※5: If it does not exist, output `undefined`.  
 ※🗑️ Deprecated: `${TITLE}`, `${URL}`, `${ENTER}`, `${TEXT}`, `${INDEX}`, `${id}`, `${ID}`  
 
 
@@ -309,7 +308,6 @@ format          | description                           | version
 `${ogDescription}`  | `<meta property="og:description" content="...">` | v3.1.0 🧪
 `${ogLocale}`   | `<meta property="og:locale" content="...">`   | v3.1.0 🧪
 
-※ If acquisition fails, "undefined" is saved.  
 ※ It may be changed to `${scripting.prop}` in the future.  
 
 
