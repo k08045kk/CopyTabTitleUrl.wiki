@@ -223,7 +223,7 @@ format          | description                           | version
 `${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪
 
 in.fn: length  
-in.fn(): replace / replaceAll / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
+in.fn(): replace / replaceAll / match / search / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
 see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 ※1: Reserved words (reserved words may increase in the future)  
 　　Math, String, true, false, null, undefined, NaN, Infinity, $, title, url  
