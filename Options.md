@@ -285,9 +285,11 @@ ${text0} = www.google.com
 format          | description                           | version
 ---             | ---                                   | ---
 `${scripting}`  | true / false                          | v3.1.0 🧪
-`${canonicalUrl}`   | `${pageCanonicalUrl}` or `${url}` | v3.1.0 🧪
-`${ogpTitle}`   | `${ogTitle}` or `${title}`            | v3.1.0 🧪
-`${ogpUrl}`     | `${ogUrl}` or `${url}`                | v3.1.0 🧪
+`${canonicalUrl}`   | `${pageCanonicalUrl}` or `${ogUrl}` or `${url}` | v3.1.0 🧪
+`${ogpUrl}`     | `${ogUrl}` or `${pageCanonicalUrl}` or `${url}`     | v3.1.0 🧪
+`${ogpImage}`   | `${ogImage}` or `${pageImageSrc}`     | v3.1.0 🧪
+`${ogpTitle}`   | `${ogTitle}` or `${metaTitle}` or `${pageTitle}` or `${title}` | v3.1.0 🧪
+`${ogpDescription}` | `${ogDescription}` or `${metaDescription}`      | v3.1.0 🧪
 
 
 format          | description                           | version
@@ -295,6 +297,7 @@ format          | description                           | version
 `${pageTitle}`  | `<title>...</title>`                          | v3.1.0 🧪
 `${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
 `${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪
+`${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
 `${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪
 
