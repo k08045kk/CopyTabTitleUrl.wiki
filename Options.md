@@ -335,6 +335,14 @@ format          | description                           | version
 
 ※ It may be changed to `${scripting.prop}` in the future.  
 
+### Remarks
++ Creating strings with multiple conditions
+  + `${metaTitle}` or `${ogTitle}` or `${pageTitle}` or `${title}`
+  + `${x=title}${x=Math.cond(pageTitle)}${x=Math.cond(ogTitle)}${x=Math.cond(metaTitle)}${x}`
++ If there are items, output them together with subordinate sentences.
+  + `...` or `... 説明「...description...」`
+  + `...${x=' 説明「'.concat(ogpDescription,'」')}${Math.cond(ogpDescription,x)}`
+
 
 ## Others
 + Decode the URL
