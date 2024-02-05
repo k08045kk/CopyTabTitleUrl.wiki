@@ -203,13 +203,15 @@ format          | description                           | version
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
 `${String.fn()}`| string functions                      | v3.1.0 🧪
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪
+`${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪
 
+※ Deprecated: The feature will be deprecated if a better way to access the element is found. (`${gloablThis["gprop"]}`🗑️)  
 Math.fn(): add / sub / mul / div / mod / and / or / not /random  
 Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
 String.fn(): fromCharCode / fromCodePoint  
 　　see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 Date.fn(): toDateString / toISOString / toString / toTimeString / toUTCString / toLocaleDateString / toLocaleString / toLocaleTimeString  
-　　see [Date - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date)
+　　see [Date - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date)  
 
 
 
