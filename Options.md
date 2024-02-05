@@ -332,6 +332,9 @@ format          | description                           | version
 `${ogSiteName}` | `<meta property="og:site_name" content="...">`| v3.1.0 🧪
 `${ogDescription}`  | `<meta property="og:description" content="...">` | v3.1.0 🧪
 `${ogLocale}`   | `<meta property="og:locale" content="...">`   | v3.1.0 🧪
+`${ogDeterminer}`   | `<meta property="og:determiner" content="...">`  | v3.1.0 🧪
+`${ogAudio}`   | `<meta property="og:audio" content="...">`     | v3.1.0 🧪
+`${ogVideo}`   | `<meta property="og:video" content="...">`     | v3.1.0 🧪
 
 ※ It may be changed to `${scripting.prop}` in the future.  
 
