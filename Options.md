@@ -208,7 +208,6 @@ format          | description                           | version
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪
 `${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪
 
-※ Deprecated: The feature will be deprecated if a better way to access the element is found. (`${gloablThis["gprop"]}`🗑️)  
 Math.fn(): add / sub / mul / div / mod / and / or / not /random  
 Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
 String.fn(): fromCharCode / fromCodePoint  
