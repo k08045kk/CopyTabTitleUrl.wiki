@@ -340,8 +340,11 @@ format          | description                           | version
   + `${metaTitle}` or `${ogTitle}` or `${pageTitle}` or `${title}`
   + `${x=title}${x=Math.cond(pageTitle)}${x=Math.cond(ogTitle)}${x=Math.cond(metaTitle)}${x}`
 + If there are items, output them together with subordinate sentences.
-  + `...` or `... 説明「...description...」`
+  + `...` or `... 説明「..description.」`
   + `...${x=' 説明「'.concat(ogpDescription,'」')}${Math.cond(ogpDescription,x)}`
++ Creating a snippet
+  + `Description: ${ogpDescription.snippet(100)}`
+  + `Description: ${x=ogpDescription.slice(0,100)}${x=x.trim()}${len=ogpDescription.length}${y=Math.gte(len,100)}${z=''}${z=Math.cond(y,'...')}${x.concat(z)}`
 
 
 ## Others
