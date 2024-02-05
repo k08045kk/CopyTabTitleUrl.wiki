@@ -186,12 +186,14 @@ format          | description                           | version
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
 `${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 🧪
-`${tabs.length}` | Total number of tabs to copy         | v3.1.0 🧪
-`${tab.prop}`   | chrome.tabs.Tab ※3                    | v3.1.0 🧪
+`${tabs.length}`| Total number of tabs to copy         | v----- 🧪
+`${tabLength}`  | Total number of tabs to copy         | v3.1.0 🧪
+`${tab.prop}`   | chrome.tabs.Tab ※3                    | v----- 🧪
+`${tabProp}`    | chrome.tabs.Tab ※3                    | v3.1.0 🧪
 
 ※ Types are automatically converted.  
 　Example: `${Math.not(false)}`, `${Math.not("false")}`, `${Math.not(0)}`, `${Math.not(-0)}`,  
-　　　　　　`${Math.not(null)}`,  `${Math.not(undefined)}`,  `${Math.not(NaN)}` // output: true  
+　　　　　　`${Math.not(null)}`,  `${Math.not(undefined)}`,  `${Math.not(NaN)}`,  `${Math.not('')}` // output: true  
 ※1: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]?\d+$/`  
 ※2: String values should be defined in a form that matches the following regular expression: `/^("[^"}]*"|'[^'}]*')$/`  
 ※3: see https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/tabs/Tab  
