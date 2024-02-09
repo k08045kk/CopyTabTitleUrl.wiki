@@ -24,7 +24,8 @@ WebExtensions have been reimplemented starting with Android Firefox 121. Along w
 
 ### Known issues
 + Can't get the intended tab with target window / all
-  + In particular, the behavior of window is unstable.
+  + Tabs cannot be removed with `chrome.tabs.query({});`.
+  + Waiting for Android Firefox fix
 + The screen flickers immediately after displaying the options page
 
 
