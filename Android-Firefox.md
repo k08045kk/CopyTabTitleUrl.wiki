@@ -4,9 +4,9 @@ WebExtensions have been reimplemented starting with Android Firefox 121. Along w
 
 ### Difference
 + Context Menu
-  + everything doesn't work
+  + All do not work
 + Keyboard Shortcut
-  + everything doesn't work
+  + All do not work
 + Browser Action
   + [Use context menu title]
     + It works if you use it from [Use Extended Edit Mode].
