@@ -1,3 +1,5 @@
+## Android Firefox
+
 ### Introduction
 WebExtensions have been reimplemented starting with Android Firefox 121. Along with this, this extension will also be compatible.
 
@@ -34,3 +36,21 @@ WebExtensions have been reimplemented starting with Android Firefox 121. Along w
 + Popup closes automatically
   + Auto-close not supported until v2.3.2
 + After setting no pop-up display, you can change to display pop-up without restarting.
+
+
+
+## Kiwi Browser
+
+### Known issues
++ Manifest V3
+  + Return all tabs: `tabs.query()`
++ I can't return to the active tab after closing the popup. 
+  + Move to the last tab in the window.
+  + `window.close()`
+  + Workaround: Eanable[Copy format], Disable[Show completion popup]
+  + mv2 / mv3
+
+
+### Question
++ Can Context Menu be used?
++ Can Keyboard Shortcuts be used?
