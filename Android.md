@@ -1,9 +1,5 @@
 ## Android Firefox
 
-### Introduction
-WebExtensions have been reimplemented starting with Android Firefox 121. Along with this, this extension will also be compatible.
-
-
 ### Difference
 + Context Menu
   + All do not work
@@ -21,7 +17,6 @@ WebExtensions have been reimplemented starting with Android Firefox 121. Along w
 
 ※ You can change the options that do not work by enabling [Use Extended Edit Mode].  
 　 It may work effectively in environments not intended by the developer.  
-
 
 
 ### Known issues
