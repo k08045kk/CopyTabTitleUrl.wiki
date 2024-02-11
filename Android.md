@@ -56,4 +56,4 @@
 
 
 ## Yandex Browser
-Not supported. It might work, but I wouldn't consider it.
+Not supported. Might work, but I would not consider it.
