@@ -9,7 +9,7 @@
   + [Use context menu title]
     + It works if you use it from [Use Extended Edit Mode].
   + [Show format tooltip]
-+ Other
++ Others
   + [Exclude pinned tabs]
   + [Exclude hidden tabs]
     + If it works, it will work if you use it from [Use Extended Edit Mode].
@@ -53,3 +53,7 @@
 ### Question
 + Can Context Menu be used?
 + Can Keyboard Shortcuts be used?
+
+
+## Yandex Browser
+Not supported. It might work, but I wouldn't consider it.
