@@ -43,7 +43,6 @@
 ### Known issues
 + Manifest V3
   + Return all tabs: `tabs.query()`
-    + Temporarily supported with `delete query.currentWindow`
 + I can't return to the active tab after closing the popup. 
   + Move to the last tab in the window.
   + `window.close()`
