@@ -187,6 +187,7 @@ format          | description                           | version
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
 `${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 🧪
+`${idx}`        | Sequential number of tab to copy (from 0)        | v3.2.0 🧪
 `${tabs.length}`| Total number of tabs to copy         | v----- 🧪
 `${tabLength}`  | Total number of tabs to copy         | v3.1.0 🧪
 `${tab.prop}`   | chrome.tabs.Tab ※3                    | v----- 🧪
