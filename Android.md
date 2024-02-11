@@ -12,6 +12,7 @@
 + Other
   + [Exclude pinned tabs]
   + [Exclude hidden tabs]
+    + If it works, it will work if you use it from [Use Extended Edit Mode].
   + [Edit the context menu title]
   + [Set only format9 in specific context menu]
 + target [window]
