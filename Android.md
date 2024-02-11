@@ -15,7 +15,7 @@
   + [Edit the context menu title]
   + [Set only format9 in specific context menu]
 + target [window]
-  + There is no concept of windows, so it behaves the same as all.
+  + There is no concept of windows, so it behaves the same as [all].
   + It may be necessary to take measures such as separating acquisition between normal windows and private windows.
 
 ※ You can change the options that do not work by enabling [Use Extended Edit Mode].  
