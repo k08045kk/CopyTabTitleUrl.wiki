@@ -14,6 +14,9 @@
   + [Exclude hidden tabs]
   + [Edit the context menu title]
   + [Set only format9 in specific context menu]
++ target [window]
+  + There is no concept of windows, so it behaves the same as all.
+  + It may be necessary to take measures such as separating acquisition between normal windows and private windows.
 
 ※ You can change the options that do not work by enabling [Use Extended Edit Mode].  
 　 It may work effectively in environments not intended by the developer.  
@@ -39,6 +42,7 @@
 ### Known issues
 + Manifest V3
   + Return all tabs: `tabs.query()`
+    + Temporarily supported with `delete query.currentWindow`
 + I can't return to the active tab after closing the popup. 
   + Move to the last tab in the window.
   + `window.close()`
