@@ -1,23 +1,22 @@
 ## Android Firefox
 
 ### Difference
-+ Context Menu
-  + All do not work
-+ Keyboard Shortcut
-  + All do not work
 + Browser Action
   + [Use context menu title]
     + It works if you use it from [Use Extended Edit Mode].
   + [Show format tooltip]
++ Context Menu
+  + All do not work
++ Keyboard Shortcut
+  + All do not work
 + Others
   + [Exclude pinned tabs]
   + [Exclude hidden tabs]
     + If it works, it will work if you use it from [Use Extended Edit Mode].
   + [Edit the context menu title]
   + [Set only format9 in specific context menu]
-+ target [window]
-  + There is no concept of windows, so it behaves the same as [all].
-  + It may be necessary to take measures such as separating acquisition between normal windows and private windows.
++ Target: [window]
+  + Standard window and private window can be obtained separately.
 
 ※ You can change the options that do not work by enabling [Use Extended Edit Mode].  
 　 It may work effectively in environments not intended by the developer.  
@@ -26,7 +25,7 @@
 ### Known issues
 + Can't get the intended tab with target window / all
   + You can't get tabs with `chrome.tabs.query({});`.
-  + Waiting for Android Firefox fix
+  + Waiting for fix: 
     + https://bugzilla.mozilla.org/show_bug.cgi?id=1856222
 + The screen flickers immediately after displaying the options page
 
