@@ -44,7 +44,7 @@
 ### Known issues
 + Manifest V3
   + Return all tabs: `tabs.query()`
-  + Fixed (clipboard.js:`tabsQuery()`)
+  + Temporary support (clipboard.js:`tabsQuery()`)
 + I can't return to the active tab after closing the popup. 
   + Move to the last tab in the window.
   + `window.close()`
