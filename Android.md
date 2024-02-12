@@ -32,8 +32,9 @@
 
 
 ### Remarks
-+ Popup closes automatically
-  + Auto-close not supported until v2.3.2
++ Old Android Firefox extensions shall not be considered.
+  + No problem because minimum version is set: 121.0
++ Popup closes automatically.
 + After setting no pop-up display, you can change to display pop-up without restarting.
 
 
@@ -53,7 +54,9 @@
 
 ### Question
 + Can Context Menu be used?
+  + Unable to reproduce behavior. `chrome.contextMenus` exists.
 + Can Keyboard Shortcuts be used?
+  + Unable to reproduce behavior. `chrome.commands` exists.
 
 
 ## Yandex Browser
