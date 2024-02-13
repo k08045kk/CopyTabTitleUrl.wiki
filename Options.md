@@ -342,8 +342,10 @@ format          | description                           | version
 `${ogAudio}`   | `<meta property="og:audio" content="...">`     | v3.1.0 🧪
 `${ogVideo}`   | `<meta property="og:video" content="...">`     | v3.1.0 🧪
 
+※ Scripting does not work on pages where content scripts do not work.  
+　 Example: `chrome://`, `mozilla.org`  
 ※ It may be changed to `${scripting.prop}` in the future.  
-※1: [Show completion popup] doesn't work.
+※1: [Show completion popup] doesn't work.  
 
 
 ### Remarks
