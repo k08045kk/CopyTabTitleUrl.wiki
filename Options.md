@@ -303,8 +303,9 @@ format          | description                           | version
 `${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
 `${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪
 `${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪
-`${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
 `${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪
+`${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
+`${pagePrompt}` | `window.prompt()`                     | v3.2.0 🧪
 
 
 format          | description                           | version
