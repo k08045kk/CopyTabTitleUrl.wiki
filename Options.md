@@ -307,7 +307,6 @@ format          | description                           | version
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
 `${pagePrompt}` | `window.prompt()` ※1                 | v3.2.0 🧪
 
-※1: [Show completion popup] doesn't work.
 
 format          | description                           | version
 ---             | ---                                   | ---
@@ -344,6 +343,8 @@ format          | description                           | version
 `${ogVideo}`   | `<meta property="og:video" content="...">`     | v3.1.0 🧪
 
 ※ It may be changed to `${scripting.prop}` in the future.  
+※1: [Show completion popup] doesn't work.
+
 
 ### Remarks
 + Creating strings with multiple conditions
