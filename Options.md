@@ -305,8 +305,9 @@ format          | description                           | version
 `${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪
 `${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
-`${pagePrompt}` | `window.prompt()`                     | v3.2.0 🧪
+`${pagePrompt}` | `window.prompt()` ※1                 | v3.2.0 🧪
 
+※1: [Show completion popup] doesn't work.
 
 format          | description                           | version
 ---             | ---                                   | ---
