@@ -49,6 +49,7 @@
   + `window.close()`
   + Workaround: Eanable[Copy format], Disable[Show completion popup]
   + mv2 / mv3
++ Does not work with Incognito Tab.
 
 
 ### Question
