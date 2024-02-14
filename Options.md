@@ -305,7 +305,7 @@ format          | description                           | version
 `${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪
 `${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
-`${pagePrompt}` | `window.prompt()` ※1                 | v3.2.0 🧪
+`${pagePrompt}` | `window.prompt()` ※1, ※2            | v3.2.0 🧪
 
 
 format          | description                           | version
@@ -345,7 +345,8 @@ format          | description                           | version
 ※ Scripting does not work on pages where content scripts do not work.  
 　 Example: `chrome://`, `mozilla.org`  
 ※ It may be changed to `${scripting.prop}` in the future.  
-※1: [Show completion popup] doesn't work.  
+※1: [Show completion popup] does not work.  
+※2: Does not work with mobile popup display.  
 
 
 ### Remarks
