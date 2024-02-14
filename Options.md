@@ -304,6 +304,7 @@ format          | description                           | version
 `${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪
 `${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪
 `${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪
+`${pageAhrefs}` | `<a href="...">`                      | v----- 🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
 `${pagePrompt}` | `window.prompt()` ※1, ※2            | v3.2.0 🧪
 
