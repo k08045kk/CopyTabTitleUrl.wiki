@@ -7,7 +7,7 @@
     event.preventDefault();
     event.stopImmediatePropagation();
     
-    const text = '['+document.title+']('+document.URL+')'
+    var text = '['+document.title+']('+document.URL+')';
     event.clipboardData.setData('text/plain', text);
   }, {capture:true, once:true});
   document.execCommand('copy');
