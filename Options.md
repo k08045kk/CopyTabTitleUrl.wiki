@@ -48,7 +48,7 @@ format          | description                           | version
 `${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
 `${$}`          | $                                     | v1.5.4
 
-※ Non-standard features will not work unless "Extended mode" is enabled.
+※ Non-standard features will not work unless "Extended Mode" is enabled.
 
 
 ### Basic
@@ -365,8 +365,8 @@ format          | description                           | version
 ## Others
 + Decode the URL
   + Interprets percent encoding.
-+ Decode the punycode
-  + Interpret the punycode.
++ Decode the Punycode
+  + Interpret the Punycode.
 + Use Clipboard API (Firefox only) 🧪
   + dom.event.clipboardevents.enabled=false Countermeasure.
 + Copy format in text/html format 🧪
@@ -385,8 +385,9 @@ format          | description                           | version
   + Make the title of the context menu editable.
 + Set only format9 in specific context menu 🧪🧪
   + Selection, Link, Image Set only format9 in context menus.
-+ Use English on options page [v3.1.0]
-  + The options screen is displayed in English.
+  + Expected usage: format9: `[${linkSelectionTitle}](${linkSrcUrl})`
++ Use English on Options page [v3.1.0]
+  + The Options page is displayed in English.
 + Use Extended Edit Mode [v3.1.0]🧪🧪
   + Edit the target in the context menu of [Title and URL][Title][URL].
   + Edit the format of [title and URL][title][URL].
