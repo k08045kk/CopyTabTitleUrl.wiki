@@ -280,6 +280,7 @@ ${text0} = www.google.com
 + At this time, we disclaim all warranties including compatibility.
 + Please check the source code for details on this feature. (compiler.js)
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
+  + [Bookmarklet sample](https://github.com/k08045kk/CopyTabTitleUrl/wiki/Bookmarklet)
 
 
 ## Scripting
