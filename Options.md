@@ -207,6 +207,7 @@ format          | description                           | version
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
 `${String.fn()}`| string functions                      | v3.1.0 🧪
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪
+`${Array.fn()}` | array functions                       | v----- 🧪
 `${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪
 `${System.eval(arg)}`  | Treat arg as format (Function processing) | v----- 🧪
 
@@ -216,7 +217,8 @@ String.fn(): fromCharCode / fromCodePoint
 　　see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 Date.fn(): toDateString / toISOString / toString / toTimeString / toUTCString / toLocaleDateString / toLocaleString / toLocaleTimeString  
 　　see [Date - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Date)  
-
+Array.fn(): at / concat / includes / indexOf / isArray / join / pop / push / reverse / shift / slice / splice / unshift / with  
+　　see [Array - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)  
 
 
 ### Value Function
