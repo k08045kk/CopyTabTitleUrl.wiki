@@ -180,8 +180,8 @@ format          | description                           | version
 ---             | ---                                   | ---
 `${integer}` ※1<br>Example: `${123}`, `${-1}` | Number<br>Only integer values are allowed. | v3.1.0 🧪
 `${"string"}`, `${'string'}` ※2<br>Example: `${"文字列"}` | String<br>"}" cannot be used. There is also no escape processing. | v3.1.0 🧪
-`${undefined}`  | 'undefined' (String)                  | v3.1.0 🧪
-`${null}`       | 'null' (String)                       | v3.1.0 🧪
+`${undefined}`  | undefined                             | v3.1.0 v3.2.0 🧪
+`${null}`       | null                                  | v3.1.0 v3.2.0 🧪
 `${true}`       | true (Boolean)                        | v3.1.0 🧪
 `${false}`      | false (Boolean)                       | v3.1.0 🧪
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
@@ -194,8 +194,9 @@ format          | description                           | version
 `${tabProp}`    | chrome.tabs.Tab ※3                    | v3.1.0 🧪
 
 ※ Types are automatically converted.  
-　Example: `${Math.not(false)}`, `${Math.not("false")}`, `${Math.not(0)}`, `${Math.not(-0)}`,  
-　　　　　　`${Math.not(null)}`,  `${Math.not(undefined)}`,  `${Math.not(NaN)}`,  `${Math.not('')}` // output: true  
+　Example: `${Math.not(false)}`, `${Math.not(0)}`, `${Math.not(-0)}`,  
+　　　　　　`${Math.not(null)}`,  `${Math.not(NaN)}`,  `${Math.not('')}` // output: true  
+　Example: `${Math.not('string')}`, `${Math.not('false')}`, `${Math.not(-1)}` // output: false  
 ※1: Numeric values should be defined in a form that matches the following regular expression: `/^[+\-]?\d+$/`  
 ※2: String values should be defined in a form that matches the following regular expression: `/^("[^"}]*"|'[^'}]*')$/`  
 ※3: see https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/tabs/Tab  
@@ -205,7 +206,9 @@ format          | description                           | version
 format          | description                           | version
 ---             | ---                                   | ---
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
-`${String.fn()}`| string functions                      | v3.1.0 🧪
+`${Boolean.fn()}` | boolean functions                   | v----- 🧪
+`${Number.fn()}`  | number functions                    | v----- 🧪
+`${String.fn()}`  | string functions                    | v3.1.0 🧪
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪
 `${Array.fn()}` | array functions                       | v----- 🧪
 `${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪
