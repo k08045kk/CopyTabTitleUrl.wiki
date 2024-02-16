@@ -208,6 +208,7 @@ format          | description                           | version
 `${String.fn()}`| string functions                      | v3.1.0 🧪
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪
 `${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪
+`${System.eval(arg)}`  | Treat arg as format (Function processing) | v----- 🧪
 
 Math.fn(): add / sub / mul / div / mod / and / or / not /random  
 Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
