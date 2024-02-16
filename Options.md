@@ -302,7 +302,16 @@ format          | description                           | version
 
 format          | description                           | version
 ---             | ---                                   | ---
-`${pageTitle}`  | `<title>...</title>`                          | v3.1.0 🧪
+`${pageTitle}`  | `document.title`                      | v3.1.0 v3.2.0 🧪
+`${pageURL}`    | `document.URL`                        | v3.2.0 🧪
+`${pageCharset}`    | `document.characterSet`           | v3.2.0 🧪
+`${pageContentType}`| `document.contentType`            | v3.2.0 🧪
+`${pageCookie}`     | `document.cookie`                 | v3.2.0 🧪
+`${pageDir}`        | `document.dir`                    | v3.2.0 🧪
+`${pageDoctype}`    | `document.doctype`                | v3.2.0 🧪
+`${pageLastModified}`   | `document.lastModified`       | v3.2.0 🧪
+`${pageReferrer}`   | `document.referrer`               | v3.2.0 🧪
+`${pageLang}`       | `document.documentElement.lang`   | v3.2.0 🧪
 `${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
 `${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪
 `${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪
