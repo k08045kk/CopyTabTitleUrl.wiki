@@ -99,8 +99,9 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
 + Use English on Options page [v3.1.0]
   + The Options page is displayed in English.
 + Use Extended Edit Mode [v3.1.0]🧪🧪
-  + Edit the target in the context menu of [Title and URL][Title][URL].
+  + Edit the target in the context menu of [title and URL][title][URL].
   + Edit the format of [title and URL][title][URL].
+  + Show options that don't work on mobile.
 + Use Extended Mode
   + It opens up advanced features that are hidden in the standard mode.
 
