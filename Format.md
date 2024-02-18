@@ -33,6 +33,7 @@ format          | description                           | version
 `${tabId}`, `$(id}`🗑️  | Tab ID                         | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
 `${favIconUrl}` | Favicon URL or blank text             | v1.6.0, v3.1.0 🧪
+`${strippedUrl}` | URL without site tracking            | v----- 🧪
 
 ※1: Used in the context menus.  
 ※2: Used in the selection context menus.  
