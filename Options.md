@@ -4,6 +4,7 @@
     + Include format2 in the popup.
   + Use context menu title 🧪
     + [Edit the context menu title] must be enabled.
+    + Newline characters are not allowed in the title.
   + Show format tooltip 🧪
     + Set format in the title attribute.
 + Copy format
@@ -91,7 +92,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
   + Exclude pinned tabs from the selected tabs.
 + Exclude hidden tabs (Firefox only)
   + Exclude hidden tabs from the selected tabs.
-+ Edit the context menu title 🧪
++ Edit the context menu title [v3.2.1 Extended mode and integration] 
   + Make the title of the context menu editable.
 + Set only format9 in specific context menu 🧪🧪
   + Selection, Link, Image Set only format9 in context menus.
