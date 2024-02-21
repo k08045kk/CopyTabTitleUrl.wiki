@@ -7,7 +7,7 @@
     + [title and URL] cannot be set. If you want to set it, please specify a space at the end.
   + Show format tooltip 🧪
     + Set format in the title attribute.
-  + Remember target
+  + Remember target 🧪
     + Retains previous target settings.
 + Copy format
   + Show completion popup
@@ -37,6 +37,8 @@ You can change the shortcut from the browser's standard shortcut edit screen for
 
 The default setting for format is [Alt+C]. The initial setting for format2 is none.  
 Using the shortcut, you can use the functions set in format / format2 for the active tab.
+
++ Use context menu target 🧪 [v3.3.2]
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
 ※ Note: `${text}` and similar formats have some limitations in Keyboard Shortcut functionality.  
