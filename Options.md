@@ -3,10 +3,12 @@
   + Use format2
     + Include format2 in the popup.
   + Use context menu title 🧪
-    + [Edit the context menu title] must be enabled.
     + Newline characters are not allowed in the title.
+    + [title and URL] cannot be set. If you want to set it, please specify a space at the end.
   + Show format tooltip 🧪
     + Set format in the title attribute.
+  + Remember target
+    + Retains previous target settings.
 + Copy format
   + Show completion popup
     + Show notification when copying
@@ -20,6 +22,10 @@ Add an item to the right-click menu.
 
 If there is no selection, it will not be added to the context menu.  
 If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
+
++ Set only format9 in specific context menu 🧪🧪
+  + Selection, Link, Image Set only format9 in context menus.
+  + Expected usage: format9: `[${linkSelectionTitle}](${linkSrcUrl})`
 
 
 
@@ -54,23 +60,20 @@ format          | description                           | version
 ※ Non-standard features will not work unless "Extended Mode" is enabled.
 
 
-## Programmable Format
-+ Enable programmable format [v3.1.0]🧪🧪
-
-Please refer to following URL for details on programmable format.  
-see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#programmable-format  
-
-
-## Scripting
-+ Use content script for active tab [v3.1.0] 🧪🧪
+## Extended Format
++ Enable programmable format 🧪🧪 [v3.1.0]
++ Enable content script for active tab 🧪🧪 [v3.1.0]
   + Use page content using content script.
   + Selection text can now be used outside of context menus.
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
++  Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
 
-Please refer to following URL for details on programmable format.  
+Please refer to following URL for details.  
+see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#programmable-format  
 see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting  
+
 
 
 ## Others
@@ -78,11 +81,12 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
   + Interprets percent encoding.
 + Decode the Punycode
   + Interpret the Punycode.
-+ Use Clipboard API (Firefox only) 🧪
++ Copy using Clipboard API (Firefox only) 🧪
   + dom.event.clipboardevents.enabled=false Countermeasure.
-+ Copy format in text/html format 🧪
++ Copy in text/html format 🧪
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression /<.+>/
++ Copy space if empty string 🧪🧪
 + Newline character 🧪
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Separate multiple tabs 🧪
@@ -92,11 +96,6 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
   + Exclude pinned tabs from the selected tabs.
 + Exclude hidden tabs (Firefox only)
   + Exclude hidden tabs from the selected tabs.
-+ Edit the context menu title [v3.2.1 Extended mode and integration] 
-  + Make the title of the context menu editable.
-+ Set only format9 in specific context menu 🧪🧪
-  + Selection, Link, Image Set only format9 in context menus.
-  + Expected usage: format9: `[${linkSelectionTitle}](${linkSrcUrl})`
 + Use English on Options page [v3.1.0]
   + The Options page is displayed in English.
 + Use Extended Edit Mode [v3.1.0]🧪🧪
