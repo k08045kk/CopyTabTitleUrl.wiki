@@ -1,4 +1,4 @@
-## Browser Action (Tooltip)
+## Browser Action
 + Show popup
   + Use format2
     + Include format2 in the popup.
