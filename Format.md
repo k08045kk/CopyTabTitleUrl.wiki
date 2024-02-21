@@ -135,7 +135,7 @@ reStructuredText:
 
 
 ## Programmable Format
-+ Enable programmable format [v3.1.0]🧪🧪
++ Enable programmable format 🧪🧪 [v3.1.0]
   + The format can be extended using functions and assignments.
 
 
@@ -150,7 +150,6 @@ format          | description                           | version
 `${false}`      | false (Boolean)                       | v3.1.0 🧪
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
 `${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
-`${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 🧪
 `${tabs.length}`| Total number of tabs to copy          | v----- 🧪
 `${tabsLength}` | Total number of tabs to copy          | v3.1.0 🧪
 `${tabsIndex}`  | Sequential number of tab to copy (from 0)        | v3.2.0 🧪
@@ -251,7 +250,7 @@ ${text0} = www.google.com
 
 
 ## Scripting
-+ Use content script for active tab [v3.1.0] 🧪🧪
++ Use content script for active tab 🧪🧪 [v3.1.0]
   + Use page content using content script.
   + Selection text can now be used outside of context menus.
   + Works on active tab.
@@ -350,3 +349,12 @@ format          | description                           | version
 + Creating a snippet
   + `Description: ${ogpDescription.snippet(100)}`
   + `Description: ${x=ogpDescription.slice(0,100)}${x=x.trim()}${len=ogpDescription.length}${y=Math.gte(len,100)}${z=''}${z=Math.cond(y,'...')}${x.concat(z)}`
+
+
+
+## Text
++  Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
+
+format          | description                           | version
+------          | -----------                           | -------
+`${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
