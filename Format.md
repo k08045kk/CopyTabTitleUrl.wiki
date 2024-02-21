@@ -1,5 +1,5 @@
 ## Format
-You can freely create copy strings using the format ${value}.
+You can freely create copy strings using the format `${value}`.
 
 
 ### Standard
