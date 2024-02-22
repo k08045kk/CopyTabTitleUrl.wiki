@@ -292,7 +292,7 @@ format          | description                           | version
 `${pageAhrefs}` | `<a href="...">`                      | v----- 🧪🧪
 `${pageImages}` | `<img src="...">`                     | v----- 🧪🧪
 `${pageURLs}`   | all frame URLs                        | v----- 🧪🧪
-`${pageText0}` - `${pageText0}`  | window.CopyTabTitleUrl.text0 - text9    | v----- 🧪🧪
+`${pageText0}` - `${pageText9}`  | `window.CopyTabTitleUrl.text0` - `.text9`    | v----- 🧪🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪🧪
 `${pagePrompt}` | `window.prompt()` ※1, ※2            | v3.2.0 🧪🧪
 
