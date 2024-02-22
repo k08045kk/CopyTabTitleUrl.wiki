@@ -292,7 +292,6 @@ format          | description                           | version
 `${pageAhrefs}` | `<a href="...">`                      | v----- 🧪🧪
 `${pageImages}` | `<img src="...">`                     | v----- 🧪🧪
 `${pageURLs}`   | all frame URLs                        | v----- 🧪🧪
-`${pageText0}` - `${pageText9}`  | `window.CopyTabTitleUrl.text0` - `.text9`    | v----- 🧪🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪🧪
 `${pagePrompt}` | `window.prompt()` ※1, ※2            | v3.2.0 🧪🧪
 
@@ -356,6 +355,25 @@ format          | description                           | version
   + `Description: ${ogpDescription.snippet(100)}`
   + `Description: ${x=ogpDescription.slice(0,100)}${x=x.trim()}${len=ogpDescription.length}${y=Math.gte(len,100)}${z=''}${z=Math.cond(y,'...')}${x.concat(z)}`
 
+
+
+## Scripting (main world)
++ Enable main world content script 🧪🧪 [v3.3.6]
+
+format          | description                           | version
+---             | ---                                   | ---
+`${pageText0}` - `${pageText9}`  | `window.CopyTabTitleUrl.text0` - `.text9`    | v3.3.6 🧪🧪
+
+### User script sample
+```
+// ==UserScript==
+// @name        window.CopyTabTitleUrl.text0
+// @include     *
+// @grant       none
+// ==/UserScript==
+
+window.CopyTabTitleUrl = {text0: 'main world text'};
+```
 
 
 ## Text
