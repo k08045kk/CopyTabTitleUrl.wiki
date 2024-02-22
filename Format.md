@@ -134,27 +134,31 @@ reStructuredText:
 ※ No automatic escaping to format strings is performed.
 
 
+
 ## Programmable Format
 + Enable programmable format 🧪🧪 [v3.1.0]
   + The format can be extended using functions and assignments.
+  + The option appears when you enable [Use Extended Edit Mode 🧪].
+  + Please check the source code for details on this feature.
+    + `/background/compiler.js`
 
 
 ### Literal / Value
 format          | description                           | version
 ---             | ---                                   | ---
-`${integer}` ※1<br>Example: `${123}`, `${-1}` | Number<br>Only integer values are allowed. | v3.1.0 🧪
-`${"string"}`, `${'string'}` ※2<br>Example: `${"文字列"}` | String<br>"}" cannot be used. There is also no escape processing. | v3.1.0 🧪
-`${undefined}`  | undefined                             | v3.1.0 v3.2.0 🧪
-`${null}`       | null                                  | v3.1.0 v3.2.0 🧪
-`${true}`       | true (Boolean)                        | v3.1.0 🧪
-`${false}`      | false (Boolean)                       | v3.1.0 🧪
-`${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪
-`${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪
-`${tabs.length}`| Total number of tabs to copy          | v----- 🧪
-`${tabsLength}` | Total number of tabs to copy          | v3.1.0 🧪
-`${tabsIndex}`  | Sequential number of tab to copy (from 0)        | v3.2.0 🧪
-`${tab.prop}`   | chrome.tabs.Tab ※3                    | v----- 🧪
-`${tabProp}`    | chrome.tabs.Tab ※3                    | v3.1.0 🧪
+`${integer}` ※1<br>Example: `${123}`, `${-1}` | Number<br>Only integer values are allowed. | v3.1.0 🧪🧪
+`${"string"}`, `${'string'}` ※2<br>Example: `${"文字列"}` | String<br>"}" cannot be used. There is also no escape processing. | v3.1.0 🧪🧪
+`${undefined}`  | undefined                             | v3.1.0 v3.2.0 🧪🧪
+`${null}`       | null                                  | v3.1.0 v3.2.0 🧪🧪
+`${true}`       | true (Boolean)                        | v3.1.0 🧪🧪
+`${false}`      | false (Boolean)                       | v3.1.0 🧪🧪
+`${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪🧪
+`${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪🧪
+`${tabs.length}`| Total number of tabs to copy          | v----- 🧪🧪
+`${tabsLength}` | Total number of tabs to copy          | v3.1.0 🧪🧪
+`${tabsIndex}`  | Sequential number of tab to copy (from 0)        | v3.2.0 🧪🧪
+`${tab.prop}`   | chrome.tabs.Tab ※3                    | v----- 🧪🧪
+`${tabProp}`    | chrome.tabs.Tab ※3                    | v3.1.0 🧪🧪
 
 ※ Types are automatically converted.  
 　Example: `${Math.not(false)}`, `${Math.not(0)}`, `${Math.not(-0)}`,  
@@ -168,14 +172,14 @@ format          | description                           | version
 ### System Function
 format          | description                           | version
 ---             | ---                                   | ---
-`${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪
-`${Boolean.fn()}` | boolean functions                   | v----- 🧪
-`${Number.fn()}`  | number functions                    | v----- 🧪
-`${String.fn()}`  | string functions                    | v3.1.0 🧪
-`${Date.fn()}`  | date functions                        | v3.1.0 🧪
-`${Array.fn()}` | array functions                       | v----- 🧪
-`${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪
-`${System.eval(arg)}`  | Treat arg as format (Function processing) | v----- 🧪
+`${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪🧪
+`${Boolean.fn()}` | boolean functions                   | v----- 🧪🧪
+`${Number.fn()}`  | number functions                    | v----- 🧪🧪
+`${String.fn()}`  | string functions                    | v3.1.0 🧪🧪
+`${Date.fn()}`  | date functions                        | v3.1.0 🧪🧪
+`${Array.fn()}` | array functions                       | v----- 🧪🧪
+`${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪🧪
+`${System.eval(arg)}`  | Treat arg as format (Function processing) | v----- 🧪🧪
 
 Math.fn(): add / sub / mul / div / mod / and / or / not /random  
 Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
@@ -190,11 +194,11 @@ Array.fn(): at / concat / includes / indexOf / isArray / join / pop / push / rev
 ### Value Function
 format          | description                           | version
 ---             | ---                                   | ---
-`${in}`<br>Example: `${title}`         | value          | v3.1.0 🧪
-`${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced.<br>Assignment to reserved words is not possible. ※1 | v3.1.0 🧪
-`${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}` | Accessing Array and Object. | v3.1.0 🧪
-`${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪
-`${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪
+`${in}`<br>Example: `${title}`         | value          | v3.1.0 🧪🧪
+`${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced.<br>Assignment to reserved words is not possible. ※1 | v3.1.0 🧪🧪
+`${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}` | Accessing Array and Object. | v3.1.0 🧪🧪
+`${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪🧪
+`${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪🧪
 
 in.fn: length  
 in.fn(): replace / replaceAll / match / search / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
@@ -244,9 +248,7 @@ ${text0} = www.google.com
 + Compilation of separator is performed only once, at the beginning.
   + This feature comes into play when setting initial values.
 + At this time, we disclaim all warranties including compatibility.
-+ Please check the source code for details on this feature. (compiler.js)
-+ For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
-  + [Bookmarklet sample](https://github.com/k08045kk/CopyTabTitleUrl/wiki/Bookmarklet)
+
 
 
 ## Scripting
@@ -256,81 +258,84 @@ ${text0} = www.google.com
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
+  + The option appears when you enable [Use Extended Edit Mode 🧪].
+  + Please check the source code for details on this feature.
+    + `/background/scripting.js`
 
 format          | description                           | version
 ---             | ---                                   | ---
-`${scripting}`  | true / false                          | v3.1.0 🧪
-`${canonicalUrl}`   | `${pageCanonicalUrl}` or `${ogUrl}` or `${url}` | v3.1.0 🧪
-`${ogpUrl}`     | `${ogUrl}` or `${pageCanonicalUrl}` or `${url}`     | v3.1.0 🧪
-`${ogpImage}`   | `${ogImage}` or `${pageImageSrc}`     | v3.1.0 🧪
-`${ogpTitle}`   | `${ogTitle}` or `${metaTitle}` or `${pageTitle}` or `${title}` | v3.1.0 🧪
-`${ogpDescription}` | `${ogDescription}` or `${metaDescription}`      | v3.1.0 🧪
-
-
-format          | description                           | version
----             | ---                                   | ---
-`${pageTitle}`  | `document.title`                      | v3.1.0 v3.2.0 🧪
-`${pageURL}`    | `document.URL`                        | v3.2.0 🧪
-`${pageCharset}`    | `document.characterSet`           | v3.2.0 🧪
-`${pageContentType}`| `document.contentType`            | v3.2.0 🧪
-`${pageCookie}`     | `document.cookie`                 | v3.2.0 🧪
-`${pageDir}`        | `document.dir`                    | v3.2.0 🧪
-`${pageDoctype}`    | `document.doctype`                | v3.2.0 🧪
-`${pageLastModified}`   | `document.lastModified`       | v3.2.0 🧪
-`${pageReferrer}`   | `document.referrer`               | v3.2.0 🧪
-`${pageLang}`       | `document.documentElement.lang`   | v3.2.0 🧪
-`${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪
-`${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪
-`${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪
-`${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪
-`${pageHs}`     | `<h1>...</h1>` or `<h2>...</h2>` or ...       | v----- 🧪
-`${pageAhrefs}` | `<a href="...">`                      | v----- 🧪
-`${pageImages}` | `<img src="...">`                     | v----- 🧪
-`${pageURLs}`   | all frame URLs                        | v----- 🧪
-`${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪
-`${pagePrompt}` | `window.prompt()` ※1, ※2            | v3.2.0 🧪
+`${scripting}`  | true / false                          | v3.1.0 🧪🧪
+`${canonicalUrl}`   | `${pageCanonicalUrl}` or `${ogUrl}` or `${url}` | v3.1.0 🧪🧪
+`${ogpUrl}`     | `${ogUrl}` or `${pageCanonicalUrl}` or `${url}`     | v3.1.0 🧪🧪
+`${ogpImage}`   | `${ogImage}` or `${pageImageSrc}`     | v3.1.0 🧪🧪
+`${ogpTitle}`   | `${ogTitle}` or `${metaTitle}` or `${pageTitle}` or `${title}` | v3.1.0 🧪🧪
+`${ogpDescription}` | `${ogDescription}` or `${metaDescription}`      | v3.1.0 🧪🧪
 
 
 format          | description                           | version
 ---             | ---                                   | ---
-`${metaCharset}`    | `<meta name="charset" content="...">`   | v3.1.0 🧪
-`${metaDescription}`    | `<meta name="description" content="...">`   | v3.1.0 🧪
-`${metaKeywords}`       | `<meta name="keywords" content="...">`      | v3.1.0 🧪
-`${metaGenerator}`  | `<meta name="generator" content="...">`   | v3.1.0 🧪
-`${metaAuthor}`     | `<meta name="author" content="...">`      | v3.1.0 🧪
-`${metaCopyright}`  | `<meta name="copyright" content="...">`   | v3.1.0 🧪
-`${metaReplyTo}`    | `<meta name="reply-to" content="...">`    | v3.1.0 🧪
-`${metaTel}`    | `<meta name="tel" content="...">`     | v3.1.0 🧪
-`${metaFax}`    | `<meta name="fax" content="...">`     | v3.1.0 🧪
-`${metaCode}`   | `<meta name="code" content="...">`    | v3.1.0 🧪
-`${metaTitle}`  | `<meta name="title" content="...">`   | v3.1.0 🧪
-`${metaBuild}`  | `<meta name="build" content="...">`   | v3.1.0 🧪
-`${metaCreationDate}`   | `<meta name="creation date" content="...">`      | v3.1.0 🧪
-`${metaDate}`       | `<meta name="date" content="...">`        | v3.1.0 🧪
-`${metaLanguage}`   | `<meta name="language" content="...">`    | v3.1.0 🧪
-`${metaApplicationName}`   | `<meta name="application-name" content="...">`      | v3.1.0 🧪
-`${metaThemeColor}` | `<meta name="theme-color" content="...">` | v3.1.0 🧪
+`${pageTitle}`  | `document.title`                      | v3.1.0 v3.2.0 🧪🧪
+`${pageURL}`    | `document.URL`                        | v3.2.0 🧪🧪
+`${pageCharset}`    | `document.characterSet`           | v3.2.0 🧪🧪
+`${pageContentType}`| `document.contentType`            | v3.2.0 🧪🧪
+`${pageCookie}`     | `document.cookie`                 | v3.2.0 🧪🧪
+`${pageDir}`        | `document.dir`                    | v3.2.0 🧪🧪
+`${pageDoctype}`    | `document.doctype`                | v3.2.0 🧪🧪
+`${pageLastModified}`   | `document.lastModified`       | v3.2.0 🧪🧪
+`${pageReferrer}`   | `document.referrer`               | v3.2.0 🧪🧪
+`${pageLang}`       | `document.documentElement.lang`   | v3.2.0 🧪🧪
+`${pageCanonicalUrl}`   | `<link rel="canonical" href="...">`   | v3.1.0 🧪🧪
+`${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪🧪
+`${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪🧪
+`${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪🧪
+`${pageHs}`     | `<h1>...</h1>` or `<h2>...</h2>` or ...       | v----- 🧪🧪
+`${pageAhrefs}` | `<a href="...">`                      | v----- 🧪🧪
+`${pageImages}` | `<img src="...">`                     | v----- 🧪🧪
+`${pageURLs}`   | all frame URLs                        | v----- 🧪🧪
+`${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪🧪
+`${pagePrompt}` | `window.prompt()` ※1, ※2            | v3.2.0 🧪🧪
 
 
 format          | description                           | version
 ---             | ---                                   | ---
-`${ogTitle}`    | `<meta property="og:title" content="...">`    | v3.1.0 🧪
-`${ogType}`     | `<meta property="og:type" content="...">`     | v3.1.0 🧪
-`${ogUrl}`      | `<meta property="og:url" content="...">`      | v3.1.0 🧪
-`${ogImage}`    | `<meta property="og:image" content="...">`    | v3.1.0 🧪
-`${ogSiteName}` | `<meta property="og:site_name" content="...">`| v3.1.0 🧪
-`${ogDescription}`  | `<meta property="og:description" content="...">` | v3.1.0 🧪
-`${ogLocale}`   | `<meta property="og:locale" content="...">`   | v3.1.0 🧪
-`${ogDeterminer}`   | `<meta property="og:determiner" content="...">`  | v3.1.0 🧪
-`${ogAudio}`   | `<meta property="og:audio" content="...">`     | v3.1.0 🧪
-`${ogVideo}`   | `<meta property="og:video" content="...">`     | v3.1.0 🧪
+`${metaCharset}`    | `<meta name="charset" content="...">`   | v3.1.0 🧪🧪
+`${metaDescription}`    | `<meta name="description" content="...">`   | v3.1.0 🧪🧪
+`${metaKeywords}`       | `<meta name="keywords" content="...">`      | v3.1.0 🧪🧪
+`${metaGenerator}`  | `<meta name="generator" content="...">`   | v3.1.0 🧪🧪
+`${metaAuthor}`     | `<meta name="author" content="...">`      | v3.1.0 🧪🧪
+`${metaCopyright}`  | `<meta name="copyright" content="...">`   | v3.1.0 🧪🧪
+`${metaReplyTo}`    | `<meta name="reply-to" content="...">`    | v3.1.0 🧪🧪
+`${metaTel}`    | `<meta name="tel" content="...">`     | v3.1.0 🧪🧪
+`${metaFax}`    | `<meta name="fax" content="...">`     | v3.1.0 🧪🧪
+`${metaCode}`   | `<meta name="code" content="...">`    | v3.1.0 🧪🧪
+`${metaTitle}`  | `<meta name="title" content="...">`   | v3.1.0 🧪🧪
+`${metaBuild}`  | `<meta name="build" content="...">`   | v3.1.0 🧪🧪
+`${metaCreationDate}`   | `<meta name="creation date" content="...">`      | v3.1.0 🧪🧪
+`${metaDate}`       | `<meta name="date" content="...">`        | v3.1.0 🧪🧪
+`${metaLanguage}`   | `<meta name="language" content="...">`    | v3.1.0 🧪🧪
+`${metaApplicationName}`   | `<meta name="application-name" content="...">`      | v3.1.0 🧪🧪
+`${metaThemeColor}` | `<meta name="theme-color" content="...">` | v3.1.0 🧪🧪
+
+
+format          | description                           | version
+---             | ---                                   | ---
+`${ogTitle}`    | `<meta property="og:title" content="...">`    | v3.1.0 🧪🧪
+`${ogType}`     | `<meta property="og:type" content="...">`     | v3.1.0 🧪🧪
+`${ogUrl}`      | `<meta property="og:url" content="...">`      | v3.1.0 🧪🧪
+`${ogImage}`    | `<meta property="og:image" content="...">`    | v3.1.0 🧪🧪
+`${ogSiteName}` | `<meta property="og:site_name" content="...">`| v3.1.0 🧪🧪
+`${ogDescription}`  | `<meta property="og:description" content="...">` | v3.1.0 🧪🧪
+`${ogLocale}`   | `<meta property="og:locale" content="...">`   | v3.1.0 🧪🧪
+`${ogDeterminer}`   | `<meta property="og:determiner" content="...">`  | v3.1.0 🧪🧪
+`${ogAudio}`   | `<meta property="og:audio" content="...">`     | v3.1.0 🧪🧪
+`${ogVideo}`   | `<meta property="og:video" content="...">`     | v3.1.0 🧪🧪
 
 format          | description                           | version
 ------          | -----------                           | -------
-`${console.log(msg)}`  |                                | v----- 🧪
-`${window.alert(message)}`  |                           | v----- 🧪
-`${window.confirm(message)}`  |                         | v----- 🧪
-`${window.prompt(message,default)}`  |                  | v----- 🧪
+`${console.log(msg)}`  |                                | v----- 🧪🧪
+`${window.alert(message)}`  |                           | v----- 🧪🧪
+`${window.confirm(message)}`  |                         | v----- 🧪🧪
+`${window.prompt(message,default)}`  |                  | v----- 🧪🧪
 
 ※ Scripting does not work on pages where content scripts do not work.  
 　 Example: `chrome://`, `mozilla.org`  
@@ -358,3 +363,9 @@ format          | description                           | version
 format          | description                           | version
 ------          | -----------                           | -------
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
+
+
+
+## Remarks
++ For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
+  + [Bookmarklet sample](https://github.com/k08045kk/CopyTabTitleUrl/wiki/Bookmarklet)
