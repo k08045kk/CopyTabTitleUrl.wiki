@@ -358,7 +358,8 @@ format          | description                           | version
 
 
 ## Text
-+  Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
++ Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
+  + The option appears when you enable [Use Extended Edit Mode 🧪].
 
 format          | description                           | version
 ------          | -----------                           | -------
