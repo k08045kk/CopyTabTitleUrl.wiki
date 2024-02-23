@@ -43,6 +43,19 @@ format          | description                           | version
 ※🗑️ Deprecated: `${TITLE}`, `${URL}`, `${ENTER}`, `${TEXT}`, `${selectedText}`, `${INDEX}`, `${id}`, `${ID}`  
 
 
+### Character code
+format          | description                           | version
+---             | ---                                   | ---
+`${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
+`${CR}`, `${r}`🗑️  | Carriage Return (\r)                  | v1.1.1, v1.5.2 🧪
+`${LF}`, `${n}`🗑️  | Line Feed (\n)                        | v1.1.1, v1.5.2 🧪
+`${TAB}`, `${t}`🗑️ | Horizontal Tab (\t)                   | v0.0.9, v1.5.2 🧪
+`${$}`          | $                                     | v1.5.4
+<del>`${xXX}`</del>🗑️ | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
+
+※🗑️ Deprecated: `${\r}`,  `${\n}`, `${\t}`,  `${r}`,  `${n}`, `${t}`, `${cr}`, `${lf}`,  `${tab}`  
+※ In particular, the use of `${tab}` is discouraged. (because it may be used in Programmable Format)  
+
 
 ### Info (Context Menu)
 format          | description                           | version
@@ -62,21 +75,6 @@ format          | description                           | version
 
 ※ see https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/menus/OnClickData
 ※ You can also browse from multiple tabs.
-
-
-
-### Character code
-format          | description                           | version
----             | ---                                   | ---
-`${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
-`${CR}`, `${r}`🗑️  | Carriage Return (\r)                  | v1.1.1, v1.5.2 🧪
-`${LF}`, `${n}`🗑️  | Line Feed (\n)                        | v1.1.1, v1.5.2 🧪
-`${TAB}`, `${t}`🗑️ | Horizontal Tab (\t)                   | v0.0.9, v1.5.2 🧪
-`${$}`          | $                                     | v1.5.4
-<del>`${xXX}`</del>🗑️ | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
-
-※🗑️ Deprecated: `${\r}`,  `${\n}`, `${\t}`,  `${r}`,  `${n}`, `${t}`, `${cr}`, `${lf}`,  `${tab}`  
-※ In particular, the use of `${tab}` is discouraged. (because it may be used in Programmable Format)  
 
 
 ### Date
