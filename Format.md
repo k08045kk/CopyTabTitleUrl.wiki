@@ -44,6 +44,27 @@ format          | description                           | version
 
 
 
+### Info (Context Menu)
+format          | description                           | version
+---             | ---                                   | ---
+`${infoButton}` | 0:left / 1:middle / 2:right           | v3.4.0 [Firefox Only]
+`${infoEditable}` | true / false                        | v3.4.0
+`${infoFrameId}`  |                                     | v3.4.0
+`${infoFrameUrl}` |                                     | v3.4.0
+`${infoLinkText}` |                                     | v3.4.0 [Firefox Only]
+`${infoLinkUrl}`  |                                     | v3.4.0
+`${infoMediaType}`  |                                   | v3.4.0
+`${infoModifiers}`  | [], ["Ctrl"], ["Shift","Ctrl"], ...  | v3.4.0 [Firefox Only]
+`${infoPageUrl}`    |                                   | v3.4.0
+`${infoSelectionText}`  |                               | v3.4.0
+`${infoSrcUrl}`         |                               | v3.4.0
+`${infoTargetElementId}`|                               | v3.4.0 [Firefox Only]
+
+※ see https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/menus/OnClickData
+※ You can also browse from multiple tabs.
+
+
+
 ### Character code
 format          | description                           | version
 ---             | ---                                   | ---
