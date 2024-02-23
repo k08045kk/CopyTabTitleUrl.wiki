@@ -385,20 +385,22 @@ format          | description                           | version
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
 
 
++ Enable ${type} 🧪🧪 [v-----]
+  + ${text0} = `${type='menu'}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
+  + If you need this feature, please let me know how to use it. (how many, format)
+
+
 ## Others
 + Control the visibility of context menus 🧪🧪 [v-----]
   + `chrome.contextMenus.create({documentUrlPatterns})`
   + `chrome.contextMenus.create({targetUrlPatterns})`
-  + `${documentUrlPatterns='*://example.com/*'}`
-  + `${documentUrlPatterns='["*://*.example.com/*","*://*.example.com/*"]'}`
+  + format = `${documentUrlPatterns='*://example.com/*'}[${title}](${url})`
+  + format = `${documentUrlPatterns='["*://*.example.com/*","*://*.example.com/*"]'}[${title}](${url})`
   + see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns
 + Setting the start and end characters for multiple tabs 🧪🧪 [v-----]
   + separator = `${startText='["'}", "${endText='"]'}`
   + separator = `${startText='{'}, ${endText=String.fromCharCode(125)}`
   + Enable JSON format for objects and arrays.
-+ Extended context menu 🧪🧪 [v-----]
-  + format10 = `${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
-  + If you need this feature, please let me know how to use it. (how many, format)
 
 
 ## Remarks
