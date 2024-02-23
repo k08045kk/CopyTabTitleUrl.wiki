@@ -2,12 +2,12 @@
 + Show popup
   + Use format2
     + Include format2 in the popup.
-  + Use context menu title 🧪
+  + Use context menu title 🧪 [v3.1.0]
     + Newline characters are not allowed in the title.
     + [title and URL] cannot be set. If you want to set it, please specify a space at the end.
-  + Show format tooltip 🧪
+  + Show format tooltip 🧪 [v3.1.0]
     + Set format in the title attribute.
-  + Remember target 🧪
+  + Remember target 🧪 [v3.3.1]
     + Retains previous target settings.
 + Copy format
   + Show completion popup
@@ -83,12 +83,12 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
   + Interprets percent encoding.
 + Decode the Punycode
   + Interpret the Punycode.
-+ Copy using Clipboard API (Firefox only) 🧪
++ Copy using Clipboard API 🧪 (Firefox only)
   + dom.event.clipboardevents.enabled=false Countermeasure.
 + Copy in text/html format 🧪
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression /<.+>/
-+ Copy space if empty string 🧪🧪
++ Copy space if empty string 🧪🧪 [v3.3.5]
 + Newline character 🧪
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
 + Separate multiple tabs 🧪
@@ -100,7 +100,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
   + Exclude hidden tabs from the selected tabs.
 + Use English on Options page [v3.1.0]
   + The Options page is displayed in English.
-+ Use Extended Edit Mode [v3.1.0]🧪🧪
++ Use Extended Edit Mode 🧪🧪 [v3.1.0]
   + Edit the target in the context menu of [title and URL][title][URL].
   + Edit the format of [title and URL][title][URL].
   + Show options that don't work on mobile.
