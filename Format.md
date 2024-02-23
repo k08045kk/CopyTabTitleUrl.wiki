@@ -393,9 +393,12 @@ format          | description                           | version
   + `${documentUrlPatterns='["*://*.example.com/*","*://*.example.com/*"]'}`
   + see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns
 + Setting the start and end characters for multiple tabs 🧪🧪 [v-----]
-  + separator = `${startText='['}${endText=']'}`
-  + separator = `${startText='{'}${endText=String.fromCharCode(125)}`
+  + separator = `${startText='["'}", "${endText='"]'}`
+  + separator = `${startText='{'}, ${endText=String.fromCharCode(125)}`
   + Enable JSON format for objects and arrays.
++ Extended context menu 🧪🧪 [v-----]
+  + format10 = `${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
+  + If you need this feature, please let me know how to use it. (how many, format)
 
 
 ## Remarks
