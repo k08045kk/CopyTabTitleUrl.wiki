@@ -81,16 +81,27 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
 ## Others
 + Decode the URL
   + Interprets percent encoding.
+  + Example: Enable:  `https://translate.google.co.jp/?text=日本語`
+  + Example: Disable: `https://translate.google.co.jp/?text=%E6%97%A5%E6%9C%AC%E8%AA%9E`
 + Decode the Punycode
   + Interpret the Punycode.
+  + Example: Enable:  `https://日本語.jp/`
+  + Example: Disable: `https://xn--wgv71a119e.jp/`
 + Copy using Clipboard API 🧪 (Firefox only)
+  + Try this if copying doesn't work in Firefox.
   + dom.event.clipboardevents.enabled=false Countermeasure.
+  + Enable:  `navigator.clipboard.writeText()`.
+  + Disable: `document.execCommand('copy')`.
 + Copy in text/html format 🧪
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression /<.+>/
+  + Does not work if [Copy using Clipboard API] is enabled.
 + Copy space if empty string 🧪🧪 [v3.3.5]
+  + If an empty string is to be copied, a space will be output.
+  + If you paste empty characters, you cannot overwrite the selected string. This can be misleading when debugging.
 + Newline character 🧪
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
+  + Older MacOS are not considered.
 + Separate multiple tabs 🧪
   + Separate multiple tabs with a specified string.
   + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
@@ -98,12 +109,15 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
   + Exclude pinned tabs from the selected tabs.
 + Exclude hidden tabs (Firefox only)
   + Exclude hidden tabs from the selected tabs.
+  + Firefox's tab management extension allows you to hide some of the tabs on the tab bar.
 + Use English on Options page [v3.1.0]
   + The Options page is displayed in English.
-+ Use Extended Edit Mode 🧪🧪 [v3.1.0]
++ Use Extended Edit Mode 🧪 [v3.1.0]
+  + Displays functions marked with 🧪🧪.
   + Edit the target in the context menu of [title and URL][title][URL].
   + Edit the format of [title and URL][title][URL].
   + Show options that don't work on mobile.
 + Use Extended Mode
+  + Displays functions marked with 🧪.
   + It opens up advanced features that are hidden in the standard mode.
 
