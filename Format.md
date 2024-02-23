@@ -385,6 +385,18 @@ format          | description                           | version
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
 
 
+## Others
++ Control the visibility of context menus 🧪🧪 [v-----]
+  + `chrome.contextMenus.create({documentUrlPatterns})`
+  + `chrome.contextMenus.create({targetUrlPatterns})`
+  + `${documentUrlPatterns='*://example.com/*'}`
+  + `${documentUrlPatterns='["*://*.example.com/*","*://*.example.com/*"]'}`
+  + see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns
++ Setting the start and end characters for multiple tabs 🧪🧪 [v-----]
+  + separator = `${startText='['}${endText=']'}`
+  + separator = `${startText='{'}${endText=String.fromCharCode(125)}`
+  + Enable JSON format for objects and arrays.
+
 
 ## Remarks
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
