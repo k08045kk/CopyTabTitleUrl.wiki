@@ -28,7 +28,15 @@ If there is only one item, a single menu is displayed; if there are more than on
   + [Enable `$${menu}` on `$${textn}` 🧪🧪] can be used instead.
   + Expected usage: format9: `[${linkSelectionTitle}](${linkSrcUrl})`
 + Enable `$${menu}` on `$${textn}` 🧪🧪 [v3.4.1]
-  + ${text0} = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
+  + You must enable [Enable programmable format 🧪🧪][Enable $${text0} - $${text9} 🧪🧪] to use it.
+  + `${text0}` = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
+  + `${menu}` = (`true` / `"true"`)
+  + `${menuType}` = (`normal` / `separator` / default:`normal`)
+  + `${menuTarget}` = (`tab` / `window` / `all` / default:`tab`)
+  + `${menuTitle}` = Title text (default: `formatn`)
+  + `${menuContexts}` = `["page","selection"]` (default: user setting)
+  + `${menuDocumentUrlPatterns}` = `["example.com"]` (default: none)
+  + `${menuTargetUrlPatterns}` = `["example.com"]` (default: none)
 
 
 
