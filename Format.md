@@ -403,6 +403,22 @@ format          | description                           | version
 ------          | -----------                           | -------
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
 
+### Extended Context Menu
++ Enable `$${menu}` on `$${textn}` 🧪🧪 [v3.4.1]
+  + You must enable [Enable programmable format 🧪🧪][Enable `$${text0}` - `$${text9}` 🧪🧪] to use it.
+  + `${text0}` = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
+  + If you need this feature, please let me know how to use it. (how many, format)
+
+format          | description                           | version
+------          | -----------                           | -------
+`${menu}`       | `true` / `"true"`                     | v3.4.1 🧪🧪
+`${menuType}`   | `normal` / `separator` / default:`normal` | v3.4.1 🧪🧪
+`${menuTarget}` | `tab` / `window` / `all` / default:`tab`  | v3.4.1 🧪🧪
+`${menuTitle}`  | Title text (default: `formatn`)       | v3.4.1 🧪🧪
+`${menuContexts}` | `["page","selection"]` (default: user setting)   | v3.4.1 🧪🧪
+`${menuDocumentUrlPatterns}` | `["example.com"]` (default: none)     | v3.4.1 🧪🧪
+`${menuTargetUrlPatterns}`   | `["example.com"]` (default: none)     | v3.4.1 🧪🧪
+
 
 ## Others
 + Control the visibility of context menus 🧪🧪 [v-----]
