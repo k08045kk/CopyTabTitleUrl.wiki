@@ -416,17 +416,13 @@ format          | description                           | version
 `${menuTarget}` | `tab` / `window` / `all` / default:`tab`  | v3.4.1 🧪🧪
 `${menuTitle}`  | Title text (default: `formatn`)       | v3.4.1 🧪🧪
 `${menuContexts}` | `["page","selection"]` (default: user setting)   | v3.4.1 🧪🧪
-`${menuDocumentUrlPatterns}` | `["example.com"]` (default: none)     | v3.4.1 🧪🧪
-`${menuTargetUrlPatterns}`   | `["example.com"]` (default: none)     | v3.4.1 🧪🧪
+`${menuDocumentUrlPatterns}` | `["*://example.com/*"]` (default: none)     | v3.4.1 🧪🧪
+`${menuTargetUrlPatterns}`   | `["*://*.example.com/*","*://*.example.com/*"]` (default: none)     | v3.4.1 🧪🧪
+
+※ see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns
 
 
 ## Others
-+ Control the visibility of context menus 🧪🧪 [v-----]
-  + `chrome.contextMenus.create({documentUrlPatterns})`
-  + `chrome.contextMenus.create({targetUrlPatterns})`
-  + format = `${documentUrlPatterns='*://example.com/*'}[${title}](${url})`
-  + format = `${documentUrlPatterns='["*://*.example.com/*","*://*.example.com/*"]'}[${title}](${url})`
-  + see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns
 + Setting the start and end characters for multiple tabs 🧪🧪 [v-----]
   + separator = `${startText='["'}", "${endText='"]'}`
   + separator = `${startText='{'}, ${endText=String.fromCharCode(125)}`
