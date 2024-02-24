@@ -25,18 +25,11 @@ If there is only one item, a single menu is displayed; if there are more than on
 
 + Set only format9 in specific context menu 🗑️🧪🧪
   + Selection, Link, Image Set only format9 in context menus.
-  + [Enable `$${menu}` on `$${textn}` 🧪🧪] can be used instead.
+  + [Enable `${menu}` on `${textn}` 🧪🧪] can be used instead.
   + Expected usage: format9: `[${linkSelectionTitle}](${linkSrcUrl})`
-+ Enable `$${menu}` on `$${textn}` 🧪🧪 [v3.4.1]
-  + You must enable [Enable programmable format 🧪🧪][Enable $${text0} - $${text9} 🧪🧪] to use it.
-  + `${text0}` = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
-  + `${menu}` = (`true` / `"true"`)
-  + `${menuType}` = (`normal` / `separator` / default:`normal`)
-  + `${menuTarget}` = (`tab` / `window` / `all` / default:`tab`)
-  + `${menuTitle}` = Title text (default: `formatn`)
-  + `${menuContexts}` = `["page","selection"]` (default: user setting)
-  + `${menuDocumentUrlPatterns}` = `["example.com"]` (default: none)
-  + `${menuTargetUrlPatterns}` = `["example.com"]` (default: none)
++ Enable `${menu}` on `${textn}` 🧪🧪 [v3.4.1]
+  + Please refer to following URL for details.
+  + see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#text
 
 
 
