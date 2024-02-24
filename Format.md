@@ -404,8 +404,8 @@ format          | description                           | version
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
 
 ### Extended Context Menu
-+ Enable `$${menu}` on `$${textn}` 🧪🧪 [v3.4.1]
-  + You must enable [Enable programmable format 🧪🧪][Enable `$${text0}` - `$${text9}` 🧪🧪] to use it.
++ Enable `${menu}` on `${textn}` 🧪🧪 [v3.4.1]
+  + You must enable [Enable programmable format 🧪🧪][Enable `${text0}` - `${text9}` 🧪🧪] to use it.
   + `${text0}` = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
   + If you need this feature, please let me know how to use it. (how many, format)
 
