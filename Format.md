@@ -404,8 +404,8 @@ format          | description                           | version
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
 
 
-+ Enable ${type} 🧪🧪 [v-----]
-  + ${text0} = `${type='menu'}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
++ Enable ${menu} 🧪🧪 [v3.4.1]
+  + ${text0} = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
   + If you need this feature, please let me know how to use it. (how many, format)
 
 
