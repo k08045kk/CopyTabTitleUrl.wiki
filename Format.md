@@ -156,6 +156,7 @@ reStructuredText:
 
 ## Programmable Format
 + Enable programmable format 🧪🧪 [v3.1.0]
+  + Alias, function name: programmable format, programmable 
   + The format can be extended using functions and assignments.
   + The option appears when you enable [Use Extended Edit Mode 🧪].
   + Please check the source code for details on this feature.
@@ -272,6 +273,7 @@ ${text0} = www.google.com
 
 ## Scripting
 + Use content script for active tab 🧪🧪 [v3.1.0]
+  + Alias, function name: scripting, content script
   + Use page content using content script.
   + Selection text can now be used outside of context menus.
   + Works on active tab.
@@ -378,6 +380,7 @@ format          | description                           | version
 
 ## Scripting (main world)
 + Enable main world content script 🧪🧪 [v3.3.6]
+  + Alias, function name: scripting, main scripting, main content script
 
 format          | description                           | version
 ---             | ---                                   | ---
@@ -397,6 +400,7 @@ window.CopyTabTitleUrl = {text0: 'main world text'};
 
 ## Text
 + Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
+  + Alias, function name: Text, `${textn}`
   + The option appears when you enable [Use Extended Edit Mode 🧪].
 
 format          | description                           | version
@@ -404,9 +408,11 @@ format          | description                           | version
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
 
 ### Extended Context Menu
-+ Enable `${menu}` on `${textn}` 🧪🧪 [v3.4.1]
++ Enable `${menu}` 🧪🧪 [v3.4.1]
+  + Alias, function name: Extended Context Menu, `${menu}`
   + You must enable [Enable programmable format 🧪🧪][Enable `${text0}` - `${text9}` 🧪🧪] to use it.
   + `${text0}` = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
+  + Expansion to format strings needs to be considered. (if there is a strong demand, we will consider it)
   + If you need this feature, please let me know how to use it. (how many, format)
 
 format          | description                           | version
@@ -424,6 +430,7 @@ format          | description                           | version
 
 ## Others
 + Setting the start and end characters for multiple tabs 🧪🧪 [v-----]
+  + Alias, function name: `${startText}`, `${endText}`
   + separator = `${startText='["'}", "${endText='"]'}`
   + separator = `${startText='{'}, ${endText=String.fromCharCode(125)}`
   + Enable JSON format for objects and arrays.
