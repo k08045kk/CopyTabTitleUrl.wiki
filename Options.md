@@ -72,7 +72,7 @@ format          | description                           | version
     + Use activeTab permission.
     + Does not use host permission.
 + Enable main world content script 🧪🧪 [v3.3.6]
-+ Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
++ Enable `${text0}` - `${text9}` 🧪🧪 [v3.3.4]
 + Enable `${menu}` 🧪🧪 [v3.4.1]
 
 Please refer to following URL for details.  
