@@ -407,7 +407,7 @@ window.CopyTabTitleUrl.text0 = 'main world text';
 
 
 ## Text
-+ Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
++ Enable `${text0}` - `${text9}` 🧪🧪 [v3.3.4]
   + Alias, function name: Text, `${textn}`
   + The option appears when you enable [Use Extended Edit Mode 🧪].
 
