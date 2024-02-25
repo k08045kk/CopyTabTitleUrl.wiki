@@ -401,7 +401,8 @@ format          | description                           | version
 // @grant       none
 // ==/UserScript==
 
-window.CopyTabTitleUrl = {text0: 'main world text'};
+window.CopyTabTitleUrl = window.CopyTabTitleUrl || {};
+window.CopyTabTitleUrl.text0 = 'main world text';
 ```
 
 
