@@ -158,6 +158,9 @@ reStructuredText:
 + Enable programmable format 🧪🧪 [v3.1.0]
   + Alias, function name: programmable format, programmable 
   + The format can be extended using functions and assignments.
+    + Please do not write complicated processing using this function.
+    + This feature exists to connect multiple features.
+      + browser information, regular expressions, user scripts, external programs.
   + The option appears when you enable [Use Extended Edit Mode 🧪].
   + Please check the source code for details on this feature.
     + `/background/compiler.js`
