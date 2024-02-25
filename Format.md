@@ -430,10 +430,10 @@ format          | description                           | version
 `${menuTarget}` | `tab` / `window` / `all` / default:`tab`  | v3.4.1 🧪🧪
 `${menuTitle}`  | Title text (default: `formatn`)       | v3.4.1 🧪🧪
 `${menuContexts}` | `["page","selection"]` (default: user setting)   | v3.4.1 🧪🧪
-`${menuDocumentUrlPatterns}` | `["*://example.com/*"]` (default: none)     | v3.4.1 🧪🧪
-`${menuTargetUrlPatterns}`   | `["*://*.example.com/*","*://*.example.com/*"]` (default: none)     | v3.4.1 🧪🧪
+`${menuDocumentUrlPatterns}` | `["*://example.com/*"]` (default: none) ※1     | v3.4.1 🧪🧪
+`${menuTargetUrlPatterns}`   | `["*://*.example.com/*","*://*.example.com/*"]` (default: none) ※1    | v3.4.1 🧪🧪
 
-※ see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns
+※1: see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns  
 
 
 ## Others
