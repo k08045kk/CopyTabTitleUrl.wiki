@@ -27,9 +27,6 @@ If there is only one item, a single menu is displayed; if there are more than on
   + Selection, Link, Image Set only format9 in context menus.
   + [Enable `${menu}` on `${textn}` 🧪🧪] can be used instead.
   + Expected usage: format9: `[${linkSelectionTitle}](${linkSrcUrl})`
-+ Enable `${menu}` on `${textn}` 🧪🧪 [v3.4.1]
-  + Please refer to following URL for details.
-  + see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#text
 
 
 
@@ -74,7 +71,9 @@ format          | description                           | version
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
-+  Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
++ Enable main world content script 🧪🧪 [v3.3.6]
++ Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
++ Enable `${menu}` on `${textn}` 🧪🧪 [v3.4.1]
 
 Please refer to following URL for details.  
 see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#programmable-format  
