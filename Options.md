@@ -50,7 +50,7 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
 You can freely create copy strings using the format ${value}.  
 
 Please refer to following URL for details on format.  
-see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#format  
+see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format  
 
 ### Standard
 format          | description                           | version
@@ -73,11 +73,10 @@ format          | description                           | version
     + Does not use host permission.
 + Enable main world content script 🧪🧪 [v3.3.6]
 + Enable ${text0} - ${text9} 🧪🧪 [v3.3.4]
-+ Enable `${menu}` on `${textn}` 🧪🧪 [v3.4.1]
++ Enable `${menu}` 🧪🧪 [v3.4.1]
 
 Please refer to following URL for details.  
-see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#programmable-format  
-see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting  
+see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 
 
 
@@ -92,27 +91,30 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format#scripting
   + Example: Disable: `https://xn--wgv71a119e.jp/`
 + Copy using Clipboard API 🧪 (Firefox only)
   + Try this if copying doesn't work in Firefox.
-  + dom.event.clipboardevents.enabled=false Countermeasure.
+  + `dom.event.clipboardevents.enabled=false` Countermeasure.
   + Enable:  `navigator.clipboard.writeText()`.
   + Disable: `document.execCommand('copy')`.
 + Copy in text/html format 🧪
   + Copy not only text/plain but also text/html format.
-  + When matching the regular expression /<.+>/
+  + When matching the regular expression: `/<.+>/`
   + Does not work if [Copy using Clipboard API] is enabled.
 + Copy space if empty string 🧪🧪 [v3.3.5]
   + If an empty string is to be copied, a space will be output.
   + If you paste empty characters, you cannot overwrite the selected string. This can be misleading when debugging.
+-----
 + Newline character 🧪
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
   + Older MacOS are not considered.
 + Separate multiple tabs 🧪
   + Separate multiple tabs with a specified string.
   + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
+-----
 + Exclude pinned tabs
   + Exclude pinned tabs from the selected tabs.
 + Exclude hidden tabs (Firefox only)
   + Exclude hidden tabs from the selected tabs.
   + Firefox's tab management extension allows you to hide some of the tabs on the tab bar.
+-----
 + Use English on Options page [v3.1.0]
   + The Options page is displayed in English.
 + Use Extended Edit Mode 🧪 [v3.1.0]
