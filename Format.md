@@ -381,6 +381,13 @@ format          | description                           | version
 ## Scripting (main world)
 + Enable main world content script 🧪🧪 [v3.3.6]
   + Alias, function name: scripting, main scripting, main content script
+  + Non-string values are treated as strings: `window.CopyTabTitleUrl?.text0?.toString() ?? ''`
+  + Read values from main world. However, no writing is done.
+  + If you write a value to `window`, it may be used as fingerprinting. Please use with caution.
+  + Possible use is to switch format on a site-by-site basis.
+    + `${pageText0}` or `${title}${enter}${url}`
+    + `${Math.cond(pageText0)}${x=title.concat(enter,url)}${Math.condn(pageText0,x)}`
+  + Possible use is to write a user script to describe an overly complex format.
 
 format          | description                           | version
 ---             | ---                                   | ---
