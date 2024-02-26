@@ -37,7 +37,7 @@ format          | description                           | version
 
 ※1: Used in the context menus.  
 ※2: Used in the selection context menus.  
-　　You can use it outside of the context menu by enabling [Use content script for active tab].  
+　　You can use it outside of the context menu by enabling [Use content script for active tab 🧪🧪].  
 ※3: Used in the link context menu.  
 ※4: Used in the image context menu.  
 ※🗑️ Deprecated: `${TITLE}`, `${URL}`, `${ENTER}`, `${TEXT}`, `${selectedText}`, `${INDEX}`, `${id}`, `${ID}`  
