@@ -22,7 +22,7 @@ format          | description                           | version
 `${frameUrl}`   | Frame URL or page URL (※1)           | v3.1.0 🧪
 `${text}`       | Selection text or page title (※2)     | v1.5.2 🧪
 `${selectionText}`, `${selectedText}`🗑️ | Selection text or blank text (※2)   | v2.2.1, v3.1.0 🧪
-`${linkText}`   | Link text or page title (※3)         | v2.1.0 🧪 (Firefox only)
+`${linkText}`   | Link text or page title (※3)         | v2.1.0 🧪 (Firefox only 🦊)
 `${linkUrl}`, `${link}` | Link URL or page URL (※3)    | v2.1.0 🧪
 `${src}`        | "src" URL or page URL (※4)           | v2.1.0 🧪
 `${linkSelectionTitle}` | Link text or Selection text or page title (※2,3)      | v2.2.0 🧪
@@ -60,18 +60,18 @@ format          | description                           | version
 ### Info (Context Menu)
 format          | description                           | version
 ---             | ---                                   | ---
-`${infoButton}` | 0:left / 1:middle / 2:right           | v3.4.0 [Firefox Only]
+`${infoButton}` | 0:left / 1:middle / 2:right           | v3.4.0 (Firefox Only 🦊)
 `${infoEditable}` | true / false                        | v3.4.0
 `${infoFrameId}`  |                                     | v3.4.0
 `${infoFrameUrl}` |                                     | v3.4.0
-`${infoLinkText}` |                                     | v3.4.0 [Firefox Only]
+`${infoLinkText}` |                                     | v3.4.0 (Firefox Only 🦊)
 `${infoLinkUrl}`  |                                     | v3.4.0
 `${infoMediaType}`  |                                   | v3.4.0
-`${infoModifiers}`  | [], ["Ctrl"], ["Shift","Ctrl"], ...  | v3.4.0 [Firefox Only]
+`${infoModifiers}`  | [], ["Ctrl"], ["Shift","Ctrl"], ...  | v3.4.0 (Firefox Only 🦊)
 `${infoPageUrl}`    |                                   | v3.4.0
 `${infoSelectionText}`  |                               | v3.4.0
 `${infoSrcUrl}`         |                               | v3.4.0
-`${infoTargetElementId}`|                               | v3.4.0 [Firefox Only]
+`${infoTargetElementId}`|                               | v3.4.0 (Firefox Only 🦊)
 
 ※ see https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/menus/OnClickData  
 ※ You can also browse from multiple tabs.  
@@ -155,7 +155,7 @@ reStructuredText:
 
 
 ## Programmable Format
-+ Enable programmable format 🧪🧪 [v3.1.0]
++ [Enable programmable format 🧪🧪] [v3.1.0]
   + Alias, function name: programmable format, programmable 
   + The format can be extended using functions and assignments.
     + Please do not write complicated processing using this function.
@@ -275,7 +275,7 @@ ${text0} = www.google.com
 
 
 ## Scripting
-+ Use content script for active tab 🧪🧪 [v3.1.0]
++ [Use content script for active tab 🧪🧪] [v3.1.0]
   + Alias, function name: scripting, content script
   + Use page content using content script.
   + Selection text can now be used outside of context menus.
@@ -382,7 +382,7 @@ format          | description                           | version
 
 
 ## Scripting (main world)
-+ Enable main world content script 🧪🧪 [v3.3.6]
++ [Enable main world content script 🧪🧪] [v3.3.6]
   + Alias, function name: scripting, main scripting, main content script
   + Non-string values are treated as strings: `window.CopyTabTitleUrl?.text0?.toString() ?? ''`
   + Read values from main world. However, no writing is done.
@@ -410,7 +410,7 @@ window.CopyTabTitleUrl.text0 = 'main world text';
 
 
 ## Text
-+ Enable `${text0}` - `${text9}` 🧪🧪 [v3.3.4]
++ [Enable `${text0}` - `${text9}` 🧪🧪] [v3.3.4]
   + Alias, function name: Text, `${textn}`
   + The option appears when you enable [Use Extended Edit Mode 🧪].
 
@@ -419,7 +419,7 @@ format          | description                           | version
 `${text0}` - `${text9}` | free input string ("}" can be included.) | v3.1.0 v3.3.4 🧪🧪
 
 ### Extended Context Menu
-+ Enable `${menu}` 🧪🧪 [v3.4.1]
++ [Enable `${menu}` 🧪🧪] [v3.4.1]
   + Alias, function name: Extended Context Menu, `${menu}`
   + You must enable [Enable programmable format 🧪🧪][Enable `${text0}` - `${text9}` 🧪🧪] to use it.
   + `${text0}` = `${menu=true}${menuTitle='format10'}${menuTarget='tab'}[${title}](${url})`
@@ -440,7 +440,7 @@ format          | description                           | version
 
 
 ## Others
-+ Setting the start and end characters for multiple tabs 🧪🧪 [v-----]
++ [Setting the start and end characters for multiple tabs 🧪🧪] [v-----]
   + Alias, function name: `${startText}`, `${endText}`
   + separator = `${startText='["'}", "${endText='"]'}`
   + separator = `${startText='{'}, ${endText=String.fromCharCode(125)}`
