@@ -438,7 +438,7 @@ format          | description                           | version
 `${menuDocumentUrlPatterns}` | `["*://example.com/*"]` (default: none) ※2     | v3.4.1 🧪🧪
 `${menuTargetUrlPatterns}`   | `["*://*.example.com/*","*://*.example.net/*"]` (default: none) ※2    | v3.4.1 🧪🧪
 
-※1: see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/menus/ContextType
+※1: see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/menus/ContextType  
 ※2: see https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns  
 
 
