@@ -88,7 +88,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Interpret the Punycode.
   + Example: Enable:  `https://日本語.jp/`
   + Example: Disable: `https://xn--wgv71a119e.jp/`
-+ [Copy using Clipboard API 🧪] (Firefox only)
++ [Copy using Clipboard API 🧪] (Firefox only 🦊)
   + Try this if copying doesn't work in Firefox.
   + `dom.event.clipboardevents.enabled=false` Countermeasure.
     + No automatic detection. Please set it explicitly.
@@ -113,7 +113,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 -----
 + [Exclude pinned tabs]
   + Exclude pinned tabs from the selected tabs.
-+ [Exclude hidden tabs] (Firefox only)
++ [Exclude hidden tabs] (Firefox only 🦊)
   + Exclude hidden tabs from the selected tabs.
   + Firefox's tab management extension allows you to hide some of the tabs on the tab bar.
 -----
