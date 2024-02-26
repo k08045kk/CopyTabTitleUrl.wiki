@@ -73,7 +73,7 @@ format          | description                           | version
 `${infoSrcUrl}`         |                               | v3.4.0
 `${infoTargetElementId}`|                               | v3.4.0 (Firefox Only 🦊)
 
-※ see https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/menus/OnClickData  
+※ see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/menus/OnClickData  
 ※ You can also browse from multiple tabs.  
 
 
