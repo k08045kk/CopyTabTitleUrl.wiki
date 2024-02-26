@@ -1,16 +1,19 @@
 ## Browser Action
-+ Show popup
-  + Use format2
++ [Show popup]
+  + Click on the browser action to show a popup.
+  + [Use format2]
     + Include format2 in the popup.
-  + Use context menu title 🧪 [v3.1.0]
+  + [Use context menu title 🧪] [v3.1.0]
+    + Use the context menu title for the popup item name.
     + Newline characters are not allowed in the title.
-    + [title and URL] cannot be set. If you want to set it, please specify a space at the end.
-  + Show format tooltip 🧪 [v3.1.0]
+    + `title and URL` cannot be set. If you want to set it, please specify a space at the end.
+  + [Show format tooltip 🧪] [v3.1.0]
     + Set format in the title attribute.
-  + Remember target 🧪 [v3.3.1]
-    + Retains previous target settings.
-+ Copy format
-  + Show completion popup
+  + [Remember target 🧪] [v3.3.1]
+    + Remember previous target settings.
++ [Copy format]
+  + Click on the browser action to immediately perform the copy process.
+  + [Show completion popup]
     + Show notification when copying
 
 ※ Note: `${text}` and similar formats have some limitations in Browser Action functionality.  
@@ -23,10 +26,10 @@ Add an item to the right-click menu.
 If there is no selection, it will not be added to the context menu.  
 If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
 
-+ Set only format9 in specific context menu 🗑️🧪🧪
++ [Set only format9 in specific context menu 🧪🧪]🗑️
   + Selection, Link, Image Set only format9 in context menus.
   + [Enable `${menu}` 🧪🧪] can be used instead.
-  + Expected usage: format9: `[${linkSelectionTitle}](${linkSrcUrl})`
+  + Expected usage: format9 = `[${linkSelectionTitle}](${linkSrcUrl})`
 
 
 
@@ -39,7 +42,7 @@ You can change the shortcut from the browser's standard shortcut edit screen for
 The default setting for format is [Alt+C]. The initial setting for format2 is none.  
 Using the shortcut, you can use the functions set in format / format2 for the active tab.
 
-+ Use context menu target 🧪 [v3.3.2]
++ [Use context menu target 🧪] [v3.3.2]
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
 ※ Note: `${text}` and similar formats have some limitations in Keyboard Shortcut functionality.  
@@ -47,10 +50,11 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
 
 
 ## Format
-You can freely create copy strings using the format ${value}.  
+You can freely create copy strings using the format `${value}`.  
 
 Please refer to following URL for details on format.  
 see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format  
+
 
 ### Standard
 format          | description                           | version
@@ -64,16 +68,11 @@ format          | description                           | version
 
 
 ## Extended Format
-+ Enable programmable format 🧪🧪 [v3.1.0]
-+ Enable content script for active tab 🧪🧪 [v3.1.0]
-  + Use page content using content script.
-  + Selection text can now be used outside of context menus.
-  + Works on active tab.
-    + Use activeTab permission.
-    + Does not use host permission.
-+ Enable main world content script 🧪🧪 [v3.3.6]
-+ Enable `${text0}` - `${text9}` 🧪🧪 [v3.3.4]
-+ Enable `${menu}` 🧪🧪 [v3.4.1]
++ [Enable programmable format 🧪🧪] [v3.1.0]
++ [Enable content script for active tab 🧪🧪] [v3.1.0]
++ [Enable main world content script 🧪🧪] [v3.3.6]
++ [Enable `${text0}` - `${text9}` 🧪🧪] [v3.3.4]
++ [Enable `${menu}` 🧪🧪] [v3.4.1]
 
 Please refer to following URL for details.  
 see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
@@ -81,24 +80,26 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 
 
 ## Others
-+ Decode the URL
-  + Interprets percent encoding.
++ [Decode the URL]
+  + Interpret percent encoding.
   + Example: Enable:  `https://translate.google.co.jp/?text=日本語`
   + Example: Disable: `https://translate.google.co.jp/?text=%E6%97%A5%E6%9C%AC%E8%AA%9E`
-+ Decode the Punycode
++ [Decode the Punycode]
   + Interpret the Punycode.
   + Example: Enable:  `https://日本語.jp/`
   + Example: Disable: `https://xn--wgv71a119e.jp/`
-+ Copy using Clipboard API 🧪 (Firefox only)
++ [Copy using Clipboard API 🧪] (Firefox only)
   + Try this if copying doesn't work in Firefox.
   + `dom.event.clipboardevents.enabled=false` Countermeasure.
+    + No automatic detection. Please set it explicitly.
   + Enable:  `navigator.clipboard.writeText()`.
   + Disable: `document.execCommand('copy')`.
-+ Copy in text/html format 🧪
++ [Copy in text/html format 🧪]
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression: `/<.+>/`
   + Does not work if [Copy using Clipboard API] is enabled.
-+ Copy space if empty string 🧪🧪 [v3.3.5]
+  + [title and URL][title][URL] will not work. Works only with [format][formatn].
++ [Copy space if empty string 🧪🧪] [v3.3.5]
   + If an empty string is to be copied, a space will be output.
   + If you paste empty characters, you cannot overwrite the selected string. This can be misleading when debugging.
 -----
@@ -108,21 +109,23 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 + Separate multiple tabs 🧪
   + Separate multiple tabs with a specified string.
   + Some formatting format are available. (Example: `${enter}`, `${CR}`, `${LF}`)
+  + Dynamically determined format values are not accessible. (Example: `${title}`, `${url}`)
 -----
-+ Exclude pinned tabs
++ [Exclude pinned tabs]
   + Exclude pinned tabs from the selected tabs.
-+ Exclude hidden tabs (Firefox only)
++ [Exclude hidden tabs] (Firefox only)
   + Exclude hidden tabs from the selected tabs.
   + Firefox's tab management extension allows you to hide some of the tabs on the tab bar.
 -----
-+ Use English on Options page [v3.1.0]
++ [Use English on Options page] [v3.1.0]
   + The Options page is displayed in English.
-+ Use Extended Edit Mode 🧪 [v3.1.0]
++ [Use Extended Edit Mode 🧪] [v3.1.0]
   + Displays functions marked with 🧪🧪.
   + Edit the target in the context menu of [title and URL][title][URL].
   + Edit the format of [title and URL][title][URL].
   + Show options that don't work on mobile.
-+ Use Extended Mode
++ [Use Extended Mode]
   + Displays functions marked with 🧪.
+    + The 🧪 display differs from the actual Options page display.
   + It opens up advanced features that are hidden in the standard mode.
 
