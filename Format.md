@@ -450,7 +450,7 @@ format          | description                           | version
 ## Remarks
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
 
-### Remarks: Bookmarklet
+### Bookmarklet
 ```js
 (function() {
   window.addEventListener('copy', function(event) {
