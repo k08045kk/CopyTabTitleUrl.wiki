@@ -449,4 +449,21 @@ format          | description                           | version
 
 ## Remarks
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
-  + [Bookmarklet sample](https://github.com/k08045kk/CopyTabTitleUrl/wiki/Bookmarklet)
+
+### Remarks: Bookmarklet
+```js
+(function() {
+  window.addEventListener('copy', function(event) {
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    
+    var text = '['+document.title+']('+document.URL+')';
+    event.clipboardData.setData('text/plain', text);
+  }, {capture:true, once:true});
+  document.execCommand('copy');
+})();
+```
+
+```js
+javascript:(function(){window.addEventListener('copy',function(a){a.preventDefault();a.stopImmediatePropagation();a.clipboardData.setData('text/plain','['+document.title+']('+document.URL+')')},{capture:!0,once:!0});document.execCommand('copy')})();
+```
