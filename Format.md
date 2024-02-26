@@ -195,6 +195,8 @@ format          | description                           | version
 ### System Function
 format          | description                           | version
 ---             | ---                                   | ---
+`${System.log(arg)}`      | WebExtension background DevTools Console   | v3.4.2 🧪🧪
+`${System.compile(arg)}`  | Treat arg as format (Function processing)  | v----- 🧪🧪
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪🧪
 `${Boolean.fn()}` | boolean functions                   | v----- 🧪🧪
 `${Number.fn()}`  | number functions                    | v----- 🧪🧪
@@ -202,7 +204,6 @@ format          | description                           | version
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪🧪
 `${Array.fn()}` | array functions                       | v----- 🧪🧪
 `${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪🧪
-`${System.compile(arg)}`  | Treat arg as format (Function processing) | v----- 🧪🧪
 
 Math.fn(): add / sub / mul / div / mod / and / or / not /random  
 Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
