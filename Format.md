@@ -357,16 +357,17 @@ format          | description                           | version
 
 format          | description                           | version
 ------          | -----------                           | -------
-`${console.log(msg)}`  |                                | v----- 🧪🧪
-`${window.alert(message)}`  |                           | v----- 🧪🧪
-`${window.confirm(message)}`  |                         | v----- 🧪🧪
-`${window.prompt(message,default)}`  |                  | v----- 🧪🧪
+`${console.log(msg)}`🗑️<br>Substitute: `${System.log()}` |     | v----- 🧪🧪
+`${window.alert(message)}`🗑️  |                           | v----- 🧪🧪
+`${window.confirm(message)}`🗑️  |                         | v----- 🧪🧪
+`${window.prompt(message,default)}`🗑️<br>Substitute:`${pagePrompt}`  |      | v----- 🧪🧪
 
 ※ Scripting does not work on pages where content scripts do not work.  
 　 Example: `chrome://`, `mozilla.org`  
 ※ It may be changed to `${scripting.prop}` in the future.  
 ※1: [Show completion popup] does not work.  
 ※2: Does not work with mobile popup display.  
+※ Scripting does not work on pages where content scripts do not work.  
 
 
 ### Remarks
