@@ -455,6 +455,7 @@ format          | description                           | version
 ------          | -----------                           | -------
 `${copyStartText}` | start text to copy                 | v3.4.3 🧪🧪
 `${copyEndText}`   | end text to copy                   | v3.4.3 🧪🧪
+`${copySeparator}` | separator to copy                  | v3.4.3 🧪🧪
 
 
 ## Remarks
