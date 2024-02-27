@@ -444,11 +444,17 @@ format          | description                           | version
 
 
 ## Others
-+ [Setting the start and end characters for multiple tabs 🧪🧪] [v-----]
-  + Alias, function name: `${startText}`, `${endText}`
-  + separator = `${startText='["'}", "${endText='"]'}`
-  + separator = `${startText='{'}, ${endText=String.fromCharCode(125)}`
++ Set the start and end text of the text to copy 🧪🧪 [v3.4.3]
+  + Alias, function name: `${copyStartText}`, `${copyEndText}`
+  + You must enable [Enable programmable format 🧪🧪] to use it.
   + Enable JSON format for objects and arrays.
+    + separator = `${startText='["'}", "${endText='"]'}`
+    + separator = `${startText='{'}, ${endText=String.fromCharCode(125)}`
+
+format          | description                           | version
+------          | -----------                           | -------
+`${copyStartText}` | start text to copy                 | v3.4.3 🧪🧪
+`${copyEndText}`   | end text to copy                   | v3.4.3 🧪🧪
 
 
 ## Remarks
