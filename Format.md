@@ -280,13 +280,18 @@ ${text0} = www.google.com
 + [Use content script for active tab 🧪🧪] [v3.1.0]
   + Alias, function name: scripting, content script
   + Use page content using content script.
-  + Selection text can now be used outside of context menus.
+  + Selection text can be used outside of context menus.
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
   + The option appears when you enable [Use Extended Edit Mode 🧪].
   + Please check the source code for details on this feature.
     + `/background/scripting.js`
++ [Use content script for all frames 🧪🧪] [v3.4.4]
+  + Selection text works even when subframes are selected.
+  + However, there seems to be a problem with some sites not returning responses (#66)
+    + Therefore, we set a timeout of 200ms.
+
 
 format          | description                           | version
 ---             | ---                                   | ---
@@ -319,7 +324,7 @@ format          | description                           | version
 `${pageImages}` | `<img src="...">`                     | v----- 🧪🧪
 `${pageURLs}`   | all frame URLs                        | v----- 🧪🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪🧪
-`${pagePrompt}` | `window.prompt()` ※1, ※2            | v3.2.0 🧪🧪
+`${pagePrompt}` | `window.prompt()` ※1,2,3             | v3.2.0 🧪🧪
 
 
 format          | description                           | version
@@ -368,6 +373,8 @@ format          | description                           | version
 ※ It may be changed to `${scripting.prop}` in the future.  
 ※1: [Show completion popup] does not work.  
 ※2: Does not work with mobile popup display.  
+※3: `${pagePrompt}` has no timeout setting. Therefore, processing may stop.  
+　　 Please consider carefully when using (#66)  
 ※ Scripting does not work on pages where content scripts do not work.  
 
 
@@ -385,7 +392,7 @@ format          | description                           | version
 
 
 ## Scripting (main world)
-+ [Enable main world content script 🧪🧪] [v3.3.6]
++ [Enable content script for main world 🧪🧪] [v3.3.6]
   + Alias, function name: scripting, main scripting, main content script
   + Non-string values are treated as strings: `window.CopyTabTitleUrl?.text0?.toString() ?? ''`
   + Read values from main world. However, no writing is done.
