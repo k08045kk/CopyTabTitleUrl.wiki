@@ -1,4 +1,7 @@
-## Browser Action
+## Action (Browser Action)
+Add a button to your browser toolbar. By clicking the button, you can perform the following functions.  
+In a mobile environment, the menu appears in the global menu, and the following functions can be performed by tapping the menu.  
+
 + [Show popup]
   + Click on the browser action to show a popup.
   + [Use format2]
@@ -6,7 +9,7 @@
   + [Use context menu title 🧪] [v3.1.0]
     + Use the context menu title for the popup item name.
     + Newline characters are not allowed in the title.
-    + `title and URL` cannot be set. If you want to set it, please specify a space at the end.
+    + `"title and URL"` cannot be set. If you want to set it, please specify a space at the end.
   + [Show format tooltip 🧪] [v3.1.0]
     + Set format in the title attribute.
   + [Remember target 🧪] [v3.3.1]
@@ -14,9 +17,7 @@
 + [Copy format]
   + Click on the browser action to immediately perform the copy process.
   + [Show completion popup]
-    + Show notification when copying
-
-※ Note: `${text}` and similar formats have some limitations in Browser Action functionality.  
+    + Show notification when copied
 
 
 
@@ -35,7 +36,7 @@ If there is only one item, a single menu is displayed; if there are more than on
 
 
 ## Keyboard Shortcut
-You can change the shortcut from the browser's standard shortcut edit screen for extensions.  
+You can change the shortcut from the edit shortcut page of the standard browser extension.  
 
 + Chrome: chrome://extensions/shortcuts
 + Firefox: [about:addons] > [⚙] > [Manage Extension Shortcuts]
@@ -44,14 +45,15 @@ The default setting for format is [Alt+C]. The initial setting for format2 is no
 Using the shortcut, you can use the functions set in format / format2 for the active tab.
 
 + [Use context menu target 🧪] [v3.3.2]
+  + You can target window and all, not just tab.
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
-※ Note: `${text}` and similar formats have some limitations in Keyboard Shortcut functionality.  
 
 
 
 ## Format
 You can freely create copy strings using the format `${value}`.  
+You can use even more advanced Format by enabling [Use Extended Mode].  
 
 Please refer to following URL for details on format.  
 see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format  
@@ -65,10 +67,11 @@ format          | description                           | version
 `${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
 `${$}`          | $                                     | v1.5.4
 
-※ Non-standard features will not work unless "Extended Mode" is enabled.
 
 
 ## Extended Format
+You can use even more advanced Format by enabling [Use Extended Edit Mode 🧪].
+
 + [Enable programmable format 🧪🧪] [v3.1.0]
 + [Enable content script for active tab 🧪🧪] [v3.1.0]
 + [Enable main world content script 🧪🧪] [v3.3.6]
