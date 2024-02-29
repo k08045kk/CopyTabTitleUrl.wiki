@@ -29,6 +29,7 @@ If there is only one item, a single menu is displayed; if there are more than on
 + [Set only format9 in specific context menu 🧪🧪]🗑️
   + Selection, Link, Image Set only format9 in context menus.
   + [Enable `${menu}` 🧪🧪] can be used instead.
+    + Therefore, Selection, Link, and Image contexts may also be deprecated. 🗑️
   + Expected usage: format9 = `[${linkSelectionTitle}](${linkSrcUrl})`
 
 
