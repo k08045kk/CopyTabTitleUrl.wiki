@@ -290,7 +290,8 @@ ${text0} = www.google.com
 + [Use content script for all frames 🧪🧪] [v3.4.4]
   + Selection text works even when subframes are selected.
   + However, there seems to be a problem with some sites not returning responses (#66)
-    + Therefore, we set a timeout of 200ms.
+    + Therefore, we set a timeout of 150ms.
+  + It is recommended that this setting not be easily enabled and only be enabled when necessary.
 
 
 format          | description                           | version
