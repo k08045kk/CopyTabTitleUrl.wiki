@@ -104,9 +104,6 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + When matching the regular expression: `/<.+>/`
   + Does not work if [Copy using Clipboard API] is enabled.
   + [title and URL][title][URL] will not work. Works only with [format][formatn].
-+ [Copy space if empty string 🧪🧪] [v3.3.5]
-  + If an empty string is to be copied, a space will be output.
-  + If you paste empty characters, you cannot overwrite the selected string. This can be misleading when debugging.
 -----
 + Newline character 🧪
   + Set `${enter}` explicitly.（Default: Windows:`CRLF` / Other:`LF`）
@@ -121,6 +118,17 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 + [Exclude hidden tabs] (Firefox only 🦊)
   + Exclude hidden tabs from the selected tabs.
   + Firefox's tab management extension allows you to hide some of the tabs on the tab bar.
+-----
++ [Copy active tab if no tab 🧪🧪] [v3.4.6]
+  + If there is no tab to copy, the active tag will be output.
+  + copy something.
++ [Copy space if empty string 🧪🧪] [v3.3.5]
+  + If an empty string is to be copied, a space will be output.
+  + If you paste empty characters, you cannot overwrite the selected string. This can be misleading when debugging.
++ [Remove newlines when paste on Options 🧪🧪] [v3.4.3]
+  + Remoe newline characters when pasting to Options page.
+  + If disabled, newlines are normally replaced with spaces in the output.
+  + This is useful when creating complex formats. However, this is not a recommendation for complex format.
 -----
 + [Use English on Options page] [v3.1.0]
   + The Options page is displayed in English.
