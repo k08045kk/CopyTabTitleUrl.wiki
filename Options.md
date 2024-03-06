@@ -29,6 +29,8 @@ Add an item to the right-click menu.
 If there is no selection, it will not be added to the context menu.  
 If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
 
+If you still need more menus, you can use `${menu}` for even more context menus.
+
 + [Set only format9 in specific context menu 🧪🧪]🗑️
   + Selection, Link, Image Set only format9 in context menus.
   + [Enable `${menu}` 🧪🧪] can be used instead.
