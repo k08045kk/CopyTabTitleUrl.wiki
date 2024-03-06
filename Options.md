@@ -2,8 +2,8 @@
 Add a button to your browser toolbar. By clicking the button, you can perform the following functions.  
 In a mobile environment, the menu appears in the global menu, and the following functions can be performed by tapping the menu.  
 
-+ [Show popup]
-  + Click on the browser action to show a popup.
++ [Open popup]
+  + Click on the browser action to open the popup.
   + [Use format2]
     + Include format2 in the popup.
   + [Use context menu title 🧪] [v3.1.0]
