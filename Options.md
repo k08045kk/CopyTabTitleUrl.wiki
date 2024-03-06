@@ -14,6 +14,8 @@ In a mobile environment, the menu appears in the global menu, and the following 
     + Set format in the title attribute.
   + [Remember target 🧪] [v3.3.1]
     + Remember previous target settings.
+    + Idea: May be merged into [Set the initial value of the target].
+      + tab / window / all / remember
 + [Copy format]
   + Click on the browser action to immediately perform the copy process.
   + [Show completion popup]
@@ -125,11 +127,11 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 + [Copy space if empty string 🧪🧪] [v3.3.5]
   + If an empty string is to be copied, a space will be output.
   + If you paste empty characters, you cannot overwrite the selected string. This can be misleading when debugging.
+-----
 + [Remove newlines when paste on Options 🧪🧪] [v3.4.3]
   + Remoe newline characters when pasting to Options page.
   + If disabled, newlines are normally replaced with spaces in the output.
   + This is useful when creating complex formats. However, this is not a recommendation for complex format.
------
 + [Use English on Options page] [v3.1.0]
   + The Options page is displayed in English.
 + [Use Extended Edit Mode 🧪] [v3.1.0]
