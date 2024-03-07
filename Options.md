@@ -33,9 +33,9 @@ If you still need more menus, you can use `${menu}` for even more context menus.
 
 + [Set only format9 in specific context menu 🧪🧪]🗑️
   + Selection, Link, Image Set only format9 in context menus.
-  + [Enable `${menu}` 🧪🧪] can be used instead.
-    + Therefore, Selection, Link, and Image contexts may also be deprecated. 🗑️
   + Expected usage: format9 = `[${linkSelectionTitle}](${linkSrcUrl})`
+  + Idea: [Enable `${menu}` 🧪🧪] can be used instead.
+    + Therefore, Selection, Link, and Image contexts may also be deprecated. 🗑️
 
 
 
