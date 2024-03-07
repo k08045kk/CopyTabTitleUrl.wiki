@@ -134,6 +134,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Remoe newline characters when pasting to Options page.
   + If disabled, newlines are normally replaced with spaces in the output.
   + This is useful when creating complex formats. However, this is not a recommendation for complex format.
+  + Idea: May be migrated/integrated into enhanced mode or standard mode.
 + [Use English on Options page] [v3.1.0]
   + The Options page is displayed in English.
 + [Use Extended Edit Mode 🧪] [v3.1.0]
