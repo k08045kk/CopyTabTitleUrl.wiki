@@ -297,6 +297,7 @@ ${text0} = www.google.com
 format          | description                           | version
 ---             | ---                                   | ---
 `${scripting}`  | true / false                          | v3.1.0 🧪🧪
+`${pageError}`  | error message                         | v3.4.4 🧪🧪
 `${canonicalUrl}`   | `${pageCanonicalUrl}` or `${ogUrl}` or `${url}` | v3.1.0 🧪🧪
 `${ogpUrl}`     | `${ogUrl}` or `${pageCanonicalUrl}` or `${url}`     | v3.1.0 🧪🧪
 `${ogpImage}`   | `${ogImage}` or `${pageImageSrc}`     | v3.1.0 🧪🧪
