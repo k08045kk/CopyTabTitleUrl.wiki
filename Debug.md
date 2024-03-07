@@ -2,6 +2,7 @@
 
 ### 起動
 + スタートアップキャッシュ削除時を考慮する必要があります。
+  + https://github.com/k08045kk/CopyTabTitleUrl/issues/67
   + Firefox: 起動前に `xxx.default/startupCache` を削除する。
 
 
@@ -22,6 +23,12 @@
 ### コンテンツスクリプト
 + `<iframe loading="lazy">` を考慮する。
 
+
+### Firefox
++ `dom.event.clipboardevents.enabled=false` で `document.execCommand('copy')` が動作しない
+  + https://github.com/k08045kk/CopyTabTitleUrl/issues/61
++ `browser.tabs.remote.autostart=false`
+  + https://github.com/k08045kk/CopyTabTitleUrl/issues/6
 
 ### モバイル
 + Android Firefox
