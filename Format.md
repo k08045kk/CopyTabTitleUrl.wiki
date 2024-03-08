@@ -21,7 +21,7 @@ format          | description                           | version
 <del>`${markdown}`</del>🗑️   | <del>${title} markdown escapes</del>             | v2.1.0 - v3.1.0 🧪
 `${frameUrl}`   | Frame URL or page URL (※1)           | v3.1.0 🧪
 `${text}`       | Selection text or page title (※2)     | v1.5.2 🧪
-`${selectionText}`, `${selectedText}`🗑️ | Selection text or blank text (※2)   | v2.2.1, v3.1.0 🧪
+`${selectionText}`<br>`${selectedText}`🗑️ | Selection text or blank text (※2)   | v2.2.1, v3.1.0 🧪
 `${linkText}`   | Link text or page title (※3)         | v2.1.0 🧪 (Firefox only 🦊)
 `${linkUrl}`, `${link}` | Link URL or page URL (※3)    | v2.1.0 🧪
 `${src}`        | "src" URL or page URL (※4)           | v2.1.0 🧪
@@ -228,8 +228,10 @@ format          | description                           | version
 in.fn: length  
 in.fn(): replace / replaceAll / match / search / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
 see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
+※ Some specifications differ from standard JavaScript functions.  
 ※1: Reserved words (reserved words may increase in the future)  
-　　Math, String, true, false, null, undefined, NaN, Infinity, $, title, url  
+　　Math, String, true, false, null, undefined, NaN, Infinity, $, title, url
+
 
 ### Sample
 ```
