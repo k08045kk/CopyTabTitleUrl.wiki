@@ -161,6 +161,8 @@ reStructuredText:
     + Please do not write complicated processing using this function.
     + This feature exists to connect multiple features.
       + browser information, regular expressions, user scripts, external programs.
+  + I believe this functionality does not apply to remote code. 
+    + If it turns out to be remote code or something similar, I will protect the extension by removing this feature.
   + The option appears when you enable [Use Extended Edit Mode 🧪].
   + Please check the source code for details on this feature.
     + `/background/compiler.js`
