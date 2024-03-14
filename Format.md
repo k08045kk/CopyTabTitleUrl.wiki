@@ -293,6 +293,8 @@ ${text0} = www.google.com
     + `/background/scripting.js`
 + [Use content script for all frames 🧪🧪] [v3.4.4]
   + Selection text works even when subframes are selected.
+    + If the selection spans multiple frames, the selected string of the first frame will be output.
+  + Currently, this feature has no effect on anything other than the selection string.
   + However, there seems to be a problem with some sites not returning responses (#66)
     + Therefore, we set a timeout of 150ms.
   + It is recommended that this setting not be easily enabled and only be enabled when necessary.
