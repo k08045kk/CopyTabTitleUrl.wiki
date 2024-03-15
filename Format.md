@@ -474,6 +474,8 @@ format          | description                           | version
 
 
 ## Remarks
++ There is a function to delete the spaces of line feed characters that are automatically inserted when copying and pasting to the options screen. This is useful when writing complex formats.
+  + [Remove newlines when paste 🧪🧪]
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
   + The following functions allow you to decorate the output. This is useful when having external programs read data.
     + `${copyStartText}`, `${copyEndText}`, `${copySeparator}`
