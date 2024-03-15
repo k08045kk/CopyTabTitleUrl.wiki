@@ -28,6 +28,8 @@
   + Waiting for fix: 
     + https://bugzilla.mozilla.org/show_bug.cgi?id=1856222
 + The screen flickers immediately after displaying the options page
+  + Can't reproduce it with v3.5.0?
+  + Check again when mv3 is supported #71
 
 
 ### Remarks
