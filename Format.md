@@ -475,8 +475,16 @@ format          | description                           | version
 
 ## Remarks
 + For processes that are too complex, consider using external programs, user scripts, or bookmarklets.
+  + The following functions allow you to decorate the output. This is useful when having external programs read data.
+    + `${copyStartText}`, `${copyEndText}`, `${copySeparator}`
+  + The following functions allow you to copy input from user scripts. 
+    + This makes writing complex code easier. 
+    + Additionally, browser actions, context menus, and shortcut key launch actions become available.
+    + `${pageText0}` - `${pageText9}`
+  + A sample user script or bookmarklet is shown below. Please consider copying without using this extension.
 
-### Bookmarklet
+
+### UserScript or Bookmarklet
 ```js
 (function() {
   window.addEventListener('copy', function(event) {
