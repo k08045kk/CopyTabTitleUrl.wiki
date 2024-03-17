@@ -295,8 +295,8 @@ ${text0} = www.google.com
   + Selection text works even when subframes are selected.
     + If the selection spans multiple frames, the selected string of the first frame will be output.
   + Currently, this feature has no effect on anything other than the selection string.
-  + However, there seems to be a problem with some sites not returning responses (#66)
-    + Therefore, we set a timeout of 150ms.
+  + <del>However, there seems to be a problem with some sites not returning responses (#66)</del>
+    + <del>Therefore, we set a timeout of 150ms.</del>
   + It is recommended that this setting not be easily enabled and only be enabled when necessary.
 + [Inject content script after page loaded 🧪🧪] (v3.5.6)
   + Insert the content script after loading is complete.
