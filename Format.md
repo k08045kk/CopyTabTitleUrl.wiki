@@ -299,12 +299,12 @@ ${text0} = www.google.com
     + <del>Therefore, we set a timeout of 150ms.</del>
   + It is recommended that this setting not be easily enabled and only be enabled when necessary.
 + [Inject content script after page loaded 🧪🧪] (v3.5.6)
-  + Insert the content script after loading is complete.
+  + If enabled, insert the content scripts after the page loading is complate.
     + This timing is commonly referred to as `document_idle`.
     + In a slow-loading environment, this feels slower than expected.
     + If you wait for the page to load, you may feel uncomfortable with pop-ups and other displays.
-  + If this setting is not set, the script will be inserted immediately.
-    + However, the page may not have finished loading. It is also possible that the user script has not yet been executed.
+  + If disabled, the script will be inserted immediately.
+    + Therefore, the page may not have finished loading. It is also possible that the user script has not yet been executed.
     + As a result, retrieval of some data may fail.
       + `${pageTitle}`, `${pageH1}`, `${pageText0}`, etc...
 
