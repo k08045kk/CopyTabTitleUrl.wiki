@@ -132,6 +132,8 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + If an empty string is to be copied, a space will be output.
   + If you paste empty characters, you cannot overwrite the selected string. This can be misleading when debugging.
 -----
++ [Theme 🧪] [3.5.11]
+  + Set the theme.
 + [Remove newlines when paste 🧪🧪] [v3.4.3]
   + Remoe newline characters when pasting to Options page.
   + If disabled, newlines are normally replaced with spaces in the output.
