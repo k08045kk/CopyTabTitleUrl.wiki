@@ -134,6 +134,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 -----
 + Theme 🧪 [3.5.11]
   + Set the theme.
+  + In the case of Firefox, the browser theme you use appears to override the OS default settings.
 + [Remove newlines when paste 🧪🧪] [v3.4.3]
   + Remoe newline characters when pasting to Options page.
   + If disabled, newlines are normally replaced with spaces in the output.
