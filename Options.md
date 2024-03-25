@@ -103,8 +103,9 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Try this if copying doesn't work in Firefox.
   + `dom.event.clipboardevents.enabled=false` Countermeasure.
     + No automatic detection. Please set it explicitly.
-  + ✅ Enable:  `navigator.clipboard.writeText()`.
-  + ⬜ Disable: `document.execCommand('copy')`.
+  + ✅ Enable:  `navigator.clipboard.writeText()`
+  + ⬜ Disable: `document.execCommand('copy')`
+    + It works with Chrome with disabled behavior.
 + [Copy in text/html format 🧪]
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression: `/<.+>/`
