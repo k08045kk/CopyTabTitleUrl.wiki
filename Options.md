@@ -93,18 +93,18 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 ## Others
 + [Decode the URL]
   + Interpret percent encoding.
-  + Example: Enable:  `https://translate.google.co.jp/?text=日本語`
-  + Example: Disable: `https://translate.google.co.jp/?text=%E6%97%A5%E6%9C%AC%E8%AA%9E`
+  + Example: ✅ Enable:  `https://translate.google.co.jp/?text=日本語`
+  + Example: ⬜ Disable: `https://translate.google.co.jp/?text=%E6%97%A5%E6%9C%AC%E8%AA%9E`
 + [Decode the Punycode]
   + Interpret the Punycode.
-  + Example: Enable:  `https://日本語.jp/`
-  + Example: Disable: `https://xn--wgv71a119e.jp/`
+  + Example: ✅ Enable:  `https://日本語.jp/`
+  + Example: ⬜ Disable: `https://xn--wgv71a119e.jp/`
 + [Copy using Clipboard API 🧪] (Firefox only 🦊)
   + Try this if copying doesn't work in Firefox.
   + `dom.event.clipboardevents.enabled=false` Countermeasure.
     + No automatic detection. Please set it explicitly.
-  + Enable:  `navigator.clipboard.writeText()`.
-  + Disable: `document.execCommand('copy')`.
+  + ✅ Enable:  `navigator.clipboard.writeText()`.
+  + ⬜ Disable: `document.execCommand('copy')`.
 + [Copy in text/html format 🧪]
   + Copy not only text/plain but also text/html format.
   + When matching the regular expression: `/<.+>/`
