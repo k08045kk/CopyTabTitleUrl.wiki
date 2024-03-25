@@ -173,8 +173,8 @@ format          | description                           | version
 ---             | ---                                   | ---
 `${integer}` ※1<br>Example: `${123}`, `${-1}` | Number<br>Only integer values are allowed. | v3.1.0 🧪🧪
 `${"string"}`, `${'string'}` ※2<br>Example: `${"文字列"}` | String<br>"}" cannot be used. There is also no escape processing. | v3.1.0 🧪🧪
-`${undefined}`  | undefined                             | v3.1.0 v3.2.0 🧪🧪
-`${null}`       | null                                  | v3.1.0 v3.2.0 🧪🧪
+`${undefined}`  | undefined (Not the string "undefined ")          | v3.1.0 v3.2.0 🧪🧪
+`${null}`       | null (Not the string "null")          | v3.1.0 v3.2.0 🧪🧪
 `${true}`       | true (Boolean)                        | v3.1.0 🧪🧪
 `${false}`      | false (Boolean)                       | v3.1.0 🧪🧪
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪🧪
