@@ -288,6 +288,7 @@ ${text0} = www.google.com
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
+  + Idea: Option to disable the script: `${scripting=false}`
   + The option appears when you enable [Use Extended Edit Mode 🧪].
   + Please check the source code for details on this feature.
     + `/background/scripting.js`
