@@ -79,8 +79,8 @@ You can use even more advanced Format by enabling [Use Extended Edit Mode 🧪].
 
 + [Enable programmable format 🧪🧪] [v3.1.0]
 + [Enable content script for active tab 🧪🧪] [v3.1.0]
-  + [Enable content script for main world 🧪🧪] [v3.3.6]
   + [Enable content script for all frames 🧪🧪] [v3.4.4]
+  + [Enable content script for main world 🧪🧪] [v3.3.6]
   + [Inject content script after page loaded 🧪🧪] (v3.5.6)
 + [Enable `${text0}` - `${text9}` 🧪🧪] [v3.3.4]
   + [Enable `${menu}` 🧪🧪] [v3.4.1]
