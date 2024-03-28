@@ -223,12 +223,11 @@ format          | description                           | version
 ---             | ---                                   | ---
 `${in}`<br>Example: `${title}`         | value          | v3.1.0 🧪🧪
 `${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced.<br>Assignment to reserved words is not possible. ※1 | v3.1.0 🧪🧪
-`${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}` | Accessing Array and Object. | v3.1.0 🧪🧪
+`${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}`<br>Example: `${x='[1,2,3]'}${x["length"]}` | Accessing Array and Object. | v3.1.0 🧪🧪
 `${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪🧪
 `${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪🧪
 
 in.fn: length  
-in["length"]: length - (You can get the length of an array.)  
 in.fn(): replace / replaceAll / match / search / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
 see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 ※ Some specifications differ from standard JavaScript functions.  
