@@ -208,8 +208,8 @@ format          | description                           | version
 `${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪🧪
 
 ※1: Enable browser developer mode  
-Math.fn(): add / sub / mul / div / mod / and / or / not /random  
-Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn  
+Math.fn(): add / sub / mul / div / mod / and / or / not / random  
+Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn / any  
 String.fn(): fromCharCode / fromCodePoint  
 　　see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 Date.fn(): toDateString / toISOString / toString / toTimeString / toUTCString / toLocaleDateString / toLocaleString / toLocaleTimeString  
