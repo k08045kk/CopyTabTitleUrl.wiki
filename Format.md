@@ -227,28 +227,27 @@ format          | description                           | version
 `${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪🧪
 `${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪🧪
 
-in.fn: length  
-in.fn(): replace / replaceAll / match / search / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
-see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 ※ Some specifications differ from standard JavaScript functions.  
 ※1: Reserved words (reserved words may increase in the future)  
 　　Math, String, true, false, null, undefined, NaN, Infinity, $, title, url
 
 
-### String Function
+### in Function
 format                                                           | version
 ---                                                              | ---
 in.replace(pattern: RegExp, replacement: string): string         | v3.1.0 🧪🧪
 in.replaceAll(pattern: RegExp, replacement: string): string      | v3.1.0 🧪🧪
 in.match(regexp: RegExp, flags: string): string[],empty          | v3.1.0 🧪🧪
 in.search(regexp: RegExp): number                                | v3.1.0 🧪🧪
-in.concat(str1: string, str2: string): string                    | v3.1.0 🧪🧪
+in.concat(...args: string): string                               | v3.1.0, v3.5.12 🧪🧪
 in.localeCompare(compareString: string): number                  | v----- 🧪🧪
 in.matchAll(regexp: RegExp): Iterator<string[]>                  | v----- 🧪🧪
 ...                                                              | 
 
+in.fn: length  
+in.fn(): replace / replaceAll / match / search / substring / slice / padStart / padEnd / at / charAt / charCodeAt / codePointAt / repeat / startsWith / endsWith / includes / indexOf / lastIndexOf / normalize / concat / split / isWellFormed / trim / trimStart / trimEnd / toLocaleLowerCase / toLocaleUpperCase / toLowerCase / toString / toUpperCase / toWellFormed / valueOf  
+see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 ※ Items that are not significantly different from JavaScript will be omitted.  
-　 see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 ※ Arguments that accept regular expressions only accept regular expressions.  
 ※ Returns an empty string instead of null.  
 
