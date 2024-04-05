@@ -235,6 +235,25 @@ see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScrip
 　　Math, String, true, false, null, undefined, NaN, Infinity, $, title, url
 
 
+### String Function
+format                                                           | version
+---                                                              | ---
+in.replace(pattern: RegExp, replacement: string): string         | v3.1.0 🧪🧪
+in.replaceAll(pattern: RegExp, replacement: string): string      | v3.1.0 🧪🧪
+in.match(regexp: RegExp, flags: string): string[],empty          | v3.1.0 🧪🧪
+in.search(regexp: RegExp): number                                | v3.1.0 🧪🧪
+in.concat(str1: string, str2: string): string                    | v3.1.0 🧪🧪
+in.localeCompare(compareString: string): number                  | v----- 🧪🧪
+in.matchAll(regexp: RegExp): Iterator<string[]>                  | v----- 🧪🧪
+...                                                              | 
+
+※ Items that are not significantly different from JavaScript will be omitted.  
+　 see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
+※ Arguments that accept regular expressions only accept regular expressions.  
+※ Returns an empty string instead of null.  
+
+
+
 ### Sample
 ```
 Markdown escaped title:
