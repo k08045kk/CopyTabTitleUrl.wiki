@@ -197,7 +197,7 @@ format          | description                           | version
 ### System Function
 format          | description                           | version
 ---             | ---                                   | ---
-`${System.log(arg)}`      | WebExtension background DevTools Console ※1   | v3.4.2 🧪🧪
+`${System.log(...args)}`  | WebExtension background DevTools Console ※1   | v3.4.2, v3.5.12 🧪🧪
 `${System.compile(arg)}`  | Treat arg as format (Function processing)  | v----- 🧪🧪
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪🧪
 `${Boolean.fn()}` | boolean functions                   | v----- 🧪🧪
@@ -225,7 +225,7 @@ format          | description                           | version
 `${out=in}`<br>Example: `${x=title}` | Assignment. No output is produced.<br>Assignment to reserved words is not possible. ※1 | v3.1.0 🧪🧪
 `${in[idx]}`, `${in[key]}`<br>Example: `${x='["a","b","c"]'}${x[1]}`<br>Example: `${x='[1,2,3]'}${x["length"]}` | Accessing Array and Object. | v3.1.0 🧪🧪
 `${in.fn}`<br>Example: `${title.length}`                | property access                 | v3.1.0 🧪🧪
-`${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. Up to 2 arguments.    | v3.1.0 🧪🧪
+`${in.fn(arg1,arg2)}`<br>Example: `${title.slice(-4)}`  | Function. <del>Up to 2 arguments.</del>    | v3.1.0, v3.5.12 🧪🧪
 
 ※ Some specifications differ from standard JavaScript functions.  
 ※1: Reserved words (reserved words may increase in the future)  
