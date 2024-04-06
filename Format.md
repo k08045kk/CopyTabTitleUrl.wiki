@@ -179,6 +179,9 @@ format          | description                           | version
 `${false}`      | false (Boolean)                       | v3.1.0 🧪🧪
 `${NaN}`        | NaN (Number.NaN)                      | v3.1.0 🧪🧪
 `${Infinity}`   | Infinity (Number.POSITIVE_INFINITY)   | v3.1.0 🧪🧪
+`${dollar}`     | "$"                                   | v3.5.13 🧪🧪
+`${lbrace}`     | "{"                                   | v3.5.13 🧪🧪
+`${rbrace}`     | "}"                                   | v3.5.13 🧪🧪
 `${tabs.length}`| Total number of tabs to copy          | v----- 🧪🧪
 `${tabsLength}` | Total number of tabs to copy          | v3.1.0 🧪🧪
 `${tabsIndex}`  | Sequential number of tab to copy (from 0)        | v3.2.0 🧪🧪
