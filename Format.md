@@ -213,7 +213,7 @@ format          | description                           | version
 
 ※1: Enable browser developer mode  
 Math.fn(): add / sub / mul / div / mod / and / or / not / random  
-Math.fn(): lt / lte / gt / gte / eq / neq / cond / condn / any  
+Math.fn(): lt / lte / gt / gte / eq / neq / seq / nseq / cond / ncond / any  
 String.fn(): fromCharCode / fromCodePoint  
 　　see [String - JavaScript | MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)  
 Date.fn(): toDateString / toISOString / toString / toTimeString / toUTCString / toLocaleDateString / toLocaleString / toLocaleTimeString  
