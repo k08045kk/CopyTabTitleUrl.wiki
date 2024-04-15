@@ -150,8 +150,14 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Edit the target in the context menu of [title and URL][title][URL].
   + Edit the format of [title and URL][title][URL].
   + Show options that don't work on mobile.
+    + Changing the settings won't make it work, but it may work unexpectedly.
 + [Use Extended Mode]
   + Displays functions marked with 🧪.
     + The 🧪 display differs from the actual Options page display.
   + It opens up advanced features that are hidden in the standard mode.
-
+    + It exists to limit functionality that is too complex for users who are not familiar with extensions.
+  + The mode is intended for the following users:
+    + Standard Mode: Beginner: Provides the minimum necessary functionality.
+    + Extended Mode: Advanced: Provides generally sufficient functionality.
+    + Extended Edit Mode: Maniac: Provides all reproducible features, including experimental features.
+    + Idea (Unimplemented): The mode name is already outdated. If there is a better one, it needs to be changed.
