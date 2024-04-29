@@ -358,13 +358,15 @@ format          | description                           | version
 `${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪🧪
 `${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪🧪
 `${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪🧪
-`${pagePointerAhref}` | `document.elementFromPoint()`, href     | v----- 🧪🧪
-`${pagePointerSrc}`   | `document.elementFromPoint()`, src      | v----- 🧪🧪
 `${pageHs}`     | `<h1>...</h1>` or `<h2>...</h2>` or ...       | v----- 🧪🧪
 `${pageAhrefs}` | `<a href="...">`                      | v----- 🧪🧪
 `${pageImages}` | `<img src="...">`                     | v----- 🧪🧪
 `${pageURLs}`   | all frame URLs                        | v----- 🧪🧪
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪🧪
+`${pageSelectionAhrefs}` | selection hrefs              | v----- 🧪🧪
+`${pageSelectionSrcs}` | selection srcs                 | v----- 🧪🧪
+`${pagePointerAhref}` | `document.elementFromPoint()`, href     | v----- 🧪🧪
+`${pagePointerSrc}`   | `document.elementFromPoint()`, src      | v----- 🧪🧪
 `${pagePrompt}` | `window.prompt()` ※1,2,3             | v3.2.0 🧪🧪
 
 
