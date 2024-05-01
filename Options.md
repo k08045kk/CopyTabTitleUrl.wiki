@@ -129,7 +129,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Firefox's tab management extension allows you to hide some of the tabs on the tab bar.
 -----
 + [Copy active tab if no tab 🧪🧪] [v3.4.6]
-  + If there is no tab to copy, the active tag will be output.
+  + If there is no tab to copy, the active tab will be output.
   + copy something.
 + [Copy space if empty string 🧪🧪] [v3.3.5]
   + If an empty string is to be copied, a space will be output.
