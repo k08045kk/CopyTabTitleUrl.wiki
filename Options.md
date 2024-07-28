@@ -1,3 +1,7 @@
+You can customize the extension from options page.  
+For items marked with 🧪, see Extended mode.  
+
+
 ## Action (Browser Action)
 Add a button to your browser toolbar. By clicking the button, you can perform the following functions.  
 In a mobile environment, the menu appears in the global menu, and the following functions can be performed by tapping the menu.  
@@ -74,6 +78,15 @@ format          | description                           | version
 `${url}`        | Page URL                              | v0.0.7
 `${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
 `${$}`          | $                                     | v1.5.4
+
+※ Non-standard features will not work unless "Extended Mode" is enabled.  
+
+### Basic
+### Character code
+### Info (Context Menu)
+### Date
+### URL
+...
 
 
 
