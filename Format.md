@@ -103,7 +103,7 @@ format          | description                           | version
 ### URL
 format          | description                           | version
 ---             | ---                                   | ---
-`${href}`       | URL <br> Similar: `${protocol}//${username:password@}${host}${pathname}${search}${hash}` | v1.5.6 🧪
+`${href}`       | URL <br> Similar: <br>`${protocol}//${username:password@}${host}${pathname}${search}${hash}` | v1.5.6 🧪
 `${origin}`     | URL origin <br> Similar: `${protocol}//${host}`  | v1.5.6 🧪
 `${protocol}`   | protocol: <br> ※1                    | v1.5.6 🧪
 `${username}`   | (username)                            | v3.1.0 🧪
