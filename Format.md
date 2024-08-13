@@ -33,7 +33,7 @@ format          | description                           | version
 `${tabId}`, `$(id}`🗑️  | Tab ID                         | v2.1.0 🧪, v1.5.2 🧪
 `${windowId}`   | Tab host window ID                    | v2.1.0 🧪
 `${favIconUrl}` | Favicon URL or blank text             | v1.6.0, v3.1.0 🧪
-`${strippedUrl}` | URL without site tracking            | v----- 🧪
+`${strippedUrl}` | URL without site tracking            | v----- 🧪✨
 
 ※1: Used in the context menus.  
 ※2: Used in the selection context menus.  
@@ -51,7 +51,7 @@ format          | description                           | version
 `${LF}`, `${n}`🗑️  | Line Feed (\n)                        | v1.1.1, v1.5.2 🧪
 `${TAB}`, `${t}`🗑️ | Horizontal Tab (\t)                   | v0.0.9, v1.5.2 🧪
 `${$}`          | $                                     | v1.5.4
-<del>`${xXX}`</del>🗑️ | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪
+<del>`${xXX}`</del>🗑️ | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪✨
 
 ※🗑️ Deprecated: `${\r}`,  `${\n}`, `${\t}`,  `${r}`,  `${n}`, `${t}`, `${cr}`, `${lf}`,  `${tab}`  
 ※ In particular, the use of `${tab}` is discouraged. (because it may be used in Programmable Format)  
@@ -103,13 +103,14 @@ format          | description                           | version
 ### URL
 format          | description                           | version
 ---             | ---                                   | ---
-`${href}`       | URL <br> Similar: <br>`${protocol}//${username:password@}${host}${pathname}${search}${hash}` | v1.5.6 🧪
-`${origin}`     | URL origin <br> Similar: `${protocol}//${host}`  | v1.5.6 🧪
-`${protocol}`   | protocol: <br> ※1                    | v1.5.6 🧪
+`${href}`       | URL <br> Similar: <br>`${protocol:}${username:password@}${host}${pathname}${search}${hash}` | v1.5.6 🧪
+`${origin}`     | URL origin ※1 <br> Similar: `${protocol}//${host}`  | v1.5.6 🧪
+`${protocol}`   | protocol: <br> ※2                    | v1.5.6 🧪
+`${protocol:}`  | protocol:(//)                         | v3.5.20 🧪
 `${username}`   | (username)                            | v3.1.0 🧪
 `${password}`   | (password)                            | v3.1.0 🧪
 `${username@}`  | (username@)                           | v3.1.0 🧪
-`${username:password@}`   | (username(:password)@)        | v3.1.0 🧪
+`${username:password@}`   | (username(:password)@)      | v3.1.0 🧪
 `${host}`       | hostname(:port)                       | v1.5.6 🧪
 `${hostname}`   | hostname                              | v1.5.6 🧪
 `${port}`       | (port)                                | v1.5.6 🧪
@@ -122,7 +123,8 @@ format          | description                           | version
 ※ `${protocol}//${host}${pathname}${search}${hash}`  
 　`https://example.com/path/file?key=value&query#hash`  
 ※ [window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)  
-※1: It is commonly used as "`${protocol}//`", but be aware that this will cause issues with the following URL:  
+※1: May return `null` for protocols other than: http, https, ftp, ws, wss  
+※2: It is commonly used as "`${protocol}//`", but be aware that this will cause issues with the following URL:  
 　　`about:about`  
 　　`view-source:https://k08045kk@github.com/k08045kk`  
 
@@ -187,10 +189,10 @@ format          | description                           | version
 `${lbrace}`     | "{"                                   | v3.5.13 🧪🧪
 `${rbrace}`     | "}"                                   | v3.5.13 🧪🧪
 `${language}`   | navigator.language                    | v3.5.16 🧪🧪
-`${tabs.length}`| Total number of tabs to copy          | v----- 🧪🧪
+`${tabs.length}`| Total number of tabs to copy          | v----- 🧪🧪✨
 `${tabsLength}` | Total number of tabs to copy          | v3.1.0 🧪🧪
 `${tabsIndex}`  | Sequential number of tab to copy (from 0)        | v3.2.0 🧪🧪
-`${tab.prop}`   | chrome.tabs.Tab ※3                    | v----- 🧪🧪
+`${tab.prop}`   | chrome.tabs.Tab ※3                    | v----- 🧪🧪✨
 `${tabProp}`    | chrome.tabs.Tab ※3                    | v3.1.0 🧪🧪
 
 ※ Types are automatically converted.  
@@ -206,13 +208,13 @@ format          | description                           | version
 format          | description                           | version
 ---             | ---                                   | ---
 `${System.log(...args)}`  | WebExtension background DevTools Console ※1   | v3.4.2, v3.5.12 🧪🧪
-`${System.compile(arg)}`  | Treat arg as format (Function processing)  | v----- 🧪🧪
+`${System.compile(arg)}`  | Treat arg as format (Function processing)  | v----- 🧪🧪✨
 `${Math.fn()}`  | calculation / control functions       | v3.1.0 🧪🧪
-`${Boolean.fn()}` | boolean functions                   | v----- 🧪🧪
-`${Number.fn()}`  | number functions                    | v----- 🧪🧪
+`${Boolean.fn()}` | boolean functions                   | v----- 🧪🧪✨
+`${Number.fn()}`  | number functions                    | v----- 🧪🧪✨
 `${String.fn()}`  | string functions                    | v3.1.0 🧪🧪
 `${Date.fn()}`  | date functions                        | v3.1.0 🧪🧪
-`${Array.fn()}` | array functions                       | v----- 🧪🧪
+`${Array.fn()}` | array functions                       | v----- 🧪🧪✨
 `${gloablThis["gprop"]}`🗑️<br>Example: `${globalThis["tab.status"]}`  | Accessing properties that contain symbols       | v3.1.0 🧪🧪
 
 ※1: Enable browser developer mode  
@@ -248,8 +250,8 @@ in.replaceAll(pattern: RegExp, replacement: string): string      | v3.1.0 🧪�
 in.match(regexp: RegExp, flags: string): string[],empty          | v3.1.0 🧪🧪
 in.search(regexp: RegExp): number                                | v3.1.0 🧪🧪
 in.concat(...args: string): string                               | v3.1.0, v3.5.12 🧪🧪
-in.localeCompare(compareString: string): number                  | v----- 🧪🧪
-in.matchAll(regexp: RegExp): Iterator<string[]>                  | v----- 🧪🧪
+in.localeCompare(compareString: string): number                  | v----- 🧪🧪✨
+in.matchAll(regexp: RegExp): Iterator<string[]>                  | v----- 🧪🧪✨
 ...                                                              | 
 
 in.fn: length  
@@ -363,15 +365,15 @@ format          | description                           | version
 `${pageImageSrc}`       | `<link rel="image_src" href="...">`   | v3.1.0 🧪🧪
 `${pageDescription}`    | `${metaDescription}` or `${ogDescription}` | v3.1.0 🧪🧪
 `${pageH1}`     | `<h1>...</h1>`                        | v3.1.0 🧪🧪
-`${pageHs}`     | `<h1>...</h1>` or `<h2>...</h2>` or ...       | v----- 🧪🧪
-`${pageAhrefs}` | `<a href="...">`                      | v----- 🧪🧪
-`${pageImages}` | `<img src="...">`                     | v----- 🧪🧪
-`${pageURLs}`   | all frame URLs                        | v----- 🧪🧪
+`${pageHs}`     | `<h1>...</h1>` or `<h2>...</h2>` or ...       | v----- 🧪🧪✨
+`${pageAhrefs}` | `<a href="...">`                      | v----- 🧪🧪✨
+`${pageImages}` | `<img src="...">`                     | v----- 🧪🧪✨
+`${pageURLs}`   | all frame URLs                        | v----- 🧪🧪✨
 `${pageSelectionText}`  | `window.getSelection().toString()`    | v3.1.0 🧪🧪
-`${pageSelectionAhrefs}` | selection hrefs              | v----- 🧪🧪
-`${pageSelectionSrcs}` | selection srcs                 | v----- 🧪🧪
-`${pagePointerAhref}` | `document.elementFromPoint()`, href     | v----- 🧪🧪
-`${pagePointerSrc}`   | `document.elementFromPoint()`, src      | v----- 🧪🧪
+`${pageSelectionAhrefs}` | selection hrefs              | v----- 🧪🧪✨
+`${pageSelectionSrcs}` | selection srcs                 | v----- 🧪🧪✨
+`${pagePointerAhref}` | `document.elementFromPoint()`, href     | v----- 🧪🧪✨
+`${pagePointerSrc}`   | `document.elementFromPoint()`, src      | v----- 🧪🧪✨
 `${pagePrompt}` | `window.prompt()` ※1,2,3             | v3.2.0 🧪🧪
 
 
@@ -411,10 +413,10 @@ format          | description                           | version
 
 format          | description                           | version
 ------          | -----------                           | -------
-`${console.log(msg)}`🗑️<br>Substitute: `${System.log()}` |     | v----- 🧪🧪
-`${window.alert(message)}`🗑️  |                           | v----- 🧪🧪
-`${window.confirm(message)}`🗑️  |                         | v----- 🧪🧪
-`${window.prompt(message,default)}`🗑️<br>Substitute:`${pagePrompt}`  |      | v----- 🧪🧪
+`${console.log(msg)}`🗑️<br>Substitute: `${System.log()}` |     | v----- 🧪🧪✨
+`${window.alert(message)}`🗑️  |                           | v----- 🧪🧪✨
+`${window.confirm(message)}`🗑️  |                         | v----- 🧪🧪✨
+`${window.prompt(message,default)}`🗑️<br>Substitute:`${pagePrompt}`  |      | v----- 🧪🧪✨
 
 ※ Scripting does not work on pages where content scripts do not work.  
 　 Example: `chrome://`, `mozilla.org`  
