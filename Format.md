@@ -103,13 +103,13 @@ format          | description                           | version
 ### URL
 format          | description                           | version
 ---             | ---                                   | ---
-`${href}`       | URL                                   | v1.5.6 🧪
-`${origin}`     | URL origin                            | v1.5.6 🧪
-`${protocol}`   | protocol:                             | v1.5.6 🧪
+`${href}`       | URL <br> Similar: `${protocol}//${username:password@}${host}${pathname}${search}${hash}` | v1.5.6 🧪
+`${origin}`     | URL origin <br> Similar: `${protocol}//${host}`  | v1.5.6 🧪
+`${protocol}`   | protocol: <br> ※1                    | v1.5.6 🧪
 `${username}`   | (username)                            | v3.1.0 🧪
 `${password}`   | (password)                            | v3.1.0 🧪
 `${username@}`  | (username@)                           | v3.1.0 🧪
-`${username:password@}`   | (username:password@)        | v3.1.0 🧪
+`${username:password@}`   | (username(:password)@)        | v3.1.0 🧪
 `${host}`       | hostname(:port)                       | v1.5.6 🧪
 `${hostname}`   | hostname                              | v1.5.6 🧪
 `${port}`       | (port)                                | v1.5.6 🧪
@@ -119,9 +119,13 @@ format          | description                           | version
 `${hash}`       | (#hash)                               | v1.5.6 🧪
 
 ※ If `(data)` does not exist, it is treated as an empty string.  
-※ ${protocol}//${host}${pathname}${search}${hash}  
+※ `${protocol}//${host}${pathname}${search}${hash}`  
 　`https://example.com/path/file?key=value&query#hash`  
-※ [window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)
+※ [window.URL - Web API | MDN](https://developer.mozilla.org/docs/Web/API/URL)  
+※1: It is commonly used as "`${protocol}//`", but be aware that this will cause issues with the following URL:  
+　　`about:about`  
+　　`view-source:https://k08045kk@github.com/k08045kk`  
+
 
 
 ### Sample
@@ -310,7 +314,8 @@ ${text0} = www.google.com
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
-  + Idea: Option to disable the script: `${scripting=false}`
+  + Idea: Option to force disable the script: `${scripting=false}`
+  + Idea: Option to force enable the script: `${scripting=true}`
   + The option appears when you enable [Use Extended Edit Mode 🧪].
   + Please check the source code for details on this feature.
     + `/background/scripting.js`
