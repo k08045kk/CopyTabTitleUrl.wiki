@@ -104,7 +104,7 @@ format          | description                           | version
 format          | description                           | version
 ---             | ---                                   | ---
 `${href}`       | URL <br> Similar: <br>`${protocol:}${username:password@}${host}${pathname}${search}${hash}` | v1.5.6 🧪
-`${origin}`     | URL origin ※1 <br> Similar: `${protocol}//${host}`  | v1.5.6 🧪
+`${origin}`     | URL origin ※1 <br> Similar: `${protocol:}${host}`  | v1.5.6 🧪
 `${protocol}`   | protocol: <br> ※2                    | v1.5.6 🧪
 `${protocol:}`  | protocol:(//)                         | v3.5.20 🧪
 `${username}`   | (username)                            | v3.1.0 🧪
