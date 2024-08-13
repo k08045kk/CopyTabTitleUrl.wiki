@@ -14,13 +14,13 @@ In a mobile environment, the menu appears in the global menu, and the following 
     + Use the context menu title for the popup item name.
     + Newline characters are not allowed in the title.
     + `"title and URL"` cannot be set. If you want to set it, please specify a space at the end.
-    + Idea (Unimplemented): "tab", "window", and "all" can also be changed.
+    + Idea✨ (Unimplemented): "tab", "window", and "all" can also be changed.
       + This feature can be useful for translation.
   + [Show format tooltip 🧪] [v3.1.0]
     + Set format in the title attribute.
   + [Remember target 🧪] [v3.3.1]
     + Remember previous target settings.
-    + Idea (Unimplemented): May be merged into [Set the initial value of the target].
+    + Idea✨ (Unimplemented): May be merged into [Set the initial value of the target].
       + tab / window / all / remember
 + [Copy format]
   + Click on the browser action to immediately perform the copy process.
@@ -40,7 +40,7 @@ If you still need more menus, you can use `${menu}` for even more context menus.
 + [Set only format9 in specific context menu 🧪🧪]🗑️
   + Selection, Link, Image Set only format9 in context menus.
   + Expected usage: format9 = `[${linkSelectionTitle}](${linkSrcUrl})`
-  + Idea (Unimplemented): [Enable `${menu}` 🧪🧪] can be used instead.
+  + Idea✨ (Unimplemented): [Enable `${menu}` 🧪🧪] can be used instead.
     + Therefore, Selection, Link, and Image contexts may also be deprecated. 🗑️
 
 
@@ -57,7 +57,7 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
 + [Use context menu target 🧪] [v3.3.2]
   + You can target window and all, not just tab.
   + If separator is set as a target, it will be treated as a tab.
-  + Idea (Unimplemented): Introducing separate targeting for keyboard shortcuts.
+  + Idea✨ (Unimplemented): Introducing separate targeting for keyboard shortcuts.
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
 
@@ -156,7 +156,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Remoe newline characters when pasting to Options page.
   + If disabled, newlines are normally replaced with spaces in the output.
   + This is useful when creating complex formats. However, this is not a recommendation for complex format.
-  + Idea (Unimplemented): May be migrated/integrated into enhanced mode or standard mode.
+  + Idea✨ (Unimplemented): May be migrated/integrated into enhanced mode or standard mode.
 + [Use English on Options page] [v3.1.0]
   + The Options page is displayed in English.
 + [Use Extended Edit Mode 🧪] [v3.1.0]
@@ -174,4 +174,4 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
     + Standard Mode: Beginner: Provides the minimum necessary functionality.
     + Extended Mode: Advanced: Provides generally sufficient functionality.
     + Extended Edit Mode: Maniac: Provides all reproducible features, including experimental features.
-    + Idea (Unimplemented): The mode name is already outdated. If there is a better one, it needs to be changed.
+    + Idea✨ (Unimplemented): The mode name is already outdated. If there is a better one, it needs to be changed.
