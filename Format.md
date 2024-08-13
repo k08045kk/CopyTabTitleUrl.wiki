@@ -316,8 +316,8 @@ ${text0} = www.google.com
   + Works on active tab.
     + Use activeTab permission.
     + Does not use host permission.
-  + Idea: Option to force disable the script: `${scripting=false}`
-  + Idea: Option to force enable the script: `${scripting=true}`
+  + Idea✨: Option to force disable the script: `${scripting=false}`
+  + Idea✨: Option to force enable the script: `${scripting=true}`
   + The option appears when you enable [Use Extended Edit Mode 🧪].
   + Please check the source code for details on this feature.
     + `/background/scripting.js`
