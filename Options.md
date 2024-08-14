@@ -111,10 +111,12 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Interpret percent encoding.
   + Example: ✅ Enable:  `https://translate.google.co.jp/?text=日本語`
   + Example: ⬜ Disable: `https://translate.google.co.jp/?text=%E6%97%A5%E6%9C%AC%E8%AA%9E`
+  + Idea✨ (Unimplemented): Providing individual decoding functionality: `decodePercent(url)`
 + [Decode the Punycode]
   + Interpret the Punycode.
   + Example: ✅ Enable:  `https://日本語.jp/`
   + Example: ⬜ Disable: `https://xn--wgv71a119e.jp/`
+  + Idea✨ (Unimplemented): Providing individual decoding functionality: `decodePunycode(url)`
 + [Copy using Clipboard API 🧪] (Firefox only 🦊)
   + Try this if copying doesn't work in Firefox.
   + `dom.event.clipboardevents.enabled=false` Countermeasure.
@@ -173,5 +175,5 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + The mode is intended for the following users:
     + Standard Mode: Beginner: Provides the minimum necessary functionality.
     + Extended Mode: Advanced: Provides generally sufficient functionality.
-    + Extended Edit Mode: Maniac: Provides all reproducible features, including experimental features.
+    + Extended Edit Mode: Maniac: Provides all reproducible functionality, including experimental functionality.
     + Idea✨ (Unimplemented): The mode name is already outdated. If there is a better one, it needs to be changed.
