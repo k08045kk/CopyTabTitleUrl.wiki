@@ -1,13 +1,15 @@
 ## Format
 You can freely create copy strings using the format `${value}`.
 
++ Idea✨ (Unimplemented): Allows you to choose the prefix and suffix.
+  + Example: `${value}`, `%value%`, `{{value}}`
 
 ### Standard
 format          | description                           | version
 ---             | ---                                   | ---
 `${title}`      | Page title                            | v0.0.7
 `${url}`        | Page URL                              | v0.0.7
-`${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
+`${enter}`      | Newline characters (Windows:`\r\n`, Mac/Linux:`\n`)       | v0.0.9
 `${$}`          | $                                     | v1.5.4
 
 ※ Non-standard features will not work unless "Extended Mode" is enabled.
@@ -46,10 +48,10 @@ format          | description                           | version
 ### Character code
 format          | description                           | version
 ---             | ---                                   | ---
-`${enter}`      | Newline characters (Windows:\r\n, Mac/Linux:\n)       | v0.0.9
-`${CR}`, `${r}`🗑️  | Carriage Return (\r)                  | v1.1.1, v1.5.2 🧪
-`${LF}`, `${n}`🗑️  | Line Feed (\n)                        | v1.1.1, v1.5.2 🧪
-`${TAB}`, `${t}`🗑️ | Horizontal Tab (\t)                   | v0.0.9, v1.5.2 🧪
+`${enter}`      | Newline characters (Windows:`\r\n`, Mac/Linux:`\n`)       | v0.0.9
+`${CR}`, `${r}`🗑️  | Carriage Return (`\r`)             | v1.1.1, v1.5.2 🧪
+`${LF}`, `${n}`🗑️  | Line Feed (`\n`)                   | v1.1.1, v1.5.2 🧪
+`${TAB}`, `${t}`🗑️ | Horizontal Tab (`\t`)              | v0.0.9, v1.5.2 🧪
 `${$}`          | $                                     | v1.5.4
 <del>`${xXX}`</del>🗑️ | <del>Specify the character code in hexadecimal of "XX".</del> | v----- 🧪✨
 
