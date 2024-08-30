@@ -22,6 +22,8 @@ In a mobile environment, the menu appears in the global menu, and the following 
     + Remember previous target settings.
     + Idea✨ (Unimplemented): May be merged into [Set the initial value of the target].
       + tab / window / all / remember
+  + Idea✨ (Unimplemented): Making fixed strings translatable (free string)
+    + "window", "all", "tab", "tabs"
 + [Copy format]
   + Click on the browser action to immediately perform the copy process.
   + [Show completion popup]
