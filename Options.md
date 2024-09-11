@@ -179,3 +179,11 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
     + Extended Mode: Advanced: Provides generally sufficient functionality.
     + Extended Edit Mode: Maniac: Provides all reproducible functionality, including experimental functionality.
     + Idea✨ (Unimplemented): The mode name is already outdated. If there is a better one, it needs to be changed.
+
+
+
+## Remarks
++ Window order when copying all tabs
+  + Currently, it copies in window creation order.
+  + You can control the order of windows by closing and then restoring them.
+  + Idea✨ (Unimplemented): Reordering windows in a way other than window creation order (#77)
