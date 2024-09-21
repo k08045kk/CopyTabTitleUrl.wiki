@@ -145,6 +145,7 @@ Markdown:
 HTML:
 <a href="${url}">${title}</a>
 <a href="${url}">${title}</a><br/>
+<p><a href="${url}">${title}</a></p>
 <a href="${url}" target="_blank" rel="noopener">${title}</a>
 
 LaTeX:
