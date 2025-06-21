@@ -464,11 +464,21 @@ format          | description                           | version
 // ==UserScript==
 // @name        window.CopyTabTitleUrl.text0
 // @include     *
-// @grant       none
+// @grant       unsafeWindow
 // ==/UserScript==
 
-window.CopyTabTitleUrl = window.CopyTabTitleUrl || {};
-window.CopyTabTitleUrl.text0 = 'main world text';
+const obj = window.CopyTabTitleUrl || {};
+obj.text0 = 'main world text';
+
+try {
+  // Greasemonkey
+  unsafeWindow.CopyTabTitleUrl = cloneInto(obj, unsafeWindow);
+  // Greasemonkey requires the use of cloneInto().
+} catch {
+  // Tampermonkey, Violetmonkey
+  unsafeWindow.CopyTabTitleUrl = obj;
+  // Tampermonkey requires "@grant unsafeWindow" to be specified.
+}
 ```
 
 
