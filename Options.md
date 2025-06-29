@@ -187,3 +187,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + Currently, it copies in window creation order.
   + You can control the order of windows by closing and then restoring them.
   + Idea✨ (Unimplemented): Reordering windows in a way other than window creation order (#77)
++ Idea✨ (Unimplemented): Tab sorting feature (#86)
+  + Need to consider the types of sorting methods.
++ Idea✨ (Unimplemented): Duplicate tab (URL) removal function
+  + Behavior when the title is not the same needs to be considered.
