@@ -127,7 +127,9 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
   + ⬜ Disable: `document.execCommand('copy')`
     + It works with Chrome with disabled behavior.
 + [Copy in text/html format 🧪]
-  + Copy not only text/plain but also text/html format.
+  + Copy not only text/plain format but also text/html format.
+    + If the destination application does not support the text/html format, it will be copied in text/plain format.
+    + The final copy content is determined by the destination application.
   + When matching the regular expression: `/<.+>/`
   + Does not work if [Copy using Clipboard API] is enabled.
   + [title and URL][title][URL] will not work. Works only with [format][formatn].
