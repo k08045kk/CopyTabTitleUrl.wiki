@@ -45,7 +45,7 @@ If you still need more menus, you can use `${menu}` for even more context menus.
   + Idea✨ (Unimplemented): [Enable `${menu}` 🧪🧪] can be used instead.
     + Therefore, Selection, Link, and Image contexts may also be deprecated. 🗑️
 
-
+※ Note: When you enable the extended mode, you can change the menu title. The menu title can be up to 64 characters long. 🧪
 
 ## Keyboard Shortcut
 You can change the shortcut from the edit shortcut page of the standard browser extension.  
@@ -71,6 +71,8 @@ You can use even more advanced Format by enabling [Use Extended Mode].
 
 Please refer to following URL for details on format.  
 see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format  
+
+※ Note: The format string can be up to 256 characters long.
 
 
 ### Standard
@@ -106,6 +108,7 @@ You can use even more advanced Format by enabling [Use Extended Edit Mode 🧪].
 Please refer to following URL for details.  
 see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
 
+※ Note: The ${textn} string can be up to 256 characters long.
 
 
 ## Others
