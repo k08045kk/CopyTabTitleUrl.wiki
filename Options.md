@@ -59,7 +59,14 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
 + [Use context menu target 🧪] [v3.3.2]
   + You can target window and all, not just tab.
   + If separator is set as a target, it will be treated as a tab.
+  + If disabled: This applies to the active tab or multiple selected tabs.
   + Idea✨ (Unimplemented): Introducing separate targeting for keyboard shortcuts.
++ [Show shortcut completion popup 🧪] [v3.6.2]
+  + Display a completion notification in a popup window.
+  + If a popup is currently displayed, the completion notification will not be shown.
+  + Popup cannot be displayed if they are not enabled in your settings.
+    + Please enable [Open popup] or [Copy format][Show completion popup]
+  + This will not work on Firefox148 or Chrome126 or earlier.
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
 
