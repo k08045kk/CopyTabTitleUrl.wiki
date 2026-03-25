@@ -65,8 +65,10 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
   + Display a completion notification in a popup window.
   + If a popup is currently displayed, the completion notification will not be shown.
   + Popup cannot be displayed if they are not enabled in your settings.
-    + Please enable [Open popup] or [Copy format][Show completion popup]
+    + [Open popup] or [Copy format][Show completion popup] Enable: Works.
+    + [Copy format][Show completion popup] Disabled: Does not work.
   + This will not work on Firefox148 or Chrome126 or earlier.
+    + No completion notification popup will be displayed. The copying process will proceed.
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
 
