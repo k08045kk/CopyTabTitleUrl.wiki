@@ -8,6 +8,7 @@ In a mobile environment, the menu appears in the global menu, and the following 
 
 + [Open popup]
   + Click on the browser action to open the popup.
+  + Note: [Shortcut complete popup displayed 🧪] Clicking while the popup is displayed will not perform the browser action.
   + [Use format2]
     + Include format2 in the popup.
   + [Use context menu title 🧪] [v3.1.0]
@@ -28,6 +29,7 @@ In a mobile environment, the menu appears in the global menu, and the following 
   + Click on the browser action to immediately perform the copy process.
   + [Show completion popup]
     + Show notification when copied
+    + Note: If you click while the [Show shortcut completion popup 🧪] popup is displayed, the browser action will not be copied.
 
 
 
@@ -64,11 +66,14 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
 + [Show shortcut completion popup 🧪] [v3.6.2]
   + Display a completion notification in a popup window.
   + If a popup is currently displayed, the completion notification will not be shown.
+    + However, the copy process will be performed.
   + Popup cannot be displayed if they are not enabled in your settings.
     + [Open popup] or [Copy format][Show completion popup] Enable: Works.
     + [Copy format][Show completion popup] Disabled: Does not work.
   + This will not work on Firefox148 or Chrome126 or earlier.
     + No completion notification popup will be displayed. The copying process will proceed.
+  + Note: While a shortcut popup is displayed, browser action popups will be blocked. If a browser action popup is blocked, the browser action will not be processed.
+    + [Copy format][Show completion popup] Enable: If a shortcut popup blocks the process, the copy operation will not be performed.
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
 
