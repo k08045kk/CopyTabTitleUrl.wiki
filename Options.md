@@ -23,8 +23,6 @@ In a mobile environment, the menu appears in the global menu, and the following 
     + Remember previous target settings.
     + Idea✨ (Unimplemented): May be merged into [Set the initial value of the target].
       + tab / window / all / remember
-  + Idea✨ (Unimplemented): Making fixed strings translatable (free string)
-    + "window", "all", "tab", "tabs"
 + [Copy format]
   + Click on the browser action to immediately perform the copy process.
   + [Show completion popup]
@@ -73,7 +71,6 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
   + This will not work on Firefox148 or Chrome126 or earlier.
     + No completion notification popup will be displayed. The copying process will proceed.
   + Note: While a shortcut popup is displayed, browser action popups will be blocked. If a browser action popup is blocked, the browser action will not be processed.
-    + [Copy format][Show completion popup] Enable: If a shortcut popup blocks the process, the copy operation will not be performed.
 
 ※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
 
