@@ -76,7 +76,7 @@ format          | description                           | version
 `${infoTargetElementId}`|                               | v3.4.0 (Firefox Only 🦊)
 
 ※ see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/menus/OnClickData  
-※ see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/action/onClicked
+※ see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/action/onClicked  
 ※ You can also browse from multiple tabs.  
 ※ Browser action support, but popup display is not supported.
 
