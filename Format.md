@@ -62,7 +62,7 @@ format          | description                           | version
 ### Info (Context Menu, Browser Action)
 format          | description                           | version
 ---             | ---                                   | ---
-`${infoButton}` | 0:left / 1:middle / 2:right           | v3.4.0 v3.6.3(action) (Firefox Only 🦊)
+`${infoButton}` | 0:left / 1:middle / 2:right           | v3.4.0 v3.6.3(action: left/middle) (Firefox Only 🦊)
 `${infoEditable}` | true / false                        | v3.4.0
 `${infoFrameId}`  |                                     | v3.4.0
 `${infoFrameUrl}` |                                     | v3.4.0
