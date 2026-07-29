@@ -51,6 +51,7 @@ If you still need more menus, you can use `${menu}` for even more context menus.
 You can change the shortcut from the edit shortcut page of the standard browser extension.  
 
 + Chrome: chrome://extensions/shortcuts
++ Edge: edge://extensions/shortcuts
 + Firefox: [about:addons] > [⚙] > [Manage Extension Shortcuts]
 
 The default setting for format is [Alt+C]. The initial setting for format2 is none.  
@@ -72,7 +73,7 @@ Using the shortcut, you can use the functions set in format / format2 for the ac
     + No completion notification popup will be displayed. The copying process will proceed.
   + Note: While a shortcut popup is displayed, browser action popups will be blocked. If a browser action popup is blocked, the browser action will not be processed.
 
-※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome.  
+※ Note: [Ctrl+Shift+C] is already used for "Inspect" in Chrome/Edge.  
 
 
 
@@ -139,7 +140,7 @@ see https://github.com/k08045kk/CopyTabTitleUrl/wiki/Format
     + No automatic detection. Please set it explicitly.
   + ✅ Enable:  `navigator.clipboard.writeText()`
   + ⬜ Disable: `document.execCommand('copy')`
-    + It works with Chrome with disabled behavior.
+    + It works with Chrome/Edge with disabled behavior.
 + [Copy in text/html format 🧪]
   + Copy not only text/plain format but also text/html format.
     + If the destination application does not support the text/html format, it will be copied in text/plain format.
