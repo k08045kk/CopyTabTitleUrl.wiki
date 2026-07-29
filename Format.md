@@ -501,9 +501,9 @@ format          | description                           | version
   + Expansion to format strings needs to be considered. (if there is a strong demand, we will consider it)
   + If you need this feature, please let me know how to use it. (how many, format)
 
-format          | description                           | version
-------          | -----------                           | -------
-`${menu}`       | `true` / `"true"`                     | v3.4.1 🧪🧪
+format          | description                               | version
+------          | -----------                               | -------
+`${menu}`       | `true` / `"true"`                         | v3.4.1 🧪🧪
 `${menuType}`   | `normal` / `separator` / default:`normal` | v3.4.1 🧪🧪
 `${menuTarget}` | `tab` / `window` / `all` / default:`tab`  | v3.4.1 🧪🧪
 `${menuTitle}`  | Title text (default: `formatn`)           | v3.4.1 🧪🧪
