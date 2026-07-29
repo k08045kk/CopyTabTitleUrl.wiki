@@ -130,7 +130,7 @@ format          | description                           | version
 ※1: May return `null` for protocols other than: http, https, ftp, ws, wss  
 ※2: It is commonly used as "`${protocol}//`", but be aware that this will cause issues with the following URL:  
 　　`about:about`  
-　　`view-source:https://k08045kk@github.com/k08045kk`  
+　　`view-source:https://github.com/k08045kk`  
 
 
 
@@ -161,8 +161,8 @@ reStructuredText:
 `${title} <${url}>`_
 ```
 
-※ No automatic escaping to format strings is performed.
-
+※ No automatic escaping to format strings is performed.  
+※ This extension is not intended to fully implement specific features; rather, its goal is to consistently produce good results. If your objective is complete automation, please consider other methods. Consequently, it is unlikely to achieve perfect escaping.  
 
 
 ## Programmable Format
