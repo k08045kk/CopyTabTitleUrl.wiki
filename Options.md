@@ -37,6 +37,16 @@ Add an item to the right-click menu.
 If there is no selection, it will not be added to the context menu.  
 If there is only one item, a single menu is displayed; if there are more than one, they are grouped.
 
+You can select the context for which the context menu is displayed. (all / page / selection / link / image / browser action)
+
+You can set up to 9 different formats. 🧪  
+You can change the display label. 🧪  
+You can change the target. (tab / window / all / separator / options) 🧪  
+The `separator` displays a dividing line. 🧪  
+The `options` displays the options page. 🧪 [v3.6.7]  
+
+You can modify standard fields. 🧪🧪
+
 If you still need more menus, you can use `${menu}` for even more context menus.
 
 + [Set only format9 in specific context menu 🧪🧪]🗑️
